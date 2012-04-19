@@ -12,12 +12,23 @@ Create an index on the Geometry column:
 
     CREATE INDEX geo_latlngidx ON item USING GIST (geo_latlng);
 
-## Installing Solr on Tomcat
+## Installing Solr on Tomcat 
 
-1. Download Solr (currently using the nightly build XX-XXX)
-2. Create a configuration file for SOLR
+We are currently using the nightly build XX-XXX
 
-`<?xml version="1.0" encoding="utf-8"?>
-   <Context docBase="/usr/local/solr/jda/solr/solr.war" debug="0" crossContext="true">
-        <Environment name="solr/home" type="java.lang.String" value="/usr/local/solr/jda/solr" override="true"/>
-    </Context>`
+1. Download and expand SOLR to /usr/local/ 
+2. Create a simlink to the SOLR folder
+
+    `ln -s apache-solr-4.0-2012-04-19_08-21-47/ solr/`
+
+3. Duplicate the example project - from the SOLR root directory: 
+
+    `cp -R solr/example/ solr/jda`
+
+4. Create the following configuration file on jda/solr/conf/tomcat-config.xml
+
+    `<?xml version="1.0" encoding="utf-8"?>
+     <Context docBase="/usr/local/solr/jda/solr/solr.war" debug="0" crossContext="true">
+     <Environment name="solr/home" type="java.lang.String" value="/usr/local/solr/jda/solr" override="true"/>
+     </Context>`
+

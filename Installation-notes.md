@@ -1,3 +1,5 @@
+# Geo enabling the items database table
+
 With Postgis installed, configured and loaded, create a Geometry column:
 
     SELECT AddGeometryColumn ('item','geo_latlng',4326,'POINT',2);

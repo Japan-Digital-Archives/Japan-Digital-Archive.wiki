@@ -32,3 +32,5 @@ We are currently using the nightly build XX-XXX
      <Environment name="solr/home" type="java.lang.String" value="/usr/local/solr/jda/solr" override="true"/>
      </Context>`
 
+5. Get the other configuration files from the Github repository [Zeega-Core / solr ](https://github.com/Zeega/Zeega-Core/tree/master/solr) and deploy them at jda/solr/conf/
+

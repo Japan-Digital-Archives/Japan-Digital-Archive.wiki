@@ -35,3 +35,4 @@ We are currently using the nightly build XX-XXX
 5. Get the other configuration files from the Github repository [Zeega-Core / solr ](https://github.com/Zeega/Zeega-Core/tree/master/solr) and deploy them at jda/solr/conf/
 
     `ln -s /usr/local/solr/jda/solr/conf/tomcat-config.xml solr.xml`
+cp /usr/local/solr/dist/apache-solr-core-4.0-2012-04-19_08-21-47.jar /usr/local/solr/jda/solr/solr.war

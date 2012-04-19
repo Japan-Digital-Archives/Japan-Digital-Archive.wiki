@@ -1,4 +1,3 @@
-
 ## Geo-enabling the items database table
 
 With Postgis installed, configured and loaded, create a Geometry column:
@@ -12,3 +11,13 @@ Copy the lat/lng data to the new column:
 Create an index on the Geometry column:
 
     CREATE INDEX geo_latlngidx ON item USING GIST (geo_latlng);
+
+## Installing Solr on Tomcat
+
+1. Download Solr (currently using the nightly build XX-XXX)
+2. Create a configuration file for SOLR
+
+`<?xml version="1.0" encoding="utf-8"?>
+   <Context docBase="/usr/local/solr/jda/solr/solr.war" debug="0" crossContext="true">
+        <Environment name="solr/home" type="java.lang.String" value="/usr/local/solr/jda/solr" override="true"/>
+    </Context>`

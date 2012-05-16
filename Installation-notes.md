@@ -1,3 +1,5 @@
+[incomplete]
+
 ## Geo-enabling the items database table
 
 With Postgis installed, configured and loaded, create a Geometry column:

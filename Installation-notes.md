@@ -1,4 +1,4 @@
-[incomplete]
+**[incomplete]**
 
 ## Geo-enabling the items database table
 

@@ -3,7 +3,9 @@
 ## Geo-enabling the items database table
 
 Enable the PL/pgSQL language in your new database:
+    
     createlang plpgsql [dbname]
+
 Now load the PostGIS object and function definitions into your database by loading the postgis.sql definitions file (located in [prefix]/share/contrib as specified during the configuration step):
 
     psql -d [yourdatabase] -f postgis.sql

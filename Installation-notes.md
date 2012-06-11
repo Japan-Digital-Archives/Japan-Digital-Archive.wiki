@@ -2,6 +2,13 @@
 
 ## Geo-enabling the items database table
 
+Enable the PL/pgSQL language in your new database:
+    createlang plpgsql [dbname]
+Now load the PostGIS object and function definitions into your database by loading the postgis.sql definitions file (located in [prefix]/share/contrib as specified during the configuration step):
+
+    psql -d [yourdatabase] -f postgis.sql
+    psql -d [yourdatabase] -f spatial_ref_sys.sql
+
 With Postgis installed, configured and loaded, create a Geometry column:
 
     SELECT AddGeometryColumn ('item','geo_latlng',4326,'POINT',2);

@@ -105,4 +105,4 @@ cp /usr/local/solr/dist/apache-solr-4.0-2012-04-19_08-21-47.war /usr/local/solr/
     ALTER TABLE testimonial MODIFY occupation varchar(255) CHARACTER SET utf8;
     ALTER TABLE testimonial MODIFY story text CHARACTER SET latin1;
     ALTER TABLE testimonial MODIFY story BLOB;
-    ALTER TABLE testimonial MODIFY story text CHARACTER SET utf8;`
+    ALTER TABLE testimonial MODIFY story text CHARACTER SET utf8;

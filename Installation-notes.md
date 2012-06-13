@@ -66,43 +66,57 @@ cp /usr/local/solr/dist/apache-solr-4.0-2012-04-19_08-21-47.war /usr/local/solr/
     drop index title on seeds;
     drop index description on seeds;
     drop index tags on seeds;
+
     ALTER TABLE seeds MODIFY title varchar(255) CHARACTER SET latin1;
     ALTER TABLE seeds MODIFY title BLOB;
     ALTER TABLE seeds MODIFY title varchar(255) CHARACTER SET utf8;
+
     ALTER TABLE seeds MODIFY description text CHARACTER SET latin1;
     ALTER TABLE seeds MODIFY description BLOB;
     ALTER TABLE seeds MODIFY description text CHARACTER SET utf8;
+
     ALTER TABLE seeds MODIFY name varchar(255) CHARACTER SET latin1;
     ALTER TABLE seeds MODIFY name BLOB;
     ALTER TABLE seeds MODIFY name varchar(255) CHARACTER SET utf8;
+
     ALTER TABLE seeds MODIFY tags text CHARACTER SET latin1;
     ALTER TABLE seeds MODIFY tags BLOB;
     ALTER TABLE seeds MODIFY tags text CHARACTER SET utf8;
+
     ALTER TABLE seeds MODIFY location text CHARACTER SET latin1;
     ALTER TABLE seeds MODIFY location BLOB; 
     ALTER TABLE seeds MODIFY location text CHARACTER SET utf8;
+
     drop index name from tags;
+
     ALTER TABLE tags MODIFY name varchar(255) CHARACTER SET latin1;
     ALTER TABLE tags MODIFY name BLOB;
     ALTER TABLE tags MODIFY name varchar(255) CHARACTER SET utf8;
+
     ALTER TABLE testimonial_image MODIFY address varchar(255) CHARACTER SET latin1;
     ALTER TABLE testimonial_image MODIFY address BLOB;
     ALTER TABLE testimonial_image MODIFY address varchar(255) CHARACTER SET utf8;
+
     ALTER TABLE testimonial_image_tag MODIFY tag varchar(255) CHARACTER SET latin1;
     ALTER TABLE testimonial_image_tag MODIFY tag BLOB;
     ALTER TABLE testimonial_image_tag MODIFY tag varchar(255) CHARACTER SET utf8;
+
     ALTER TABLE testimonial_location MODIFY name varchar(255) CHARACTER SET latin1;
     ALTER TABLE testimonial_location MODIFY name BLOB;
     ALTER TABLE testimonial_location MODIFY name varchar(255) CHARACTER SET utf8;
+
     ALTER TABLE testimonial MODIFY name varchar(255) CHARACTER SET latin1; 
     ALTER TABLE testimonial MODIFY name BLOB;
     ALTER TABLE testimonial MODIFY name varchar(255) CHARACTER SET utf8;
+
     ALTER TABLE testimonial MODIFY city varchar(255) CHARACTER SET latin1;
     ALTER TABLE testimonial MODIFY city BLOB;
     ALTER TABLE testimonial MODIFY city varchar(255) CHARACTER SET utf8;
+
     ALTER TABLE testimonial MODIFY occupation varchar(255) CHARACTER SET latin1;
     ALTER TABLE testimonial MODIFY occupation BLOB;
     ALTER TABLE testimonial MODIFY occupation varchar(255) CHARACTER SET utf8;
+
     ALTER TABLE testimonial MODIFY story text CHARACTER SET latin1;
     ALTER TABLE testimonial MODIFY story BLOB;
     ALTER TABLE testimonial MODIFY story text CHARACTER SET utf8;

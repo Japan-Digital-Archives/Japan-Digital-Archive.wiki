@@ -45,7 +45,7 @@ We are currently using the nightly build XX-XXX
 
 5. Get the other configuration files from the Github repository [Zeega-Core / solr ](https://github.com/Zeega/Zeega-Core/tree/master/solr) and deploy them at jda/solr/conf/
 
-6. Duplicate, remove the '.dist' extension and add missing database settings to the files with the extension 'dist'
+6. Inside the webapps folder on Tomcat:
 
     `ln -s /usr/local/solr/jda/solr/conf/tomcat-config.xml solr.xml`
 cp /usr/local/solr/dist/apache-solr-4.0-2012-04-19_08-21-47.war /usr/local/solr/jda/solr/solr.war

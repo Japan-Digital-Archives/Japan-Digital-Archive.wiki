@@ -34,7 +34,7 @@ We are currently using the nightly build XX-XXX
 
 3. Duplicate the example project - from the SOLR root directory: 
 
-    `cp -R solr/example/ solr/jda`
+    `cp -R solr/example/ solr/cores`
 
 4. Create the following configuration file on jda/solr/conf/tomcat-config.xml
 

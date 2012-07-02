@@ -1,0 +1,29 @@
+| Field name | Data type | Nullable | Description |
+| title | varchar(255) | True  | Item title |
+| used_id | integer | False | Id of the user that added the item to the database |
+| description | varchar(255) | True  | Item description |
+| text | Text | True  | Item description |
+| uri | varchar(500) | True  | Item URI |
+| attribution_uri | varchar(500) | True  | Item attribution URI |
+| date_created | datetime | False  | Date the item was added to the database |
+| date_updated | datetime | False  | Date the item was last updated. |
+| archive | string(50) | False  | Archive |
+| media_type | string(20) | False  | Archive |
+| layer_type | string(20) | False  | Archive |
+| thumbnail_url | string(500) | True  | Archive |
+| child_items_count | integer | True  | Archive |
+| media_geo_latitude | float(10) | True  | Archive |
+| media_geo_longitude | float(10) | True  | Archive |
+| location | float(100) | True  | Archive |
+| media_date_created | datetime | True  | Archive |
+| media_date_created_end | datetime | True  | Archive |
+| media_creator_username | string(80) | False  | Archive |
+| media_creator_realname | string(80) | False  | Archive |
+| license | string(50) | True  | Archive |
+| attributes | string(50) | True  | Archive |
+| tags | string(50) | True  | Archive |
+| id_at_source | string(50) | True  | Archive |
+| enabled | boolean | True  | Archive |
+| published | boolean | True  | Archive |
+| indexed | boolean | True  | Archive |
+| geo_latlng | string | True  | Archive |

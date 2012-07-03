@@ -1,6 +1,12 @@
 h2. Methods
 
 h3. Search
+Returns the items and collections that match a search query or the most recent 100 items and collections if no filter is used.
+
+| Method | Parameters|
+| GET api/search | Returns the items and collections that match a search query or the most recent 100 items and collections if no filter is used. |
+
+
 
 Items
 

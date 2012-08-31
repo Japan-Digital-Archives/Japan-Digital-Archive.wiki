@@ -21,5 +21,33 @@
 
 ## Making small updates to [beta.jdarchive.org](beta.jdarchive.org) (text, css tweaks, etc)
 
-**Make the changes in the development server**
+**Making changes in the development server first**
+1. ssh to the development server and go to your /var/www/ folder
+2. Pull the latest stable branch `git pull origin stable`
+3. Create a new branch `git checkout -b your-branch-name`
+4. Make changes to the code
+5. Clear the Symfony cache (the translation files are always cached so if you change them you will have to clear the cache to see the changes)
 
+    `sudo app/console cache:clear`
+    
+    `sudo chmod -R 777 app/cache`
+
+    `sudo chmod -R 777 app/logs`
+6. When you're done, commit your changes and push your branch to Github
+
+**Pushing the new code to production**
+1. ssh to the production web server and go to `/var/www/jda`
+2. Fetch the branch list from origin `git fetch`
+3. Checkout the branch with your changes `git checkout your-branch-name`
+4. Pull the latest stable branch `git pull origin stable`
+5. Create a new branch `git checkout -b your-branch-name`
+6. Pull your latest changes `git pull origin your-branch-name`
+7. Checkout the stable branch `git checkout stable`
+8. Merge your branch into stable `git merge your-branch-name`
+9. Compress the javascript files `node aggregate_final.js`
+10. Clear the symfony cache
+    
+    `app/console cache:clear --env=prod --no-debug`
+
+11. Go to [http://beta.jdarchive.org](http://beta.jdarchive.org) and check if everything is OK
+12. Push the stable branch to github `git push origin stable`

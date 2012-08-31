@@ -22,6 +22,7 @@
 ## Making small updates to [beta.jdarchive.org](beta.jdarchive.org) (text, css tweaks, etc)
 
 **Making changes in the development server first**
+
 1. ssh to the development server and go to your /var/www/ folder
 2. Pull the latest stable branch `git pull origin stable`
 3. Create a new branch `git checkout -b your-branch-name`
@@ -36,6 +37,7 @@
 6. When you're done, commit your changes and push your branch to Github
 
 **Pushing the new code to production**
+
 1. ssh to the production web server and go to `/var/www/jda`
 2. Fetch the branch list from origin `git fetch`
 3. Checkout the branch with your changes `git checkout your-branch-name`

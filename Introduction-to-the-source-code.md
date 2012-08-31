@@ -21,7 +21,7 @@
 
 ## Making small updates to [beta.jdarchive.org](beta.jdarchive.org) (text, css tweaks, etc)
 
-**Making changes in the development server first**
+**Making the updates in the development server first**
 
 1. ssh to the development server and go to your /var/www/ folder
 2. Pull the latest stable branch `git pull origin stable`

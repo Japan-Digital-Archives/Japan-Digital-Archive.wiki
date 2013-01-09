@@ -39,7 +39,7 @@ The Japan Digital Archive relies heavily on the following frameworks:
 * the [master branch](https://github.com/Zeega/Japan-Digital-Archive/tree/master) has the latest development code 
 * the [stable branch](https://github.com/Zeega/Japan-Digital-Archive/tree/stable) has the code in production at [beta.jdarchive.org](beta.jdarchive.org)
 
-## Making small updates to [beta.jdarchive.org](beta.jdarchive.org) (text, css tweaks, etc)
+## Making small updates to [jdarchive.org](jdarchive.org) (text, css tweaks, etc)
 
 **Making the updates in the development server first**
 
@@ -70,3 +70,20 @@ The Japan Digital Archive relies heavily on the following frameworks:
 
 11. Go to [http://beta.jdarchive.org](http://beta.jdarchive.org) and check if everything is OK
 12. Push the stable branch to github `git push origin stable`
+
+## Setting up a new development branch
+
+1. ssh to the development server and go to /var/www/
+2. If you are using github for the first time on this server you need to [generate new ssh keys](https://help.github.com/articles/generating-ssh-keys)
+3. Clone the git repository `git@github.com:Zeega/Japan-Digital-Archive.git your-folder-name` 
+4. Enter your new folder `cd your-folder-name`
+5. Create a parameters file `cp app/config/parameters.ini.dist`
+6. Update the parameters file with database settings, etc.
+7. Install the symfony code base `composer install`
+8. Update the cache and log directories permissions
+
+   `sudo setfacl -R -m u:www-data:rwx -m u:YOUR-USERNAME:rwx app/cache app/logs`
+
+   `sudo setfacl -dR -m u:www-data:rwx -m u:YOUR-USERNAME`:rwx app/cache app/logs`
+
+9. You're all set!

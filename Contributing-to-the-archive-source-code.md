@@ -14,6 +14,15 @@
     |                |__ translations # Translations
     |__ /web                          # Javascript and CSS files
 
+## Physical architecture
+   
+   jdarchive.org <------------------------> web server <--------------------> database server
+     |__ nginx  reverse proxy / cache         |                                 |
+                                              apache                            mysql
+                                              |    |__ Zeega instance                     
+                                              |    |__ JDA instance
+                                              solr       
+
 ## Software libraries and frameworks used
 
 The Japan Digital Archive relies heavily on the following frameworks:

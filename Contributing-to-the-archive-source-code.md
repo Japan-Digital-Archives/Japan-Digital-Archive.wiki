@@ -12,7 +12,12 @@
     |          |__ Resources
     |                |__ views        # Webpages / templates
     |                |__ translations # Translations
-    |__ /web                          # Javascript and CSS files
+    |__ Zeega
+    |     |__ UserBundle
+    |          |__ Resources
+    |                |__ translations # Security Translations (login, logout, etc)
+    |
+    web                               # Javascript and CSS files
 
 ## Physical architecture
    

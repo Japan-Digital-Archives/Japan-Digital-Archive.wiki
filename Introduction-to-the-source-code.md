@@ -30,10 +30,7 @@
 5. Clear the Symfony cache (the translation files are always cached so if you change them you will have to clear the cache to see the changes)
 
     `sudo app/console cache:clear`
-    
-    `sudo chmod -R 777 app/cache`
 
-    `sudo chmod -R 777 app/logs`
 6. When you're done, commit your changes and push your branch to Github
 
 **Pushing the new code to production**

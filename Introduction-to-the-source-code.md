@@ -14,6 +14,11 @@
     |                |__ translations # Translations
     |__ /web                          # Javascript and CSS files
 
+## Update workflow
+
+* Make changes and make sure that everything works in the development environment.
+* Push changes to production after.
+
 ## Branch structure
 
 * the [master branch](https://github.com/Zeega/Japan-Digital-Archive/tree/master) has the latest development code 

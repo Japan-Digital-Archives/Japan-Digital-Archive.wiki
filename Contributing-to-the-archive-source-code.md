@@ -14,6 +14,12 @@
     |                |__ translations # Translations
     |__ /web                          # Javascript and CSS files
 
+## Software libraries and frameworks used
+
+The Japan Digital Archive relies heavily on the following frameworks:
+* [Symfony 2](http://symfony.com/doc/current/index.html)
+* [backbone.js](http://backbonejs.org/)
+
 ## Update workflow
 
 * Make changes and make sure that everything works in the development environment.

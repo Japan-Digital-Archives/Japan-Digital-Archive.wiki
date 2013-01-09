@@ -16,7 +16,7 @@
 
 ## Physical architecture
    
-   jdarchive.org <------------------------> web server <--------------------> database server
+    jdarchive.org <------------------------> web server <--------------------> database server
      |__ nginx  reverse proxy / cache         |                                 |
                                               apache                            mysql
                                               |    |__ Zeega instance                     

@@ -87,3 +87,10 @@ The Japan Digital Archive relies heavily on the following frameworks:
    `sudo setfacl -dR -m u:www-data:rwx -m u:YOUR-USERNAME`:rwx app/cache app/logs`
 
 9. You're all set!
+
+## Creating new users on the development server
+
+1. ssh to the development server
+2. Get root access `sudo su`
+3. `adduser USERNAME`
+4. If the user should have root access run `usermod -a -G admin USERNAME`

@@ -1,5 +1,23 @@
 The archive has a set of ingestion commands from the Zeega platform that can be used to bulk import large data sets.
 
+## General data import workflow
+
+1. Create a JSON file following the instructions below on this page
+2. Validate your file [JSONLint ](http://jsonlint.com/)
+3. Log in to the development server an try to import it to the database
+
+```
+ssh user@dev.jdarchive.org
+cd /var/www/zeega
+app/console --file_path=PATH_TO_THE_JSON_FILE --ingestor=console and --user=USER_ID
+```
+
+4. If everything went well and you got a success message from the ingestion command, take a quick look at the database and check if the data seems to be properly encoded.
+5. If the data on the database looks correct ask Solr to reindex the data by going to the [Solr Admin page](http://dev.jdarchive.org:8080/solr/#/zeega/dataimport//dataimport), selecting "Verbose", "Clean" and "Commit" and "Execute Import"
+6. When the Solr indexing is finished go to your dev instance (e.g. http://dev.jdarchive.org/your-user/web) and check if data is correct.
+7. If everything looks good you can import the data to production following the steps above on the production server.
+8. If something went wrong, you can delete the data from the database (don't do this in production) and re-index Solr again as described in 5.
+
 ## Data format
 
 In order to import data to the archive it has to be defined in the following JSON format:

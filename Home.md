@@ -4,7 +4,7 @@
 
 [API documentation](https://github.com/Zeega/Zeega-Core/wiki/Zeega-API)
 
-[Data ingestion guidelines](https://github.com/Zeega/Zeega-Core/wiki/Dataset-ingestion-guidelines)
+[Adding data to the archive](https://github.com/Zeega/Japan-Digital-Archive/wiki/Adding-data-to-the-archive)
 
 [Database schema](https://github.com/Zeega/Zeega-Core/wiki/Database-schema)
 

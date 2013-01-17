@@ -1,4 +1,4 @@
-The archive has a set of ingestion commands from the Zeega platform that can be used to bulk import large data sets.
+The archive has a set of ingestion commands from the Zeega platform that can be used to bulk import large data sets by the archive administrators.
 
 ## General data import workflow
 

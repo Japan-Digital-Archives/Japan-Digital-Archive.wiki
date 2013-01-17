@@ -1,4 +1,8 @@
-Zeega has an ingestion queue that can be used to do bulk import of large data sets. We currently support data in the following JSON format:
+The archive has a set of ingestion commands from the Zeega platform that can be used to bulk import large data sets.
+
+## Data format
+
+In order to import data to the archive it has to be defined in the following JSON format:
 
 ```
 {
@@ -13,7 +17,7 @@ Zeega has an ingestion queue that can be used to do bulk import of large data se
 }
 ```
 
-Each item should be defined using the following schema:
+The data schema for each item is defined on the next section of this document. All the data has to be JSON encoded. An easy way to validate your data and make sure that it is correctly encoded is to use [JSONLint ](http://jsonlint.com/) website.
 
 
 <table>

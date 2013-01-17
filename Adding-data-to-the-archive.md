@@ -19,6 +19,9 @@ In order to import data to the archive it has to be defined in the following JSO
 
 The data schema for each item is defined on the next section of this document. All the data has to be JSON encoded. An easy way to validate your data and make sure that it is correctly encoded is to use [JSONLint ](http://jsonlint.com/) website.
 
+## Item schema
+
+When making a JSON file with data to be imported to the archive, each item has to be defined according to the schema below.
 
 <table>
     <thead>

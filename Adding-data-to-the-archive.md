@@ -1,0 +1,194 @@
+Zeega has an ingestion queue that can be used to do bulk import of large data sets. We currently support data in the following JSON format:
+
+```
+{
+    "items": [
+        {
+        	// item1 fields
+        },
+        {
+        	// item2 fields
+        }
+    ]
+}
+```
+
+Each item should be defined using the following schema:
+
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Required?</th>
+            <th>Type</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>title</code></td>
+            <td>No</td>
+            <td>string. Max size is 255.</td>
+            <td>The title of the item</td>
+        </tr>
+        <tr>
+            <td><code>description</code></td>
+            <td>No</td>
+            <td>string. Max size is 500.</td>
+            <td>The description of the item</td>
+        </tr>
+        <tr>
+            <td><code>uri</code></td>
+            <td>Yes</td>
+            <td>string. Max size 500 characters.</td>
+            <td>Uri of the item. Used for display and playback. E.g. <a href="http://farm4.staticflickr.com/3340/3576305206_af68d97122_o.jpg">Flickr photo uri</a></td>
+        </tr>
+        <tr>
+            <td><code>attribution_uri</code></td>
+            <td>Yes</td>
+            <td>string. Max size 500 characters.</td>
+            <td>Uri of the item. Used as reference to the original media source. E.g. <a href="http://www.flickr.com/photos/dzeibin/3576305206/">Flickr photo attribution uri</a></td>
+        </tr>
+        <tr>
+            <td><code>archive</code></td>
+            <td>Yes</td>
+            <td>string. Max size 50 characters.</td>
+            <td>Archive to where Item belongs. E.g. Flickr, Reischauer Institute, Youtube, Collection</td>
+        </tr>
+        <tr>
+            <td><code>media_type</code></td>
+            <td>Yes</td>
+            <td>string. Max size 20 characters.</td>
+            <td>Media type of the item. See the "Media and Layer types" section on the data schema <a href="https://github.com/Zeega/Zeega-Core/wiki/Database-schema">documentation</a></td>
+        </tr>
+        <tr>
+            <td><code>layer_type</code></td>
+            <td>Yes</td>
+            <td>string. Max size 20 characters.</td>
+            <td>Layer type of the item. See the "Media and Layer types" section on the data schema <a href="https://github.com/Zeega/Zeega-Core/wiki/Database-schema">documentation</a></td>
+        </tr>
+        <tr>
+            <td><code>thumbnail_url</code></td>
+            <td>No</td>
+            <td>string. Max size 500 characters.</td>
+            <td>Uri to the item's thumbnail</td>
+        </tr>
+        <tr>
+            <td><code>child_items_count</code></td>
+            <td>Yes</td>
+            <td>integer</td>
+            <td>Number of child items. If the item is a collection this field will have the number of items in it.</td>
+        </tr>
+        <tr>
+            <td><code>media_geo_latitude</code></td>
+            <td>No</td>
+            <td>float</td>
+            <td>Item's latitude. Currently using the EPSG:4326 projection.</td>
+        </tr>
+        <tr>
+            <td><code>media_geo_longitude</code></td>
+            <td>No</td>
+            <td>float</td>
+            <td>Item's longitude. Currently using the EPSG:4326 projection.</td>
+        </tr>
+        <tr>
+            <td><code>location</code></td>
+            <td>No</td>
+            <td>string. Max size 100 characters.</td>
+            <td>Item's location name (e.g. city name, street name)</td>
+        </tr>
+        <tr>
+            <td><code>media_date_created</code></td>
+            <td>No</td>
+            <td>datetime</td>
+            <td>Date when item was created on the source. E.g. date extracted from the Flickr API response when adding a photo.</td>
+        </tr>
+        <tr>
+            <td><code>media_date_created_end</code></td>
+            <td>No</td>
+            <td>datetime</td>
+            <td>Complimentary to the media_date_created field for items that don't have a creation date but have a time interval.</td>
+        </tr>
+        <tr>
+            <td><code>media_creator_username</code></td>
+            <td>Yes</td>
+            <td>string. Max size 80 characters.</td>
+            <td>Username at the media source of the user that created the item. <br/> E.g. twitter handle</td>
+        </tr>
+        <tr>
+            <td><code>media_creator_realname</code></td>
+            <td>No</td>
+            <td>string. Max size 80 characters.</td>
+            <td>Real name at the media source of the user that created the item. <br/> E.g. twitter display name</td>
+        </tr>
+        <tr>
+            <td><code>license</code></td>
+            <td>No</td>
+            <td>string. Max size 50 characters.</td>
+            <td>Real name at the media source of the user that created the item. <br/> E.g. twitter display name</td>
+        </tr>
+        <tr>
+            <td><code>attributes</code></td>
+            <td>No</td>
+            <td>JSON array</td>
+            <td>Array of weakly typed attributes</td>
+        </tr>
+        <tr>
+            <td><code>tags</code></td>
+            <td>No</td>
+            <td>JSON array</td>
+            <td>Array of tags</td>
+        </tr>
+        <tr>
+            <td><code>id_at_source</code></td>
+            <td>No</td>
+            <td>string</td>
+            <td>Id of an item at the source. Usefull to do incremental imports when importing large datasets from external databases.</td>
+        </tr>
+         <tr>
+            <td><code>published</code></td>
+            <td>Yes</td>
+            <td>integer</td>
+            <td>0 - private; 1 - approved; 2 - public. Default is 1.</td>
+        </tr>
+    </tbody>
+</table>
+
+
+**Example JSON file**
+
+```
+{
+    "items": [
+        {
+            "username": "",
+            "display_name": "",
+            "title": "Chinese takeout and a werewolf movie on #halloween #planettakeout",
+            "description": "",
+            "text": "",
+            "uri": "http://distilleryimage10.s3.amazonaws.com/55d42ec823be11e28a5c22000a1f8acf_7.jpg",
+            "attribution_uri": "http://instagr.am/p/Rd6wALylKO/",
+            "date_created": "2012-11-06 22:14:39",
+            "media_type": "Image",
+            "layer_type": "Image",
+            "archive": "Instagram",
+            "thumbnail_url": "http://distilleryimage10.s3.amazonaws.com/55d42ec823be11e28a5c22000a1f8acf_5.jpg",
+            "media_geo_latitude": null,
+            "media_geo_longitude": null,
+            "media_date_created": "2012-11-01 00:51:56",
+            "media_date_created_end": null,
+            "media_creator_username": "mmsea",
+            "media_creator_realname": "Megan Mary",
+            "child_items_count": 0,
+            "attributes": [],
+            "child_items": [],
+            "tags": [
+                "halloween",
+                "planettakeout"
+            ],
+        }
+    ]
+}
+
+  ```

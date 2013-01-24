@@ -151,7 +151,7 @@ When making a JSON file with data to be imported to the archive, each item has t
             <td><code>media_creator_realname</code></td>
             <td>No</td>
             <td>string. Max size 80 characters.</td>
-            <td>Real name at the media source of the user that created the item. <br/> E.g. twitter display name</td>
+            <td>Real name at the media source of the user that created the item. If empty, this field is  automatically populated with the name its owner.
         </tr>
         <tr>
             <td><code>license</code></td>

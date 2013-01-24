@@ -1,5 +1,11 @@
 The archive has a set of ingestion commands from the Zeega platform that can be used to bulk import large data sets by the archive administrators.
 
+## Creating a new Archive user
+
+In most cases, every archive has its own user (e.g. [Yahoo! Japan](http://jdarchive.org/en/user/3)). When adding new media to the archive, if it belongs to a new source it's necessary to create a new user and get its id. To create a new user, go to the sign up page, create a regular user and use the profile page to update the thumbnail image and the user bio with the archive description.
+
+The user id (required for the next section) can be retrieved from the url of the user page. In the example above, Yahoo! Japan is user id is 3 and is at the end of the user page.
+
 ## General data import workflow
 
 1. Create a JSON file following the instructions from below on this page

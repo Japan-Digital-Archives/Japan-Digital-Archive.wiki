@@ -76,7 +76,7 @@ The Japan Digital Archive relies heavily on the following frameworks:
 11. Go to [http://beta.jdarchive.org](http://beta.jdarchive.org) and check if everything is OK
 12. Push the stable branch to github `git push origin stable`
 
-## Setting up a new development branch
+## Setting up a new development instance
 
 1. ssh to the development server and go to /var/www/
 2. If you are using github for the first time on this server you need to [generate new ssh keys](https://help.github.com/articles/generating-ssh-keys)
@@ -90,6 +90,10 @@ The Japan Digital Archive relies heavily on the following frameworks:
    `sudo setfacl -R -m u:www-data:rwx -m u:YOUR-USERNAME:rwx app/cache app/logs`
 
    `sudo setfacl -dR -m u:www-data:rwx -m u:YOUR-USERNAME`:rwx app/cache app/logs`
+
+9. Add an .htaccess file to the web directory
+   
+   `cp web/.htaccess_dev web/.htaccess`
 
 9. You're all set!
 

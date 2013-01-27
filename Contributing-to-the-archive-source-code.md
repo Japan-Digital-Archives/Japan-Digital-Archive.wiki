@@ -89,7 +89,7 @@ The Japan Digital Archive relies heavily on the following frameworks:
 
    `sudo setfacl -R -m u:www-data:rwx -m u:YOUR-USERNAME:rwx app/cache app/logs`
 
-   `sudo setfacl -dR -m u:www-data:rwx -m u:YOUR-USERNAME`:rwx app/cache app/logs`
+   `sudo setfacl -dR -m u:www-data:rwx -m u:YOUR-USERNAME:rwx app/cache app/logs`
 
 9. Add an .htaccess file to the web directory
    

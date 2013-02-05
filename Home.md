@@ -2,10 +2,10 @@
 
 [Contributing to the archive source code](wiki/Contributing-to-the-archive-source-code)
 
-[API documentation](https://github.com/Zeega/Zeega-Core/wiki/Zeega-API)
+[API documentation](wiki/Zeega-API)
 
-[Adding data to the archive](https://github.com/Zeega/Japan-Digital-Archive/wiki/Adding-data-to-the-archive)
+[Adding data to the archive](wiki/Adding-data-to-the-archive)
 
 [Database schema](https://github.com/Zeega/Zeega-Core/wiki/Database-schema)
 
-[Technical notes and FAQ](https://github.com/Zeega/Japan-Digital-Archive/wiki/Technical-notes-and-FAQ)
+[Technical notes and FAQ]wiki/Technical-notes-and-FAQ)

@@ -10,14 +10,14 @@ The user id (required for the next section) can be retrieved from the url of the
 
 1. Create a JSON file following the instructions from below on this page
 2. Validate your file with [JSONLint ](http://jsonlint.com/)
-3. Log in to the development server an try to import the data to the database
+3. Log in to the development server and try to import the data to the database
 
     ```
     ssh user@dev.jdarchive.org
     cd /var/www/zeega
-    app/console zeega:persist --file_path=PATH_TO_THE_JSON_FILE --ingestor=console and --user=USER_ID 
+    app/console zeega:persist --file_path=PATH_TO_THE_JSON_FILE --ingestor=console and --user=USER_ID --check_for_duplicates
     ```
-
+    The parameter --check_for_duplicates is optional. When this parameter is used only items that don't exist on the database will be imported. The duplicate check is made using the item URI.
 4. If everything went well and you didn't get any errors from the ingestion command, take a quick look at the database and check if the data seems to be properly encoded.
 5. If the data on the database looks correct trigger a Solr re-index by going to the [Solr Admin page](http://dev.jdarchive.org:8080/solr/#/zeega/dataimport//dataimport), selecting "Verbose", "Clean" and "Commit" and "Execute Import"
 6. When the Solr indexing is finished go to your dev instance (e.g. http://dev.jdarchive.org/your-user/web) and check if data is correct.

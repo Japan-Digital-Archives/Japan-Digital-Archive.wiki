@@ -8,4 +8,4 @@
 
 [Database schema](https://github.com/Zeega/Zeega-Core/wiki/Database-schema)
 
-[Technical notes and FAQ]wiki/Technical-notes-and-FAQ)
+[Technical notes and FAQ](wiki/Technical-notes-and-FAQ)

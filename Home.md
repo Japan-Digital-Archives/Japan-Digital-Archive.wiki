@@ -1,6 +1,6 @@
 ## Developer resources
 
-[Contributing to the archive source code](Contributing-to-the-archive-source-code)
+[Contributing to the archive source code](wiki/Contributing-to-the-archive-source-code)
 
 [API documentation](https://github.com/Zeega/Zeega-Core/wiki/Zeega-API)
 

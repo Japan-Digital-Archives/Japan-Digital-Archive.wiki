@@ -2,7 +2,7 @@
 
 [Contributing to the archive source code](wiki/Contributing-to-the-archive-source-code)
 
-[API documentation](wiki/Zeega-API)
+[API documentation](https://github.com/Zeega/Zeega-Core/wiki/Zeega-API)
 
 [Adding data to the archive](wiki/Adding-data-to-the-archive)
 

@@ -42,7 +42,7 @@ The Japan Digital Archive relies heavily on the following frameworks:
 ## Branch structure
 
 * the [master branch](https://github.com/Zeega/Japan-Digital-Archive/tree/master) has the latest development code 
-* the [stable branch](https://github.com/Zeega/Japan-Digital-Archive/tree/stable) has the code in production at [beta.jdarchive.org](beta.jdarchive.org)
+* the [stable branch](https://github.com/Zeega/Japan-Digital-Archive/tree/stable) has the code in production at [jdarchive.org](jdarchive.org)
 
 ## Making small updates to [jdarchive.org](jdarchive.org) (text, css tweaks, etc)
 
@@ -73,7 +73,7 @@ The Japan Digital Archive relies heavily on the following frameworks:
     
     `app/console cache:clear --env=prod --no-debug`
 
-11. Go to [http://beta.jdarchive.org](http://beta.jdarchive.org) and check if everything is OK
+11. Go to [http://jdarchive.org](http://jdarchive.org) and check if everything is OK
 12. Push the stable branch to github `git push origin stable`
 
 ## Setting up a new development instance

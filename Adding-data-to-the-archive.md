@@ -15,7 +15,7 @@ The user id (required for the next section) can be retrieved from the url of the
     ```
     ssh user@dev.jdarchive.org
     cd /var/www/zeega
-    app/console zeega:persist --file_path=PATH_TO_THE_JSON_FILE --ingestor=console and --user=USER_ID --check_for_duplicates
+    app/console zeega:persist --file_path=PATH_TO_THE_JSON_FILE --ingestor=console --user=USER_ID --check_for_duplicates
     ```
     The parameter --check_for_duplicates is optional. When this parameter is used only items that don't exist on the database will be imported. The duplicate check is made using the item URI.
 

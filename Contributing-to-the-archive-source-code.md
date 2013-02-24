@@ -54,7 +54,7 @@ The Japan Digital Archive relies heavily on the following frameworks:
 4. Make changes to the code
 5. Clear the Symfony cache (the translation files are always cached so if you change them you will have to clear the cache to see the changes)
 
-    `sudo app/console cache:clear`
+    `app/console cache:clear`
 
 6. When you're done, commit your changes and push your branch to Github
 
@@ -72,9 +72,12 @@ The Japan Digital Archive relies heavily on the following frameworks:
 10. Clear the symfony cache
     
     `app/console cache:clear --env=prod --no-debug`
+11. Clear the APC cache
+    
+    `sudo service apache2 reload`
 
-11. Go to [http://jdarchive.org](http://jdarchive.org) and check if everything is OK
-12. Push the stable branch to github `git push origin stable`
+12. Go to [http://jdarchive.org](http://jdarchive.org) and check if everything is OK
+13. Push the stable branch to github `git push origin stable`
 
 ## Setting up a new development instance
 

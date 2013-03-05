@@ -83,7 +83,7 @@ The Japan Digital Archive relies heavily on the following frameworks:
 
 1. ssh to the development server and go to /var/www/
 2. If you are using github for the first time on this server you need to [generate new ssh keys](https://help.github.com/articles/generating-ssh-keys)
-3. Clone the git repository `git@github.com:Zeega/Japan-Digital-Archive.git your-folder-name` 
+3. Clone the git repository `git@github.com:Japan-Digital-Archives/Japan-Digital-Archive.git your-folder-name` 
 4. Enter your new folder `cd your-folder-name`
 5. Create a parameters file `cp app/config/parameters.ini.dist`
 6. Update the parameters file with database settings, etc.

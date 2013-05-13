@@ -9,3 +9,5 @@
 [Database schema](https://github.com/Zeega/Zeega-Core/wiki/Database-schema)
 
 [Technical notes and FAQ](wiki/Technical-notes-and-FAQ)
+
+[Adding a new item type](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/wiki/Adding-a-new-type-of-media-to-the-JDA)

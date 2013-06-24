@@ -79,7 +79,16 @@ The Japan Digital Archive relies heavily on the following frameworks:
 12. Go to [http://jdarchive.org](http://jdarchive.org) and check if everything is OK
 13. Push the stable branch to github `git push origin stable`
 
-## Setting up a new development instance
+## Setting up a new development instance - NEW
+
+0. Make sure a user exists. (`sudo useradd -m USERNAME`) 
+1. `git clone git@github.com:Japan-Digital-Archives/JDA-scripts.git`
+2. `cd JDA-scripts/`
+3. `./createNewDev.sh USERNAME`
+4. `cd /var/www/USERNAME`
+5. Edit app/config/parameters.init, around line 20, you need to change 'ej/web/' to 'USERNAME/web/'
+
+## Setting up a new development instance - OLD
 
 1. ssh to the development server and go to /var/www/
 2. If you are using github for the first time on this server you need to [generate new ssh keys](https://help.github.com/articles/generating-ssh-keys)

@@ -66,7 +66,7 @@ Note: It is highly recommended that only technical team members with experience 
 2. Fetch the branch list from origin `git fetch`
 3. Checkout the branch with your changes `git checkout your-branch-name`
 4. Pull the latest stable branch `git pull origin stable`
-4b. You may have merge conflicts at this point. Either deal with them, or stop what you're doing. run `git checkout stable` and skip to step 8. You will need to bring in someone technical to fix the merge conflicts at this point. BE VERY CAREFUL. 
+   1. You may have merge conflicts at this point. Either deal with them, or stop what you're doing. run `git checkout stable` and skip to step 8. You will need to bring in someone technical to fix the merge conflicts at this point. BE VERY CAREFUL. 
 5. Checkout the stable branch `git checkout stable`
 6. Merge your branch into stable `git merge your-branch-name`
 7. Compress the javascript files `node aggregate_final.js`

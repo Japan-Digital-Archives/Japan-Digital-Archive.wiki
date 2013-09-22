@@ -12,7 +12,8 @@ Every couple of weeks, seeds must be exported to the Internet Archive. This is d
 *Only 1000 items are exported at a time, it is recommended that you keep copying and refreshing the CSV page until it returns blank once*
 
 **Notes**
-1. Once you click the link and the page renders, the "last exported seed" ID will be incremented. Do not leave this page until you have copied the data
+
+1. Once you click the link and the page renders, the "last exported seed" ID will be incremented. Do not leave this page until you have copied the data. 
 2. If you do this and need to re-export a set of seeds, you must change the id found in web/lastExport.txt This file is not in the repository and only located on the production server. You can change this using the `createLastExport.sh` file found in `/var/www/jda`
 
 If you receive an error message stating that lastExport.txt is gone, use `createLastExport.sh` on the production server in `/var/www/jda` to create a new one.

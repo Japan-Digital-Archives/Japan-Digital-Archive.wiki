@@ -15,3 +15,5 @@
 [Development Workflow](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/wiki/Development-Workflow)
 
 [Exporting Seeds](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/wiki/Exporting-Seeds)
+
+[Presentation Editor](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/wiki/Presentation-Editor)

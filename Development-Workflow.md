@@ -22,10 +22,10 @@ Making Minor Edits (to text files, etc.)
 1. Fork the repo
 2. Copy fork to local machine or other dev environment
 3. Set up remote (as above)
-4. Pull the latest stable branch 'git pull main stable'
-5. Create a new branch 'git checkout -b branchname'
+4. Pull the latest stable branch `git pull main stable`
+5. Create a new branch `git checkout -b branchname`
 6. Make changes to file(s)
-7. Double-check what has been changed or not changed 'git status'
-8. Add changes 'git add filename(s)'
-9. Commit changes 'git commit -m "comments"'
+7. Double-check what has been changed or not changed `git status`
+8. Add changes `git add filename(s)`
+9. Commit changes `git commit -m "comments"`
 10. Go to github->yourfork and create a pull request

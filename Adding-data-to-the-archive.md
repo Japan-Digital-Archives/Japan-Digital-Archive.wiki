@@ -22,8 +22,30 @@ The user id (required for the next section) can be retrieved from the url of the
 4. If everything went well and you didn't get any errors from the ingestion command, take a quick look at the database and check if the data seems to be properly encoded.
 5. If the data on the database looks correct trigger a Solr re-index by going to the [Solr Admin page](http://dev.jdarchive.org:8080/solr/#/zeega/dataimport//dataimport), selecting "Verbose", "Clean" and "Commit" and "Execute Import"
 6. When the Solr indexing is finished go to your dev instance (e.g. http://dev.jdarchive.org/your-user/web) and check if data is correct.
-7. If everything looks good you can import the data to production following the steps above on the production server. **Make sure there is data backup before making any changes to the production database**. There are two ways to go about the backups: create a new database snapshot or rely on an existing snapshot. We take daily snapshots of the database on [AWS](https://console.aws.amazon.com/rds). To check when the last snapshot was taken, go to [the snapshots page](https://console.aws.amazon.com/rds/home?region=us-east-1#db-snapshots:) and filter by "Automated Snapshots". To create a new manual snapshot press "Create a new snapshot" and wait for it to complete.
-8. If something went wrong, delete the data from the database (don't do this in production) and re-index Solr again as described in 5.
+7. If everything looks good you can import the data to production, see the following information below
+
+## Importing to production
+
+**Make sure there is data backup before making any changes to the production database**. There are two ways to go about the backups: create a new database snapshot or rely on an existing snapshot. We take daily snapshots of the database on [AWS](https://console.aws.amazon.com/rds). To check when the last snapshot was taken, go to [the snapshots page](https://console.aws.amazon.com/rds/home?region=us-east-1#db-snapshots:) and filter by "Automated Snapshots". To create a new manual snapshot press "Create a new snapshot" and wait for it to complete.
+
+**Note: REALLY IMPORTANT** - Doing this involves re-indexing SOLR. SOLR is flaky and takes about 45~ minutes to complete a re-index, so NEVER do this directly prior to a presentation and most likely, you will only want to do this at night. SOLR may hang while you are importing. In this case, you need to restart it by running `sudo service tomcat7 restart` on the production server. You may also need to do this after a successful import if the web interface is displaying a low count for the total number of items in the archive (IE. under a million)
+
+**MAKE SURE YOU READ THE THING ABOVE BEFORE GOING FORWARD**
+
+**I MEAN IT**
+
+1. ssh into the production server. (174.129.31.158)
+2. Copy your JSON file onto the production server. DO NOT do this through Git. Use something like sftp or scp.
+3. copy your JSON file into `/var/www/zeega`
+4. Change to that directory (ie. `cd /var/www/zeega`)
+5. Run the following command (or something similar based off of your needs) You will need to replace the variables in all caps below.
+```
+app/console zeega:persist --file_path=YOUR_JSONFILE.json --ingestor=console --user=USER_ID --check_for_duplicates
+```
+6. After this is done running, you should go into the production database and make sure everything looks correct. (Do this from the CONSOLE. Not the web)
+7. At this point, SOLR needs to be reloaded. The recommended way to do this is through the web interface. This is not accessible publicly, so you need to setup SSH port tunneling. (google how to do this. It is supported by the default `ssh` program on max/*nix, and on windows can be done through putty) you will need to map a port to port **8080** on production.
+8. Once you have your port tunneling setup, you will likely need to navigate to [http://localhost:8080/solr/#/zeega/dataimport//dataimport](http://localhost:8080/solr/#/zeega/dataimport//dataimport)
+9. Once you are on this page, you need to check the "verbose", "clean", "commit" check boxes and then click the "execute" button. This takes about 45 minutes to run. You will see a status update along the way on this page, so keep the tunnel open. If it ever stops increasing for 20~ minutes, it means it has frozen and you need to restart SOLR.
 
 ## Data format
 

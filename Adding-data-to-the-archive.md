@@ -45,7 +45,7 @@ app/console zeega:persist --file_path=YOUR_JSONFILE.json --ingestor=console --us
 6. After this is done running, you should go into the production database and make sure everything looks correct. (Do this from the CONSOLE. Not the web)
 7. At this point, SOLR needs to be reloaded. The recommended way to do this is through the web interface. This is not accessible publicly, so you need to setup SSH port tunneling. (google how to do this. It is supported by the default `ssh` program on mac/linux, and on windows can be done through putty) you will need to map a port to port **8080** on production.
 8. Once you have your port tunneling setup, you will likely need to navigate to [http://localhost:8080/solr/#/zeega/dataimport//dataimport](http://localhost:8080/solr/#/zeega/dataimport//dataimport)
-9. Once you are on this page, you need to check the "verbose", "clean", "commit" check boxes and then click the "execute" button. This takes about 45 minutes to run. You will see a status update along the way on this page, so keep the tunnel open. If it ever stops increasing for 20~ minutes, it means it has frozen and you need to restart SOLR.
+9. Once you are on this page, you need to check the "verbose", "clean", "commit" check boxes and then click the "execute" button. This takes about 45 minutes to run. You will see a status update along the way on this page, so keep the tunnel open. If it ever stops increasing for 20~ minutes, it means it has frozen and you need to restart SOLR. If you don't know how to do this, try reading that portion above that you were told repeatedly to not skip reading.
 
 ## Data format
 

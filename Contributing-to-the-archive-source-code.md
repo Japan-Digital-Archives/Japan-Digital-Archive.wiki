@@ -60,25 +60,14 @@ The Japan Digital Archive relies heavily on the following frameworks:
 
 **Pushing the new code to production**
 
-Note: It is highly recommended that only technical team members with experience using GIT push to production. Dealing with merge conflicts can be hard, and can cause the site to explode.
+Note: Since all development should be taking place in separate branches and pull requests. **ALL MERGING SHOULD BE DONE FROM THE GITHUB INTERFACE**
+
+The following steps are for once a pull request has been merged into stable.
 
 1. ssh to the production web server and go to `/var/www/jda`
-2. Fetch the branch list from origin `git fetch`
-3. Checkout the branch with your changes `git checkout your-branch-name`
-4. Pull the latest stable branch `git pull origin stable`
-   1. You may have merge conflicts at this point. Either deal with them, or stop what you're doing. run `git checkout stable` and skip to step 8. You will need to bring in someone technical to fix the merge conflicts at this point. BE VERY CAREFUL. 
-5. Checkout the stable branch `git checkout stable`
-6. Merge your branch into stable `git merge your-branch-name`
-7. Compress the javascript files `node aggregate_final.js`
-8. Clear the symfony cache
-    
-    `app/console cache:clear --env=prod --no-debug`
-9. Clear the APC cache
-    
-    `sudo service apache2 reload`
-
-10. Go to [http://jdarchive.org](http://jdarchive.org) and check if everything is OK
-11. Push the stable branch to github `git push origin stable`
+2. `git pull origin stable`
+3. `release` *Note* This is an alias, to see the actual command being run, look in `/home/ubuntu/.bashrc` on production for the alias.
+4. Go to [http://jdarchive.org](http://jdarchive.org) and check if everything is OK
 
 ## Setting up a new development instance - NEW
 

@@ -5,7 +5,7 @@ We've received a number of PDF files over the years that would be great in the a
 # Uploading
 
 1. ssh into production
-2. `cd ~/jda-scripts/pdf/` (*Note:* this is a clone of the [scripts](https://github.com/Japan-Digital-Archives/scripts))
+2. `cd ~/jda-scripts/pdf/` (*Note:* this is a clone of the [scripts](https://github.com/Japan-Digital-Archives/scripts) repo)
 3. Copy all of the PDFs you want to upload into **this** directory. You will probably need to use [scp](http://unixhelp.ed.ac.uk/CGI/man-cgi?scp+1) to do this.
 4. `./uploadPDFs.sh`
 5. If you got any messages saying a document upload has failed, continue to step 6, else skip to 9.

@@ -19,3 +19,5 @@
 [Presentation Editor](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/wiki/Presentation-Editor)
 
 [Adding PDFs](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/wiki/Uploading-PDFs-to-the-archive)
+
+[Updating Entities](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/wiki/Updating-the-Entities)

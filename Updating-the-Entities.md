@@ -1,0 +1,1 @@
+I'll explain later, command is: `php app/console doctrine:generate:entities Zeega/DataBundle`

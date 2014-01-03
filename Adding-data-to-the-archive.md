@@ -34,10 +34,10 @@ The user id (required for the next section) can be retrieved from the url of the
 
 **I MEAN IT**
 
-1. ssh into the production server. (174.129.31.158)
+1. ssh into the production server. (174.129.31.158) Login as ubuntu. Your own SSH key + passphrase must be uploaded in order to log into to ubuntu. 
 2. Copy your JSON file onto the production server. DO NOT do this through Git. Use something like sftp or scp.
-3. copy your JSON file into `/var/www/zeega`
-4. Change to that directory (ie. `cd /var/www/zeega`)
+3. copy your JSON file into `///var/www/zeega`
+4. Change to that directory (ie. `cd ///var/www/zeega`)
 5. Run the following command (or something similar based off of your needs) You will need to replace the variables in all caps below.
 ```
 app/console zeega:persist --file_path=YOUR_JSONFILE.json --ingestor=console --user=USER_ID --check_for_duplicates

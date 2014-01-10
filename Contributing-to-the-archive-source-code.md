@@ -64,7 +64,7 @@ Note: Since all development should be taking place in separate branches and pull
 
 The following steps are for once a pull request has been merged into stable.
 
-1. ssh to the production web server and go to `/var/www/jda`
+1. ssh to the production web server and go to `///var/www/jda`
 2. `git pull origin stable`
 3. `release` *Note* This is an alias, to see the actual command being run, look in `/home/ubuntu/.bashrc` on production for the alias.
 4. Go to [http://jdarchive.org](http://jdarchive.org) and check if everything is OK

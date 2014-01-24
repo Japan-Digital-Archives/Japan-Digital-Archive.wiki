@@ -9,9 +9,10 @@ General Workflow
 2. Either setup a local development environment or contact the tech lead to get [setup on the development server.](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/wiki/Contributing-to-the-archive-source-code#setting-up-a-new-development-instance---new)
 3. In your local copy of your fork, make sure to switch to the stable branch (`git checkout stable`), issue a pull command (`git pull origin stable`) before creating a new branch. This ensures that you are working with the latest copy of the code.
 4. Create a new branch for your feature `git checkout -b newfeature`
-5. Make all changes to this branch, and when you are done and ready to integrate your code, submit a pull request to the main repository.
-6. The tech lead will then review your code.
-7. Once the tech lead is happy with the code, he or she will merge the pull request and [push the changes to production.](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/wiki/Contributing-to-the-archive-source-code#making-small-updates-to-jdarchiveorg-text-css-tweaks-etc)
+5. Make all changes to this branch, commit them using `git commit -a -m "summary of changes"` and push them to your forked repo using `git push origin BRANCHNAME`. If you set up a different name for your remote other than origin, you will have to substitute that name into the command above, and that can be checked using `git remote`. 
+6. When you are done and ready to integrate your code, submit a pull request in your forked repository.
+7. The tech lead will then review your code.
+8. Once the tech lead is happy with the code, he or she will merge the pull request and [push the changes to production.](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/wiki/Contributing-to-the-archive-source-code#making-small-updates-to-jdarchiveorg-text-css-tweaks-etc)
 
 **Do not do development in the main repository**
 

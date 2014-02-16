@@ -10,12 +10,12 @@ You should clone your forked repository on your local machine. That way, on your
 
 ## Making updates
 
-1. On your local machine, open up the git terminal and cd to your git repo. From the stable branch, run `git pull origin stable`, then run `git fetch upstream` and `git merge upstream/stable`. Now your stable branch has the newest production code on it. You can either make changes on stable branch or switch to a different branch. 
+1.  On your local machine, open up the git terminal and cd to your git repo. From the stable branch, run `git pull origin stable`, then run `git fetch upstream` and `git merge upstream/stable`. Now your stable branch has the newest production code on it. You can either make changes on stable branch or switch to a different branch. 
 
 * If you switch to an already existing branch, you will have to merge the upstream code there as well. Use `git checkout BRANCHNAME` and then the pull, fetch, merge commands as above. 
 * If you create a new branch from stable, you will already have the correct code. Use `git checkout -b BRANCHNAME` if you want to make a new branch. 
 
-2. Once in the branch you would like to change, make changes to the code that exists on your local machine.
+2.  Once in the branch you would like to change, make changes to the code that exists on your local machine.
 3. Once you are done, commit your changes `git commit -a -m "message about changes"` 
 4. Push it to your forked repo: `git push origin BRANCHNAME`
 5. SSH into the dev server, cd /var/www/YOURNAME, run `git pull origin BRANCHNAME` - This updates the folder on the dev server with the changes that have just been pushed to your forked repo. 

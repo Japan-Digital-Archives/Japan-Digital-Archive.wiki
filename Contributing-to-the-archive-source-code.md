@@ -15,8 +15,8 @@ You should clone your forked repository on your local machine. That way, on your
 2. Once in the branch you would like to change, make changes to the code that exists on your local machine.
 3. Once you are done, commit your changes `git commit -a -m "message about changes"` 
 4. Push it to your forked repo: `git push origin BRANCHNAME`
-5. SSH into the dev server, cd /var/www/YOURNAME, run `git pull origin BRANCHNAME` - This updates the folder on the dev server with the changes that have just been pushed to your forked repo. 
-6. Check out the changes on your dev server.
+5. SSH into the dev server, `cd /var/www/YOURNAME`, run `git pull origin BRANCHNAME` - This updates the folder on the dev server with the changes that have just been pushed to your forked repo. 
+6. Look at the changes on your dev site.
 7. If everything looks good, then from the github page for your forked repo, you can go to "pull requests" and submit a new pull request. Even if it says "able to merge" - DO NOT MERGE IT. Simply "Open" it. Then, email your Technical Lead so that they can review it. If everything looks right, it will be merged in.
 
 ## Directory structure highlights

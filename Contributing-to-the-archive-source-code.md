@@ -10,7 +10,7 @@ You should clone your forked repository on your local machine. That way, on your
 
 ## Making updates
 
-1. On your local machine, open up the git terminal and cd to your git repo. From the stable branch, run `git pull origin stable`, then run `git fetch upstream` and `git merge upstream/stable`. Now your stable branch has the newest production code on it. You can either make changes on stable branch or switch to a different branch. If you switch to an already existing branch, you will have to merge the upstream code there as well. Use `git checkout BRANCHNAME` and then the pull, fetch, merge commands as above. If you create a new branch from stable, you will already have the correct code. Use `git checkout -b BRANCHNAME` if you want to make a new branch. 
+1. On your local machine, open up the git terminal and cd to your git repo - the clone of your forked repo. From the stable branch, run `git pull origin stable`, then run `git fetch upstream` and `git merge upstream/stable`. Now your stable branch has the newest production code on it. You can either make changes on stable branch or switch to a different branch. If you switch to an already existing branch, you will have to merge the upstream code there as well. Use `git checkout BRANCHNAME` and then the pull, fetch, merge commands as above. If you create a new branch from stable, you will already have the correct code. Use `git checkout -b BRANCHNAME` if you want to make a new branch. 
 
 2. Once in the branch you would like to change, make changes to the code that exists on your local machine.
 3. Once you are done, commit your changes `git commit -a -m "message about changes"` 
@@ -20,6 +20,8 @@ You should clone your forked repository on your local machine. That way, on your
 7. If everything looks good, then from the github page for your forked repo, you can go to "pull requests" and submit a new pull request. Even if it says "able to merge" - DO NOT MERGE IT. Simply "Open" it. Then, email your Technical Lead so that they can review it. If everything looks right, it will be merged in.
 
 ## Initial Dev Server Setup 
+
+On Github, "fork" this repo to your own account: https://github.com/Japan-Digital-Archives/Japan-Digital-Archive
 
 1. ssh into dev.jdarchive.org using the username and password emailed to you.
 2. Once you're sshed in, you'll be in ~/home/USERNAME. From here, generate your ssh key and add it to your github account. [Instructions here] (https://help.github.com/articles/generating-ssh-keys) - Start on step 2, and if you can't get the clip command to work, sftp (not ftp) into the directory to get the contents of the file. For sftp you can use something like pfstp (no GUI) or FileZilla (GUI). 
@@ -35,6 +37,10 @@ You should clone your forked repository on your local machine. That way, on your
 `git checkout YOURNAME` meaning your server username, like "corinne"
 
 `git push -u origin YOURNAME`
+
+5.  If you go to your forked repository, at https://github.com/YOUR-GITHUB-USERNAME-HERE/Japan-Digital-Archive, click the "Clone in Desktop" button on the right hand side under the clone URL. 
+
+6. This will create a local copy of your forked repo on your desktop! This is where you make changes to the code.
 
 What this does: Basically, this checks out the "stable" branch from the JDA repository, so it downloads the code currently in JDA's repository and makes sure that's what all your files look like. But after this, we want to stop associating with the JDA repo, so we rm, or remove, the "origin" - the JDA repo. Next, we make a new origin: your forked repo! However, we still want to be able to pull from the JDA repo in case things change there, so you set the "upstream" there. Then, you checkout a new branch titled with your name so that you make changes THERE, and not on the stable branch, because the stable branch is meant to be like a 'home base' that you don't mess up. Then, you push your branch back to your own fork, so that Github has this branch too. 
 

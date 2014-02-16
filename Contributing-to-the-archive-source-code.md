@@ -1,5 +1,25 @@
 # An introduction to the JDA source code
 
+## The Dev Server, Your Fork, and The Local Machine
+
+On the dev server, each of you have a folder which contains a copy of the website. When you go to http://dev.jdarchive.org/YOURNAME/web/en/home, that website pulls in the contents of your folder on the dev server to create a copy of our main site. 
+
+Your folder on the dev server should be linked to your forked copy of  the JDArchive repo. That is, the "origin" remote is linked to YOUR fork. However, the "upstream" remote is linked to the JDArchive repo. 
+
+You should clone your forked repository on your local machine. That way, on your computer, you have a code base that you can edit with your own text editor.
+
+## Making updates
+
+1. On your local machine, open up the git terminal and cd to your git repo. From the stable branch, run `git pull origin stable`, then run `git fetch upstream` and `git merge upstream/stable`. Now your stable branch has the newest production code on it. You can either make changes on stable branch or switch to a different branch. 
+* If you switch to an already existing branch, you will have to merge the upstream code there as well. Use `git checkout BRANCHNAME` and then the pull, fetch, merge commands as above. 
+* If you create a new branch from stable, you will already have the correct code. Use `git checkout -b BRANCHNAME` if you want to make a new branch. 
+2. Once in the branch you would like to change, make changes to the code that exists on your local machine.
+3. Once you are done, commit your changes `git commit -a -m "message about changes"` 
+4. Push it to your forked repo: `git push origin BRANCHNAME`
+5. SSH into the dev server, cd /var/www/YOURNAME, run `git pull origin BRANCHNAME` - This updates the folder on the dev server with the changes that have just been pushed to your forked repo. 
+6. Check out the changes on your dev server.
+7. If everything looks good, then from the github page for your forked repo, you can go to "pull requests" and submit a new pull request. Even if it says "able to merge" - DO NOT MERGE IT. Simply "Open" it. Then, email your Technical Lead so that they can review it. If everything looks right, it will be merged in.
+
 ## Directory structure highlights
 
     app
@@ -36,76 +56,12 @@ The Japan Digital Archive relies heavily on the following frameworks:
 
 ## Update workflow
 
-* Make changes and make sure that everything works in the development environment.
-* Push changes to production after.
+* Make changes on local machine
+* Push it to forked repo
+* Pull it into dev server and check if it looks good
+* Submit pull request through github
 
 ## Branch structure
 
 * the [master branch](https://github.com/Zeega/Japan-Digital-Archive/tree/master) has the latest development code 
 * the [stable branch](https://github.com/Zeega/Japan-Digital-Archive/tree/stable) has the code in production at [jdarchive.org](jdarchive.org)
-
-## Making small updates to [jdarchive.org](jdarchive.org) (text, css tweaks, etc)
-
-**Making the updates in the development server first**
-
-1. ssh to the development server and go to your /var/www/ folder
-2. Pull the latest stable branch `git pull origin stable`
-3. Create a new branch `git checkout -b your-branch-name`
-4. Make changes to the code
-5. Clear the Symfony cache (the translation files are always cached so if you change them you will have to clear the cache to see the changes)
-
-    `app/console cache:clear`
-
-6. When you're done, commit your changes and push your branch to Github
-
-**Pushing the new code to production**
-
-Note: Since all development should be taking place in separate branches and pull requests. **ALL MERGING SHOULD BE DONE FROM THE GITHUB INTERFACE**
-
-The following steps are for once a pull request has been merged into stable.
-
-1. ssh to the production web server and go to `///var/www/jda`
-2. `git pull origin stable`
-3. `release` *Note* This is an alias, to see the actual command being run, look in `/home/ubuntu/.bashrc` on production for the alias.
-4. Go to [http://jdarchive.org](http://jdarchive.org) and check if everything is OK
-
-## Setting up a new development instance - NEW
-
-0. Make sure a user exists. (`sudo useradd -m USERNAME`) 
-1. `git clone git@github.com:Japan-Digital-Archives/JDA-scripts.git`
-2. `cd JDA-scripts/`
-3. `./createNewDev.sh USERNAME`
-4. `cd /var/www/USERNAME`
-5. Edit app/config/parameters.init, around line 20, you need to change 'ej/web/' to 'USERNAME/web/'
-
-## Setting up a new development instance - OLD
-
-1. ssh to the development server and go to /var/www/
-2. If you are using github for the first time on this server you need to [generate new ssh keys](https://help.github.com/articles/generating-ssh-keys)
-3. Clone the git repository `git@github.com:Japan-Digital-Archives/Japan-Digital-Archive.git your-folder-name` 
-4. Enter your new folder `cd your-folder-name`
-5. Get the stable branch `git fetch origin stable`
-6. Check it out `git checkout stable`
-7. Create your own branch for changes `git checkout -b BRANCH-NAME`
-8. Push it to github `git push origin BRANCH-NAME`
-9. Create a parameters file `cp app/config/parameters.ini.dist app/config/parameters.ini`
-10. Update the parameters file with database settings, etc.
-11. Install the symfony code base `composer install`
-12. Update the cache and log directories permissions
-
-   `sudo setfacl -R -m u:www-data:rwx -m u:YOUR-USERNAME:rwx app/cache app/logs`
-
-   `sudo setfacl -dR -m u:www-data:rwx -m u:YOUR-USERNAME:rwx app/cache app/logs`
-
-13. Add an .htaccess file to the web directory
-   
-   `cp web/.htaccess_dev web/.htaccess`
-
-14. You're all set!
-
-## Creating new users on the development server
-
-1. ssh to the development server
-2. Get root access `sudo su`
-3. `adduser USERNAME`
-4. If the user should have root access run `usermod -a -G admin USERNAME`

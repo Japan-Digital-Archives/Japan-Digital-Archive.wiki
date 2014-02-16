@@ -25,10 +25,15 @@ You should clone your forked repository on your local machine. That way, on your
 2. Once you're sshed in, you'll be in ~/home/USERNAME. From here, generate your ssh key and add it to your github account. [Instructions here] (https://help.github.com/articles/generating-ssh-keys) - Start on step 2, and if you can't get the clip command to work, sftp (not ftp) into the directory to get the contents of the file. For sftp you can use something like pfstp (no GUI) or FileZilla (GUI). 
 3. Next, cd into ~/var/www/USERNAME. 
 4. Run `git checkout stable`
+
 `git remote rm origin`
+
 `git remote add origin "git@github.com:YOUR-GITHUB-USERNAME/Japan-Digital-Archive.git"`
+
 `git remote add upstream "git@github.com/Japan-Digital-Archives/Japan-Digital-Archive.git"`
-`git checkout YOURNAME` meaning your server username, like `corinne`
+
+`git checkout YOURNAME` meaning your server username, like "corinne"
+
 `git push -u origin YOURNAME`
 
 What this does: Basically, this checks out the "stable" branch from the JDA repository, so it downloads the code currently in JDA's repository and makes sure that's what all your files look like. But after this, we want to stop associating with the JDA repo, so we rm, or remove, the "origin" - the JDA repo. Next, we make a new origin: your forked repo! However, we still want to be able to pull from the JDA repo in case things change there, so you set the "upstream" there. Then, you checkout a new branch titled with your name so that you make changes THERE, and not on the stable branch, because the stable branch is meant to be like a 'home base' that you don't mess up. Then, you push your branch back to your own fork, so that Github has this branch too. 

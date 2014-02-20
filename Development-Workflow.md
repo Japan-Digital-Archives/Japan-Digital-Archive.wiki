@@ -29,4 +29,5 @@ Making Minor Edits (to text files, etc.)
 7. Double-check what has been changed or not changed `git status`
 8. Add changes `git add filename(s)`
 9. Commit changes `git commit -m "comments"`
-10. Go to github->yourfork and create a pull request
+10. Push the changes `git push origin minorfixes`
+11. Go to github->yourfork and create a pull request

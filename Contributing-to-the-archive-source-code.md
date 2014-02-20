@@ -44,6 +44,17 @@ On Github, "fork" this repo to your own account: https://github.com/Japan-Digita
 
 What this does: Basically, this checks out the "stable" branch from the JDA repository, so it downloads the code currently in JDA's repository and makes sure that's what all your files look like. But after this, we want to stop associating with the JDA repo, so we rm, or remove, the "origin" - the JDA repo. Next, we make a new origin: your forked repo! However, we still want to be able to pull from the JDA repo in case things change there, so you set the "upstream" there. Then, you checkout a new branch titled with your name so that you make changes THERE, and not on the stable branch, because the stable branch is meant to be like a 'home base' that you don't mess up. Then, you push your branch back to your own fork, so that Github has this branch too. 
 
+**Pushing the new code to production**
+
+Note: Since all development should be taking place in separate branches and pull requests. **ALL MERGING SHOULD BE DONE FROM THE GITHUB INTERFACE**
+
+The following steps are for once a pull request has been merged into stable.
+
+1. ssh to the production web server and go to `///var/www/jda`
+2. `git pull origin stable`
+3. `release` *Note* This is an alias, to see the actual command being run, look in `/home/ubuntu/.bashrc` on production for the alias.
+4. Go to [http://jdarchive.org](http://jdarchive.org) and check if everything is OK
+
 ## Directory structure highlights
 
     app

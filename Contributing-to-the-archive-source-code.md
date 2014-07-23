@@ -36,15 +36,17 @@ On Github, "fork" this repo to your own account: https://github.com/Japan-Digita
 
 `git remote add upstream "git@github.com/Japan-Digital-Archives/Japan-Digital-Archive.git"`
 
-`git checkout YOURNAME` meaning your server username, like "corinne"
+To start a new branch and push it to github: 
 
-`git push -u origin YOURNAME`
+`git checkout -b BRANCHNAME` 
+
+`git push -u origin BRANCHNAME`
 
 5.  If you go to your forked repository, at https://github.com/YOUR-GITHUB-USERNAME-HERE/Japan-Digital-Archive, click the "Clone in Desktop" button on the right hand side under the clone URL. 
 
 6. This will create a local copy of your forked repo on your desktop! This is where you make changes to the code.
 
-What this does: Basically, this checks out the "stable" branch from the JDA repository, so it downloads the code currently in JDA's repository and makes sure that's what all your files look like. But after this, we want to stop associating with the JDA repo, so we rm, or remove, the "origin" - the JDA repo. Next, we make a new origin: your forked repo! However, we still want to be able to pull from the JDA repo in case things change there, so you set the "upstream" there. Then, you checkout a new branch titled with your name so that you make changes THERE, and not on the stable branch, because the stable branch is meant to be like a 'home base' that you don't mess up. Then, you push your branch back to your own fork, so that Github has this branch too. 
+What all this does: Basically, this checks out the "stable" branch from the JDA repository, so it downloads the code currently in JDA's repository and makes sure that's what all your files look like. But after this, we want to stop associating with the JDA repo, so we rm, or remove, the "origin" - the JDA repo. Next, we make a new origin: your forked repo! However, we still want to be able to pull from the JDA repo in case things change there, so you set the "upstream" there. Then, you checkout a new branch titled something different so that you make changes THERE, and not on the stable branch, because the stable branch is meant to be like a 'home base' that you don't mess up. Then, you push your branch back to your own fork, so that Github has this branch too. 
 
 **Pushing the new code to production**
 

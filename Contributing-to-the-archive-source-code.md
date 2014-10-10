@@ -1,13 +1,5 @@
 # An introduction to the JDA source code
 
-## The Dev Server, Your Fork, and The Local Machine
-
-On the dev server, each of you have a folder which contains a copy of the website. When you go to http://dev.jdarchive.org/YOURNAME/web/en/home, that website pulls in the contents of your folder on the dev server to create a copy of our main site. 
-
-Your folder on the dev server should be linked to your forked copy of  the JDArchive repo. That is, the "origin" remote is linked to YOUR fork. However, the "upstream" remote is linked to the JDArchive repo. 
-
-You should clone your forked repository on your local machine. That way, on your computer, you have a code base that you can edit with your own text editor.
-
 ## Making updates
 
 Note: For these instructions, I'm assuming you're on "stable" - if you're not on stable, substitute your branch name into these instructions for "stable" (except for when they say "upstream/stable")
@@ -80,6 +72,15 @@ The following steps are for once a pull request has been merged into stable.
                                               |    |__ Zeega instance                     
                                               |    |__ JDA instance
                                               solr       
+
+## The Dev Server, Your Fork, and The Local Machine
+
+On the dev server, each of you have a folder which contains a copy of the website. When you go to http://dev.jdarchive.org/YOURNAME/web/en/home, that website pulls in the contents of your folder on the dev server to create a copy of our main site. 
+
+Your folder on the dev server should be linked to your forked copy of  the JDArchive repo. That is, the "origin" remote is linked to YOUR fork. However, the "upstream" remote is linked to the JDArchive repo. 
+
+You should clone your forked repository on your local machine. That way, on your computer, you have a code base that you can edit with your own text editor.
+
 
 ## Software libraries and frameworks used
 

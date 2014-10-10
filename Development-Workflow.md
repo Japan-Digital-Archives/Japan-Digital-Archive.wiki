@@ -1,7 +1,13 @@
 JDA Development
 =================
 
-The JDA project uses the standard fork & pull request form of development. However, due to the somewhat complicated nature of our server setup, a dev environment must either be built manually on a local machine or a new dev environment must be setup on the dev server by the project lead.
+## The Dev Server, Your Fork, and The Local Machine
+
+On the dev server, each of you have a folder which contains a copy of the website. When you go to http://dev.jdarchive.org/YOURNAME/web/en/home, that website pulls in the contents of your folder on the dev server to create a copy of our main site. 
+
+Your folder on the dev server should be linked to your forked copy of  the JDArchive repo. That is, the "origin" remote is linked to YOUR fork. However, the "upstream" remote is linked to the JDArchive repo. 
+
+You should clone your forked repository on your local machine. That way, on your computer, you have a code base that you can edit with your own text editor.
 
 ## Initial Dev Server Setup 
 

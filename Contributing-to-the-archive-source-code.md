@@ -13,10 +13,13 @@ You should clone your forked repository on your local machine. That way, on your
 Note: For these instructions, I'm assuming you're on "stable" - if you're not on stable, substitute your branch name into these instructions for "stable" (except for when they say "upstream/stable")
 
 1. **On your local machine**, open up gitbash/terminal and cd to your git repo - the clone of your forked repo. Use `cd directory_name` to enter that directory. 
+
 2. From the stable branch, run `git pull origin stable`, then run `git fetch upstream` and `git merge upstream/stable`. Now your local machine has the newest production code on it.
+
 3. TO MAKE CHANGES: you can either make changes on stable branch or switch to a different branch. If you switch to an already existing branch, _you will have to merge the upstream code there as well (repeat step 2)_ . If you create a new branch from stable, you will already have the correct code. Use `git checkout -b BRANCHNAME` if you want to make a new branch. Use `git checkout BRANCHNAME` to switch to an existing one (and then repeat step 2!). 
 
 4. Once in the branch you would like to change, use your preferred text editor on your local machine to make changes to the code. 
+
 5. Once you are done, commit your changes `git commit -a -m "message about changes"` 
 
 6. Push it to your forked repo: `git push origin stable` or `git push origin BRANCHNAME` if not on stable.
@@ -38,13 +41,19 @@ Note: For these instructions, I'm assuming you're on "stable" - if you're not on
 1. On Github, "fork" this repo to your own account: https://github.com/Japan-Digital-Archives/Japan-Digital-Archive
 
 2. ssh into dev.jdarchive.org using the username and password emailed to you. Enter `passwd` to change your password to something secure that isn't the default password emailed to you. 
+
 3. Once you're sshed in, you'll be in ~/home/USERNAME. From here, generate your ssh key and add it to your github account. [Instructions here] (https://help.github.com/articles/generating-ssh-keys) - Start on step 2, and if you can't get the clip command to work, sftp (not ftp) into the directory to get the contents of the file. (For sftp you can use something like pfstp (no GUI) or FileZilla (GUI))
 
 4. Next, `cd /var/www/`. Then do `ls` and you should see a lot names - that means you're in the right spot. 
+
 5. Get the **SSH** clone url of your forked repo (its on your forked repo's github page, but click SSH to get the right URL): it should be like git@github.com:username/Japan-Digital-Archive.git
+
 6. In `/var/www`, do `git clone CLONE-URL **username**` - the username is important because that will make a folder called your name, like all the other folders.
-7. `cd username` so that you are in your folder. 
+
+7. `cd username` so that you are in your folder.
+ 
 8. Check `git remote -v` - it may have the origin and upstream remotes if you set them up on your local machine already, but I can't remember if those transfer.
+
 9. If you don't have the following remotes, add then:
 
 `git remote add origin "git@github.com:YOUR-GITHUB-USERNAME/Japan-Digital-Archive.git"`

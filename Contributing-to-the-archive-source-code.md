@@ -36,7 +36,11 @@ Note: For these instructions, I'm assuming you're on "stable" - if you're not on
 
 12. Then from the github page for your forked repo, you can go to "pull requests" and submit a new pull request. Even if it says "able to merge" - DO NOT MERGE IT. Simply "Open" it. Then, email your Technical Lead so that they can review it. If everything looks right, it will be merged in.
 
-
+**Basically this amounts to the following:**
+* Make changes on local machine
+* Push it to forked repo
+* Pull it into dev server and check if it looks good
+* Submit pull request through github
 
 ## Pushing the new code to production
 
@@ -83,12 +87,6 @@ The Japan Digital Archive relies heavily on the following frameworks:
 * [Symfony 2](http://symfony.com/doc/current/index.html)
 * [backbone.js](http://backbonejs.org/)
 
-## Update workflow
-
-* Make changes on local machine
-* Push it to forked repo
-* Pull it into dev server and check if it looks good
-* Submit pull request through github
 
 ## Branch structure
 

@@ -3,36 +3,41 @@ JDA Development
 
 The JDA project uses the standard fork & pull request form of development. However, due to the somewhat complicated nature of our server setup, a dev environment must either be built manually on a local machine or a new dev environment must be setup on the dev server by the project lead.
 
-General Workflow
------------------
-1. [Fork the repo](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/fork)
-2. Either setup a local development environment or contact the tech lead to get [setup on the development server.](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/wiki/Contributing-to-the-archive-source-code#setting-up-a-new-development-instance---new)
-3. In your local copy of your fork, make sure to switch to the stable branch (`git checkout stable`), issue a pull command (`git pull origin stable`) before creating a new branch. This ensures that you are working with the latest copy of the code.
-4. Create a new branch for your feature `git checkout -b newfeature`
-5. Make all changes to this branch, commit them using `git commit -a -m "summary of changes"` and push them to your forked repo using `git push origin BRANCHNAME`. If you set up a different name for your remote other than origin, you will have to substitute that name into the command above, and that can be checked using `git remote`. 
-6. When you are done and ready to integrate your code, submit a pull request in your forked repository.
-7. The tech lead will then review your code.
-8. Once the tech lead is happy with the code, he or she will merge the pull request and [push the changes to production.](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/wiki/Contributing-to-the-archive-source-code#making-small-updates-to-jdarchiveorg-text-css-tweaks-etc)
+## Initial Dev Server Setup 
 
-**Do not do development in the main repository**
+1. On Github, "fork" this repo to your own account: https://github.com/Japan-Digital-Archives/Japan-Digital-Archive
 
-**Note**: When setting up the accounts on the dev server, you will need to make sure the cloned repo for a given user has the correct settings for the origin remote. You may need to edit `/var/www/USERNAME/.git/config` and change the line under `[remote "origin"]` that starts `url = ...` to point to the appropriate repository. 99% of the time, this will be a url that looks like https://github.com/GITHUB_USERNAME/Japan-Digital-Archive
+2. SSH into the dev server either from putty (PC) or terminal (MAC/Linux). On putty enter `dev.jdarchive.org` as the host, hit connect, then enter username and password emailed to you. On terminal, use `ssh username@dev.jdarchive.org` from the terminal and it will prompt you for the password.
 
-Making Minor Edits (to text files, etc.)
------------------
-1. Fork the repo
-2. Copy fork to local machine or other dev environment
-3. Set up remote (as above)
-4. Pull the latest stable branch `git pull main stable`
-5. Create a new branch `git checkout -b branchname`
-6. Make changes to file(s)
-7. Double-check what has been changed or not changed `git status`
-8. Add changes `git add filename(s)`
-9. Commit changes `git commit -m "comments"`
-10. Push the changes `git push origin minorfixes`
-11. Go to github->yourfork and create a pull request
+3. Type in `passwd` and hit enter, this will prompt you to change your password to something secure that isn't the default password emailed to you. 
 
-Creating New Development Instance
+4. Once you're sshed in, you'll be in ~/home/USERNAME. From here, generate your ssh key and add it to your github account. [Instructions here] (https://help.github.com/articles/generating-ssh-keys) - Start on step 2, and if you can't get the clip command to work, sftp (not ftp) into the directory to get the contents of the file. (For sftp you can use something like pfstp (no GUI) or FileZilla (GUI))
+
+5. Next, `cd /var/www/`. Then do `ls` and you should see a lot names - that means you're in the right spot. 
+
+6. Get the **SSH** clone url of your forked repo (its on your forked repo's github page in the lower right, but click SSH to get the right URL): it should be like git@github.com:username/Japan-Digital-Archive.git
+
+7. In `/var/www`, do `git clone CLONE-URL **username**` - the username is important because that will make a folder called your name, like all the other folders.
+
+8. `cd username` so that you are in your folder.
+ 
+9. Check `git remote -v` - it may have the origin and upstream remotes if you set them up on your local machine already, but I can't remember if those transfer.
+
+10. If you don't have the following remotes, add them with:
+`git remote add origin "git@github.com:YOUR-GITHUB-USERNAME/Japan-Digital-Archive.git"`
+`git remote add upstream "git@github.com/Japan-Digital-Archives/Japan-Digital-Archive.git"`
+
+11. Type and enter the following: 
+`cp ../corinne/app/config/parameters.ini app/config/`
+`cp ../corinne/web/.htaccess web/` 
+`sudo setfacl -R -m u:www-data:rwx -m u:$1:rwx app/cache app/logs`
+`sudo setfacl -dR -m u:www-data:rwx -m u:$1:rwx app/cache app/logs`
+
+
+12. Check if http://dev.jdarchive.org/USERNAME/web/en/home works! It should look like the regular jdarchive homepage. 
+
+
+For Lead: Creating New Development Instance
 -----------------
 1. ssh into dev server
 2. `sudo adduser username`

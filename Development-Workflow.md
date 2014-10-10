@@ -25,12 +25,16 @@ The JDA project uses the standard fork & pull request form of development. Howev
 
 10. If you don't have the following remotes, add them with:
 >  `git remote add origin "git@github.com:YOUR-GITHUB-USERNAME/Japan-Digital-Archive.git"`
+
 >  `git remote add upstream "git@github.com/Japan-Digital-Archives/Japan-Digital-Archive.git"`
 
 11. Type and enter the following: 
 > `cp ../corinne/app/config/parameters.ini app/config/`
+
 > `cp ../corinne/web/.htaccess web/` 
+
 > `sudo setfacl -R -m u:www-data:rwx -m u:$1:rwx app/cache app/logs`
+
 > `sudo setfacl -dR -m u:www-data:rwx -m u:$1:rwx app/cache app/logs`
 
 

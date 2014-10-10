@@ -31,3 +31,10 @@ Making Minor Edits (to text files, etc.)
 9. Commit changes `git commit -m "comments"`
 10. Push the changes `git push origin minorfixes`
 11. Go to github->yourfork and create a pull request
+
+Creating New Development Instance
+-----------------
+1. ssh into dev server
+2. `sudo adduser username`
+3. Enter default password, enter default for everything else
+4. To give sudo access: `sudo usermod -a -G sudo username`

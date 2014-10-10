@@ -23,13 +23,13 @@ Note: For these instructions, I'm assuming you're on "stable" - if you're not on
 
 7. TO UPDATE/VIEW ON DEV SERVER: SSH into the dev server either from putty (PC) or terminal (MAC). On putty enter `dev.jdarchive.org` as the host, hit connect, then enter username and password. On mac, use `ssh username@dev.jdarchive.org` from the terminal. 
 
-8. When you first log on, you will be in /home/username. Step back with `cd ..` twice, then `cd /var/www/YOURNAME`.
+8. When you first log on, you will be in /home/username. Go to your repo with `cd /var/www/YOURNAME`.
 
 9. TO UPDATE: run `git pull origin stable` or `git pull origin BRANCHNAME`- You want to pull from wherever you make the changes you wish to view. This updates your folder on the dev server with the changes that you just pushed to your forked repo. 
 
 10. Look at the changes on your dev site.
 
-11. If you're on a branch other than stable, and you want these changes to be on your stable branch, merge the branch into your stable. I only want to be merging things in from stable branches, so please do not skip this. 
+11. IF YOU WANT TO MAKE THESE CHANGES TO PRODUCTION: If you're on a branch other than stable, then on your local machine, merge the branch into your stable and push to your github. I only want to be merging things in from stable branches, so please do not skip this. It's also good so that you have the right code on your stable branch.  
 
 12. Then from the github page for your forked repo, you can go to "pull requests" and submit a new pull request. Even if it says "able to merge" - DO NOT MERGE IT. Simply "Open" it. Then, email your Technical Lead so that they can review it. If everything looks right, it will be merged in.
 
@@ -37,7 +37,7 @@ Note: For these instructions, I'm assuming you're on "stable" - if you're not on
 
 1. On Github, "fork" this repo to your own account: https://github.com/Japan-Digital-Archives/Japan-Digital-Archive
 
-2. ssh into dev.jdarchive.org using the username and password emailed to you.
+2. ssh into dev.jdarchive.org using the username and password emailed to you. Enter `passwd` to change your password to something secure that isn't the default password emailed to you. 
 3. Once you're sshed in, you'll be in ~/home/USERNAME. From here, generate your ssh key and add it to your github account. [Instructions here] (https://help.github.com/articles/generating-ssh-keys) - Start on step 2, and if you can't get the clip command to work, sftp (not ftp) into the directory to get the contents of the file. (For sftp you can use something like pfstp (no GUI) or FileZilla (GUI))
 
 4. Next, `cd /var/www/`. Then do `ls` and you should see a lot names - that means you're in the right spot. 

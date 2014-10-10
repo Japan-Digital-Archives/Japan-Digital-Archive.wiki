@@ -40,25 +40,30 @@ Note: For these instructions, I'm assuming you're on "stable" - if you're not on
 
 1. On Github, "fork" this repo to your own account: https://github.com/Japan-Digital-Archives/Japan-Digital-Archive
 
-2. ssh into dev.jdarchive.org using the username and password emailed to you. Enter `passwd` to change your password to something secure that isn't the default password emailed to you. 
+2. SSH into the dev server either from putty (PC) or terminal (MAC/Linux). On putty enter `dev.jdarchive.org` as the host, hit connect, then enter username and password emailed to you. On terminal, use `ssh username@dev.jdarchive.org` from the terminal and it will prompt you for the password.
 
-3. Once you're sshed in, you'll be in ~/home/USERNAME. From here, generate your ssh key and add it to your github account. [Instructions here] (https://help.github.com/articles/generating-ssh-keys) - Start on step 2, and if you can't get the clip command to work, sftp (not ftp) into the directory to get the contents of the file. (For sftp you can use something like pfstp (no GUI) or FileZilla (GUI))
+3. Type in `passwd` and hit enter, this will prompt you to change your password to something secure that isn't the default password emailed to you. 
 
-4. Next, `cd /var/www/`. Then do `ls` and you should see a lot names - that means you're in the right spot. 
+4. Once you're sshed in, you'll be in ~/home/USERNAME. From here, generate your ssh key and add it to your github account. [Instructions here] (https://help.github.com/articles/generating-ssh-keys) - Start on step 2, and if you can't get the clip command to work, sftp (not ftp) into the directory to get the contents of the file. (For sftp you can use something like pfstp (no GUI) or FileZilla (GUI))
 
-5. Get the **SSH** clone url of your forked repo (its on your forked repo's github page, but click SSH to get the right URL): it should be like git@github.com:username/Japan-Digital-Archive.git
+5. Next, `cd /var/www/`. Then do `ls` and you should see a lot names - that means you're in the right spot. 
 
-6. In `/var/www`, do `git clone CLONE-URL **username**` - the username is important because that will make a folder called your name, like all the other folders.
+6. Get the **SSH** clone url of your forked repo (its on your forked repo's github page in the lower right, but click SSH to get the right URL): it should be like git@github.com:username/Japan-Digital-Archive.git
 
-7. `cd username` so that you are in your folder.
+7. In `/var/www`, do `git clone CLONE-URL **username**` - the username is important because that will make a folder called your name, like all the other folders.
+
+8. `cd username` so that you are in your folder.
  
-8. Check `git remote -v` - it may have the origin and upstream remotes if you set them up on your local machine already, but I can't remember if those transfer.
+9. Check `git remote -v` - it may have the origin and upstream remotes if you set them up on your local machine already, but I can't remember if those transfer.
 
-9. If you don't have the following remotes, add then:
+10. If you don't have the following remotes, add them:
 
 `git remote add origin "git@github.com:YOUR-GITHUB-USERNAME/Japan-Digital-Archive.git"`
 
 `git remote add upstream "git@github.com/Japan-Digital-Archives/Japan-Digital-Archive.git"`
+
+11. Check if http://dev.jdarchive.org/USERNAME/web/en/home works! It should look like the regular jdarchive homepage. 
+
 
 
 

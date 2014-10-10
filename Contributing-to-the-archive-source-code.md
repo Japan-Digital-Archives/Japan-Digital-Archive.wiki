@@ -10,45 +10,50 @@ You should clone your forked repository on your local machine. That way, on your
 
 ## Making updates
 
-Note: For these instructions, I'm assuming you're on "stable" - if you're not on stable, switch every instance of "stable" (except for upstream/stable) to whatever your branch name is. It doesn't really matter what branch you're on, as long as you ALWAYS are merging from upstream and pushing+pull-requesting whatever changes you make. Make sure your branch never gets to "1 commit ahead of stable" or anything like it. Merge it in.
+Note: For these instructions, I'm assuming you're on "stable" - if you're not on stable, substitute your branch name into these instructions for "stable" (except for when they say "upstream/stable")
 
-1. On your local machine, open up the git terminal and cd to your git repo - the clone of your forked repo. From the stable branch, run `git pull origin stable`, then run `git fetch upstream` and `git merge upstream/stable`. Now your stable branch has the newest production code on it. You can either make changes on stable branch or switch to a different branch. If you switch to an already existing branch, you will have to merge the upstream code there as well. Use `git checkout BRANCHNAME` and then the pull, fetch, merge commands as above. If you create a new branch from stable, you will already have the correct code. Use `git checkout -b BRANCHNAME` if you want to make a new branch. 
+1. **On your local machine**, open up gitbash/terminal and cd to your git repo - the clone of your forked repo. Use `cd directory_name` to enter that directory. 
+2. From the stable branch, run `git pull origin stable`, then run `git fetch upstream` and `git merge upstream/stable`. Now your stable branch has the newest production code on it.
+3. TO MAKE CHANGES: you can either make changes on stable branch or switch to a different branch. If you switch to an already existing branch, _you will have to merge the upstream code there as well (repeat step 2)_ . If you create a new branch from stable, you will already have the correct code. Use `git checkout -b BRANCHNAME` if you want to make a new branch. Use `git checkout BRANCHNAME` to switch to an existing one (and then repeat step 2!). 
 
-2. Once in the branch you would like to change, make changes to the code that exists on your local machine.
-3. Once you are done, commit your changes `git commit -a -m "message about changes"` 
-4. Push it to your forked repo: `git push origin BRANCHNAME`
-5. SSH into the dev server, `cd /var/www/YOURNAME`, run `git pull origin BRANCHNAME` - This updates the folder on the dev server with the changes that have just been pushed to your forked repo. 
-6. Look at the changes on your dev site.
-7. If everything looks good, then from the github page for your forked repo, you can go to "pull requests" and submit a new pull request. Even if it says "able to merge" - DO NOT MERGE IT. Simply "Open" it. Then, email your Technical Lead so that they can review it. If everything looks right, it will be merged in.
+4. Once in the branch you would like to change, use your preferred text editor on your local machine to make changes to the code. 
+5. Once you are done, commit your changes `git commit -a -m "message about changes"` 
+
+6. Push it to your forked repo: `git push origin stable` or `git push origin BRANCHNAME` if not on stable.
+
+7. TO UPDATE/VIEW ON DEV SERVER: SSH into the dev server either from putty (PC) or terminal (MAC). On putty enter `dev.jdarchive.org` as the host, hit connect, then enter username and password. On mac, use `ssh username@dev.jdarchive.org` from the terminal. 
+
+8. When you first log on, you will be in /home/username. Step back with `cd ..` twice, then `cd /var/www/YOURNAME`.
+
+9. TO UPDATE: run `git pull origin stable` or `git pull origin BRANCHNAME`- You want to pull from wherever you make the changes you wish to view. This updates your folder on the dev server with the changes that you just pushed to your forked repo. 
+
+10. Look at the changes on your dev site.
+
+11. If you're on a branch other than stable, and you want these changes to be on your stable branch, merge the branch into your stable. I only want to be merging things in from stable branches, so please do not skip this. 
+
+12. Then from the github page for your forked repo, you can go to "pull requests" and submit a new pull request. Even if it says "able to merge" - DO NOT MERGE IT. Simply "Open" it. Then, email your Technical Lead so that they can review it. If everything looks right, it will be merged in.
 
 ## Initial Dev Server Setup 
 
-On Github, "fork" this repo to your own account: https://github.com/Japan-Digital-Archives/Japan-Digital-Archive
+1. On Github, "fork" this repo to your own account: https://github.com/Japan-Digital-Archives/Japan-Digital-Archive
 
-1. ssh into dev.jdarchive.org using the username and password emailed to you.
-2. Once you're sshed in, you'll be in ~/home/USERNAME. From here, generate your ssh key and add it to your github account. [Instructions here] (https://help.github.com/articles/generating-ssh-keys) - Start on step 2, and if you can't get the clip command to work, sftp (not ftp) into the directory to get the contents of the file. For sftp you can use something like pfstp (no GUI) or FileZilla (GUI). 
-3. Next, cd into ~/var/www/USERNAME. 
-4. Run `git checkout stable`
+2. ssh into dev.jdarchive.org using the username and password emailed to you.
+3. Once you're sshed in, you'll be in ~/home/USERNAME. From here, generate your ssh key and add it to your github account. [Instructions here] (https://help.github.com/articles/generating-ssh-keys) - Start on step 2, and if you can't get the clip command to work, sftp (not ftp) into the directory to get the contents of the file. (For sftp you can use something like pfstp (no GUI) or FileZilla (GUI))
 
-`git remote rm origin`
+4. Next, `cd /var/www/`. Then do `ls` and you should see a lot names - that means you're in the right spot. 
+5. Get the **SSH** clone url of your forked repo (its on your forked repo's github page, but click SSH to get the right URL): it should be like git@github.com:username/Japan-Digital-Archive.git
+6. In `/var/www`, do `git clone CLONE-URL **username**` - the username is important because that will make a folder called your name, like all the other folders.
+7. `cd username` so that you are in your folder. 
+8. Check `git remote -v` - it may have the origin and upstream remotes if you set them up on your local machine already, but I can't remember if those transfer.
+9. If you don't have the following remotes, add then:
 
 `git remote add origin "git@github.com:YOUR-GITHUB-USERNAME/Japan-Digital-Archive.git"`
 
 `git remote add upstream "git@github.com/Japan-Digital-Archives/Japan-Digital-Archive.git"`
 
-To start a new branch and push it to github: 
 
-`git checkout -b BRANCHNAME` 
 
-`git push -u origin BRANCHNAME`
-
-5.  If you go to your forked repository, at https://github.com/YOUR-GITHUB-USERNAME-HERE/Japan-Digital-Archive, click the "Clone in Desktop" button on the right hand side under the clone URL. 
-
-6. This will create a local copy of your forked repo on your desktop! This is where you make changes to the code.
-
-What all this does: Basically, this checks out the "stable" branch from the JDA repository, so it downloads the code currently in JDA's repository and makes sure that's what all your files look like. But after this, we want to stop associating with the JDA repo, so we rm, or remove, the "origin" - the JDA repo. Next, we make a new origin: your forked repo! However, we still want to be able to pull from the JDA repo in case things change there, so you set the "upstream" there. Then, you checkout a new branch titled something different so that you make changes THERE, and not on the stable branch, because the stable branch is meant to be like a 'home base' that you don't mess up. Then, you push your branch back to your own fork, so that Github has this branch too. 
-
-**Pushing the new code to production**
+## Pushing the new code to production
 
 Note: Since all development should be taking place in separate branches and pull requests. **ALL MERGING SHOULD BE DONE FROM THE GITHUB INTERFACE**
 

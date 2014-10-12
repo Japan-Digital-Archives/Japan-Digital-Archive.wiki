@@ -23,7 +23,7 @@ You should clone your forked repository on your local machine. That way, on your
 
 6. Get the **SSH** clone url of your forked repo (its on your forked repo's github page in the lower right, but click SSH to get the right URL): it should be like git@github.com:username/Japan-Digital-Archive.git
 
-7. In `/var/www`, do `git clone CLONE-URL **username**` - the username is important because that will make a folder called your name, like all the other folders.
+7. In `/var/www`, do `git clone CLONE-URL YOURUSERNAME` - the username is important because that will make a folder called your name, like all the other folders.
 
 8. `cd username` so that you are in your folder.
  

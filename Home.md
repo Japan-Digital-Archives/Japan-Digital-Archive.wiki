@@ -12,7 +12,7 @@
 
 [Adding a new item type](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/wiki/Adding-a-new-type-of-media-to-the-JDA)
 
-[Development Workflow](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/wiki/Development-Workflow)
+[Development Setup](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/wiki/Development-Setup)
 
 [Exporting Seeds](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/wiki/Exporting-Seeds)
 

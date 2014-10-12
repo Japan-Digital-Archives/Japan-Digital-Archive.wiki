@@ -17,7 +17,7 @@ You should clone your forked repository on your local machine. That way, on your
 
 3. Type in `passwd` and hit enter, this will prompt you to change your password to something secure that isn't the default password emailed to you. 
 
-4. Once you're sshed in, you'll be in ~/home/USERNAME. From here, generate your ssh key and add it to your github account. [Instructions here] (https://help.github.com/articles/generating-ssh-keys) - Start on step 2, and if you can't get the clip command to work, sftp (not ftp) into the directory to get the contents of the file. (For sftp you can use something like pfstp (no GUI) or FileZilla (GUI))
+4. Once you're sshed in, you'll be in ~/home/USERNAME. From here, generate your ssh key and add it to your github account. [Instructions here] (https://help.github.com/articles/generating-ssh-keys/#platform-linux) - Start on step 2
 
 5. Next, `cd /var/www/`. Then do `ls` and you should see a lot names - that means you're in the right spot. 
 

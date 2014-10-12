@@ -32,11 +32,17 @@ You should clone your forked repository on your local machine. That way, on your
 10. If you don't have the following remotes, add them with:
 `git remote add origin "git@github.com:YOUR-GITHUB-USERNAME/Japan-Digital-Archive.git"` and `git remote add upstream "git@github.com/Japan-Digital-Archives/Japan-Digital-Archive.git"`
 
-11. Type and enter the following:
+11. Do `mkdir app/cache` and `mkdir app/logs`
+
+12. Type and enter the following:
 `cp ../corinne/app/config/parameters.ini app/config/`, `cp ../corinne/web/.htaccess web/`, `sudo setfacl -R -m u:www-data:rwx -m u:$1:rwx app/cache app/logs`, `sudo setfacl -dR -m u:www-data:rwx -m u:$1:rwx app/cache app/logs`
 
+13. Now you have to edit the parameters file, replacing 'corinne' with your username. Type `vim app/config/parameters.ini`, then type in "I" (capital i) to get into insert mode, then use keyboard arrows to navigate to the "directory" line where it says "corinne/web", then change it to "username/web" with your username. The press ESC to get out of insert mode, and ":wq!" to save and quit. 
 
-12. Check if http://dev.jdarchive.org/USERNAME/web/en/home works! It should look like the regular jdarchive homepage. 
+14. Run `composer install`
+
+
+15. Check if http://dev.jdarchive.org/USERNAME/web/en/home works! It should look like the regular jdarchive homepage. 
 
 
 For Lead: Creating New Development Instance

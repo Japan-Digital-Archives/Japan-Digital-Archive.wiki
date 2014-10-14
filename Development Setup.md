@@ -30,7 +30,7 @@ You should clone your forked repository on your local machine. That way, on your
 9. Check `git remote -v` - it may have the origin and upstream remotes if you set them up on your local machine already, but I can't remember if those transfer.
 
 10. If you don't have the following remotes, add them with:
-`git remote add origin "git@github.com:YOUR-GITHUB-USERNAME/Japan-Digital-Archive.git"` and `git remote add upstream "git@github.com/Japan-Digital-Archives/Japan-Digital-Archive.git"`
+`git remote add origin "git@github.com:YOUR-GITHUB-USERNAME/Japan-Digital-Archive.git"` and `git remote add upstream "https://github.com/Japan-Digital-Archives/Japan-Digital-Archive.git"` (yes, the URLs are supposed to be different formats)
 
 11. Do `mkdir app/cache` and `mkdir app/logs`
 

@@ -26,7 +26,7 @@ Note: For these instructions, I'm assuming you're on "stable" - if you're not on
 
 11. IF YOU WANT TO MAKE THESE CHANGES TO PRODUCTION: If you're on a branch other than stable, then on your local machine, merge the branch into your stable and push to your github. I only want to be merging things in from stable branches, so please do not skip this. It's also good so that you have the right code on your stable branch.  
 
-12. Then from the github page for your forked repo, you can go to "pull requests" and submit a new pull request. Even if it says "able to merge" - DO NOT MERGE IT. Simply "Open" it. Then, email your Technical Lead so that they can review it. If everything looks right, it will be merged in.
+12. Then from the github page for YOUR OWN forked repo (not JDA's), you can go to "Pull Requests" on the right hand side, click "New Pull Request", and submit a new pull request. Even if it says "able to merge" - DO NOT MERGE IT. Simply "Open" it. Then, email your Technical Lead so that they can review it. If everything looks right, it will be merged in.
 
 **Basically this amounts to the following:**
 * Make changes on local machine

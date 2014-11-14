@@ -205,8 +205,8 @@ When making a JSON file with data to be imported to the archive, each item has t
          <tr>
             <td><code>published</code></td>
             <td>Yes</td>
-            <td>integer</td>
-            <td>0 - private; 1 - approved; 2 - public. Default is 1.</td>
+            <td>boolean</td>
+            <td>Default is false.</td>
         </tr>
     </tbody>
 </table>

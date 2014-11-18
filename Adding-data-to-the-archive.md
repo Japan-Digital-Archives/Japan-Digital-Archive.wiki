@@ -36,7 +36,7 @@ The user id (required for the next section) can be retrieved from the url of the
 
 **I MEAN IT**
 
-1. ssh into the production server. (174.129.31.158) Login as ubuntu. Your own SSH key + passphrase must be uploaded in order to log into to ubuntu. 
+1. ssh into the production server. (174.129.31.158 or prod.jdarchive.org) Login as ubuntu. Your own SSH key must be uploaded in order to log into to ubuntu: email your dev lead with your public key (either the id_rsa.pub file or the long string contained in the file, beginning with ssh-rsa and often ending with an email - either is fine)
 2. Copy your JSON file onto the production server. DO NOT do this through Git. Use something like sftp or scp.
 3. copy your JSON file into `///var/www/zeega`
 4. Change to that directory (ie. `cd ///var/www/zeega`)
@@ -46,8 +46,8 @@ app/console zeega:persist --file_path=YOUR_JSONFILE.json --ingestor=console --us
 ```
 6. After this is done running, you should go into the production database and make sure everything looks correct. (Do this from the CONSOLE. Not the web)
 7. At this point, SOLR needs to be reloaded. The recommended way to do this is through the web interface. This is not accessible publicly, so you need to setup SSH port tunneling. For port tunneling, the "source port" is 8080, and the "destination port" is 127.0.0.1:8080. Port tunneling is supported by the default `ssh` program on mac/linux - at least for Mac the command is `ssh -L 8080:prod.jdarchive.org:8080 ubuntu@prod.jdarchive.org`. On Windows can be done through putty with the source and destination ports mentioned above (make sure your ssh key is loaded in as well). As stated above, you will need to map a port to port **8080** on production.
-8. Once you have your port tunneling setup, you will likely need to navigate to http://localhost:8080/solr/#/zeega/dataimport//dataimport - copy this directly into the browser. I'm not hyperlinking it because the Wiki screws it up when you click it. 
-9. Once you are on this page, you need to check the "verbose", "clean", "commit" check boxes and then click the "execute" button. This takes about 45 minutes to run. You will see a status update along the way on this page, so keep the tunnel open. If it ever stops increasing for 20~ minutes, it means it has frozen and you need to restart SOLR. If you don't know how to do this, try reading that portion above that you were told repeatedly to not skip reading.
+8. Once you have your port tunneling setup, you will likely need to navigate to http://localhost:8080/solr/#/zeega/dataimport//dataimport - copy this directly into the browser. I'm not hyperlinking it because this Wiki screws it up when you click it. 
+9. Once you are on this page, you need to check the "verbose", "clean", "commit" check boxes and then click the "execute" button. This takes about 45 minutes to run. You will see a status update along the way on this page, so keep the tunnel open. If it ever stops increasing for over a few minutes, it means it has frozen and you need to restart SOLR. If you don't know how to do this, try reading that portion above that you were told repeatedly to not skip reading.
 
 ## Data format
 

@@ -68,6 +68,21 @@ In order to import data to the archive it has to be defined in the following JSO
 
 The data schema for each item is defined on the next section of this document. All the data has to be JSON encoded. An easy way to validate your data and make sure that it is correctly encoded is to use [JSONLint ](http://jsonlint.com/) website.
 
+
+## Replacing Deleted Items
+
+If you need to replace accidentally-deleted items:
+
+1. IMMEDIATELY go on AWS. We have snapshots that go back 3 days from the current database at all times. Restore one of these (from before you screwed up) and use something like MySQL workbench to export the old items that you accidentally deleted.
+2. Change file `/var/www/zeega/src/Zeega/\CoreBundle\/Resources/config/doctrine/Item.orm.yml` on the production server, so that the "id" section reads `generator: { strategy: NONE }` instead of `generator: { strategy: AUTO }`
+3. Change file `/var/www/zeega/src/Zeega/DataBundle/Service/ItemService.php`, by uncommenting the part that says `if(isset($itemArray['id'])) {$item->setId($itemArray['id']);}` around line 135. With steps 2 and 3, we are skirting around the automatic numbering of the database that would otherwise tack these items onto the end of the database with the next available ID, and putting them into our own spots in the database instead (the IDs of where they were before, which will be preserved in the exported data from step 1).
+4. Edit the exported data from step 1 to get it into proper format (you'll probably have to change the tags arrays, they get screwed up, and I think the attributes stuff can cause trouble as well.) 
+5. TEST WITH LIKE 10 ITEMS FIRST, proceeding with the data import like usual, and make sure that the items are inserted properly into their old spots in the database
+6. Do the rest of the items if step 5 was successful. 
+7. CHANGE BACK THE FILES IN STEPS 2 and 3! Put back the comments around the ID part, and change the strategy back to AUTO. 
+
+**You should note that all of this takes place on the production server, in the `var/www/zeega` directory, not the `var/www/jda` directory.**
+
 ## Item schema
 
 When making a JSON file with data to be imported to the archive, each item has to be defined according to the schema below.

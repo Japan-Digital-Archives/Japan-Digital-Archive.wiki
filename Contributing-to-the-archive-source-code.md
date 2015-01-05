@@ -1,14 +1,14 @@
 # An introduction to the JDA source code
 
-## Figuring Out Where Your Problem Is
-This is like web developer 101 but fine. I'm going to use the example of figuring out where the code is for our [testimonial submission page](http://jdarchive.org/en/testimonial/)
+## Figuring Out Where Your Problem/Code Is
+This is like web developer 101 but fine. Example: there's a problem with the [testimonial submission page](http://jdarchive.org/en/testimonial/), and you want to figure out where the code lives and what's happening.
 
 1. Go to the page where the problem is (in this case the testimonial site)
 2. Right click something unique to the page, and click "Inspect Element" on chrome or whatever it is on firefox. 
 3. Look for a unique div title, in this case I'm using "testimonialForm". Copy it. 
 4. On Github, when you're in the Japan-Digital-Archives/Japan-Digital-Archive pages (including this wiki), there is a search bar at the top of the page that let's you search the code repository. Paste your div name into there to see a list of files that include that item.
 5. The problem you're trying to solve is in those files, or in files related to those files. If the problem is in Javascript, you will probably have to do a bit of digging in our backend to find it. For example in my attached image, the actual testimonial "form" page tells you very little about what's happening to the data, but the second result, the form.js, tells you much more. And you can see that the blue links give you the exact path to the files, so you can find them. ![screen shot 2015-01-05 at 12 34 24 am](https://cloud.githubusercontent.com/assets/3768712/5609640/7f89dbbe-9473-11e4-8983-1fae185effbf.png)
-6. Be warned that much of our outside packages and "zeega" files **are not synced to Github**. Sometimes you won't get any hits searching through the Github toolbar, in which case you should do a "grep" search through the files on the terminal. Instructions not included. So if github isn't pulling up what you want, use grep. It's uglier but necessary in those situations. 
+6. Be warned that much of our outside packages and "zeega" files **are not synced to Github**. Sometimes you won't get any hits searching through the Github toolbar, in which case you should do a "grep" search through the files on the terminal. Instructions not included. So if github isn't pulling up what you want, use grep. It's uglier but necessary in those situations. And if you're still not getting anything, try different divs/items on the page. Even look through the "Network" tab on Chrome's "Inspect Element" tool to figure out different files that are coming into play on the page. 
 
 
 ## Making updates

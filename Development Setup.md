@@ -23,26 +23,28 @@ You should clone your forked repository on your local machine. That way, on your
 
 6. Get the **SSH** clone url of your forked repo (its on your forked repo's github page in the lower right, but click SSH to get the right URL): it should be like git@github.com:username/Japan-Digital-Archive.git
 
-7. In `/var/www`, do `git clone CLONE-URL YOURUSERNAME` - the username is important because that will make a folder called your name, like all the other folders.
+7. Run `sudo mkdir YOURUSERNAME` and `sudo chown YOURUSERNAME YOURUSERNAME` - yes you should type your username twice in that second command. . 
 
-8. `cd username` so that you are in your folder.
+8. In /var/www, do `git clone CLONE-URL YOURUSERNAME` - the username is important because that will make your repo clone into your directory. 
+
+9. `cd username` so that you are in your folder.
  
-9. Check `git remote -v` - it may have the origin and upstream remotes if you set them up on your local machine already, but I can't remember if those transfer.
+10. Check `git remote -v` - it may have the origin and upstream remotes if you set them up on your local machine already, but I can't remember if those transfer.
 
-10. If you don't have the following remotes, add them with:
+11. If you don't have the following remotes, add them with:
 `git remote add origin "git@github.com:YOUR-GITHUB-USERNAME/Japan-Digital-Archive.git"` and `git remote add upstream "https://github.com/Japan-Digital-Archives/Japan-Digital-Archive.git"` (yes, the URLs are supposed to be different formats)
 
-11. Do `mkdir app/cache` and `mkdir app/logs`
+12. Do `mkdir app/cache` and `mkdir app/logs`
 
-12. Type and enter the following:
+13. Type and enter the following:
 `cp ../corinne/app/config/parameters.ini app/config/`, `cp ../corinne/web/.htaccess web/`, `sudo setfacl -R -m u:www-data:rwx -m u:$1:rwx app/cache app/logs`, `sudo setfacl -dR -m u:www-data:rwx -m u:$1:rwx app/cache app/logs`
 
-13. Now you have to edit the parameters file, replacing 'corinne' with your username. Type `sudo vim app/config/parameters.ini`, then type in "I" (capital i) to get into insert mode, then use keyboard arrows to navigate to the "directory" line where it says "corinne/web", then change it to "username/web" with your username. The press ESC to get out of insert mode, and ":wq!" to save and quit. 
+14. Now you have to edit the parameters file, replacing 'corinne' with your username. Type `sudo vim app/config/parameters.ini`, then type in "I" (capital i) to get into insert mode, then use keyboard arrows to navigate to the "directory" line where it says "corinne/web", then change it to "username/web" with your username. The press ESC to get out of insert mode, and ":wq!" to save and quit. 
 
-14. Run `composer install`
+15. Run `composer install`
 
 
-15. Check if http://dev.jdarchive.org/USERNAME/web/en/home works! It should look like the regular jdarchive homepage. 
+16. Check if http://dev.jdarchive.org/USERNAME/web/en/home works! It should look like the regular jdarchive homepage. 
 
 
 For Lead: Creating New Development Instance

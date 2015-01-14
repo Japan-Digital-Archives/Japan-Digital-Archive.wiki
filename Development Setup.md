@@ -37,7 +37,7 @@ You should clone your forked repository on your local machine. That way, on your
 12. Do `mkdir app/cache` and `mkdir app/logs`
 
 13. Type and enter the following:
-`cp ../corinne/app/config/parameters.ini app/config/`, `cp ../corinne/web/.htaccess web/`, `sudo setfacl -R -m u:www-data:rwx -m u:$1:rwx app/cache app/logs`, `sudo setfacl -dR -m u:www-data:rwx -m u:$1:rwx app/cache app/logs`
+`cp ../corinne/app/config/parameters.ini app/config/`, `cp ../corinne/web/.htaccess web/`, `sudo setfacl -R -m u:www-data:rwx -m u:$1:rwx app/cache app/logs`, `sudo setfacl -dR -m u:www-data:rwx -m u:$1:rwx app/cache app/logs`(yes it should say corinne in those instructions, keep the corinne there)
 
 14. Now you have to edit the parameters file, replacing 'corinne' with your username. Type `sudo vim app/config/parameters.ini`, then type in "I" (capital i) to get into insert mode, then use keyboard arrows to navigate to the "directory" line where it says "corinne/web", then change it to "username/web" with your username. The press ESC to get out of insert mode, and ":wq!" to save and quit. 
 

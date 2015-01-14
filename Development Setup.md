@@ -21,7 +21,7 @@ You should clone your forked repository on your local machine. That way, on your
 
 5. Next, `cd /var/www/`. Then do `ls` and you should see a lot names - that means you're in the right spot. 
 
-6. Get the **SSH** clone url of your forked repo (its on your forked repo's github page in the lower right, but click SSH to get the right URL): it should be like git@github.com:username/Japan-Digital-Archive.git
+6. Get the **HTTPS** clone url of your forked repo (its on your forked repo's github page in the lower right, but click SSH to get the right URL): it should be like https://github.com/GITHUBUSERNAME/Japan-Digital-Archive.git
 
 7. Run `sudo mkdir YOURUSERNAME` and `sudo chown YOURUSERNAME YOURUSERNAME` - yes you should type your username twice in that second command. . 
 

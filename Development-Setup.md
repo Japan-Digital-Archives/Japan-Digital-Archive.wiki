@@ -53,3 +53,6 @@ For Lead: Creating New Development Instance
 2. `sudo adduser username`
 3. Enter default password, enter default for everything else
 4. To give sudo access: `sudo usermod -a -G sudo username`
+
+New employees who will be doing work on the dev server need to have their account created from the steps above, and then sent the instructions for cloning their repo onto the server and installing composer. Also, employees should make an account on the JDA site itself, and then should be given Admin privileges through the Admin Dashboard's user list so that they will have access to the admin dashboard. If they will need access to the production server, they need to send the tech lead their public ssh-key (either the string starting with 'ssh-rsa' and probably ending with an email, or the file containing this string). The tech lead then needs to add that string to the list of authorized keys. Once this happens, the employee should be able to ssh into ubuntu@prod.jdarchive.org without a password (unless there is a password connected with their ssh key but they will know that). 
+

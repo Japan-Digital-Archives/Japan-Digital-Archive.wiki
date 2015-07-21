@@ -8,7 +8,7 @@ The user id (required for the next section) can be retrieved from the url of the
 
 ## Viewing Data through Admin Dashboard
 
-Rather than going through MySQL, you can view a list of our items (with convenient filters hidden in a dropdown) through the Admin Dashboard, located at jdarchive.org/admin/dashboard. You have to have a JDA account and it has to be set to admin privileges for it to be accessible, and Ryo or anyone else with admin privilege is able to give you admin privilege through the Admin Dashboard User list. This is a great way to check if your data uploaded correctly. 
+Rather than going through MySQL, you can view a list of our items (with convenient filters hidden in a dropdown) through the [Admin Dashboard](jdarchive.org/admin/dashboard). You have to have a JDA account and it has to be set to admin privileges for it to be accessible, and Ryo or anyone else with admin privilege is able to give you admin privilege through the Admin Dashboard User list. This is a great way to check if your data uploaded correctly. 
 
 ## General data import workflow
 

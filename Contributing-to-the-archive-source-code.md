@@ -102,5 +102,4 @@ The Japan Digital Archive relies heavily on the following frameworks:
 
 ## Branch structure
 
-* the [master branch](https://github.com/Zeega/Japan-Digital-Archive/tree/master) has the latest development code 
 * the [stable branch](https://github.com/Zeega/Japan-Digital-Archive/tree/stable) has the code in production at [jdarchive.org](jdarchive.org)

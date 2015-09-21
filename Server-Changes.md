@@ -14,4 +14,4 @@ SpacemanSteve restarted tomcat once at about 9am.
 
 **2015-09-20**
 
-SpacemanSteve updated monit based on https://rtcamp.com/tutorials/monitoring/monit/ because apt-get installs an old version.
+SpacemanSteve updated monit based on https://rtcamp.com/tutorials/monitoring/monit/ because apt-get installs an old version.  Added monit script to /etc/monit/conf.d/jda that is all commented out until how to send email from monit is decided.  

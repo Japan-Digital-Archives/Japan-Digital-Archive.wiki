@@ -1,7 +1,17 @@
 This page tracking changes to the production server.
 
-2015-09-15
+**2015-09-15**
+
 SpacemanSteve delete log files, ran apt-get update, installed monit and emacs.
 
-2015-09-18
+**2015-09-18**
+
 SpacemsnSteve and Alex modified /etc/default/tomcat7 to increase Java memory from 128m to 256m.
+
+**2015-09-19**
+
+SpacemanSteve restarted tomcat once at about 9am.
+
+**2015-09-20**
+
+SpacemanSteve updated monit based on https://rtcamp.com/tutorials/monitoring/monit/ because apt-get installs an old version.

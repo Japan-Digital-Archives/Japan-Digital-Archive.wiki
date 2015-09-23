@@ -4,7 +4,7 @@ Data Sources For
 * [Search map page](wiki/Search-Map-Page-Data-Sources)
 
 ## Questions
-How does item data get into Solr?
+[How does item data get into Solr?](wiki/From-Sql-To-Solr)
 
 ## How to fix the old seeds database encoding?
 

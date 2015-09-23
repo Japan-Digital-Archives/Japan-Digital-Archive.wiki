@@ -1,3 +1,11 @@
+## System Diagrams
+Data Sources For
+* Home page
+* Search map page
+
+## Questions
+How does item data get into Solr?
+
 ## How to fix the old seeds database encoding?
 
 1. Do a data dump from MySQL

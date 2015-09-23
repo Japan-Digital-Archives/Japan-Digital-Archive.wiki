@@ -4,6 +4,9 @@ Data Sources For
 * [Search map page](wiki/Search-Map-Page-Data-Sources)
 
 ## Questions
+
+[How do I create a development environment?](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/wiki/Development-Setup)
+
 [How does item data get into Solr?](From-Sql-To-Solr)
 
 ## How to fix the old seeds database encoding?

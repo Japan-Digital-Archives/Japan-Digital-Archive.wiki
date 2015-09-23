@@ -1,7 +1,7 @@
 ## System Diagrams
 Data Sources For
-* [Home page](wiki/Home-Page-Data-Sources)
-* [Search map page](wiki/Search-Map-Page-Data-Sources)
+* [Home page](Home-Page-Data-Sources)
+* [Search map page](Search-Map-Page-Data-Sources)
 
 ## Questions
 

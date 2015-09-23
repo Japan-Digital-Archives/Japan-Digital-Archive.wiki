@@ -1,5 +1,7 @@
 ## Developer resources
 
+[Technical Overview and FAQ](wiki/Technical-Overview-and-FAQ)
+
 [Contributing to the archive source code](wiki/Contributing-to-the-archive-source-code)
 
 [API documentation](https://github.com/Zeega/Zeega-Core/wiki/Zeega-API)
@@ -7,8 +9,6 @@
 [Adding data to the archive](wiki/Adding-data-to-the-archive)
 
 [Database schema](https://github.com/Zeega/Zeega-Core/wiki/Database-schema)
-
-[Technical Overview and FAQ](wiki/Technical-Overview-and-FAQ)
 
 [Adding a new item type](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/wiki/Adding-a-new-type-of-media-to-the-JDA)
 

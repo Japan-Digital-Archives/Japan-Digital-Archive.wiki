@@ -11,6 +11,8 @@ Data Sources For
 
 [How is the Java plugin for Solr compiled?](Solr-Plugin-For-Data-Import)
 
+[How is the dev server configured?](Dev-Server-Configuration)
+
 ## How to fix the old seeds database encoding?
 
 1. Do a data dump from MySQL

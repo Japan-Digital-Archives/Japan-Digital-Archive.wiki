@@ -9,6 +9,8 @@ Data Sources For
 
 [How does item data get into Solr?](From-Sql-To-Solr)
 
+[How is the Java plugin for Solr compiled?](Solr-Plugin-For-Data-Import)
+
 ## How to fix the old seeds database encoding?
 
 1. Do a data dump from MySQL

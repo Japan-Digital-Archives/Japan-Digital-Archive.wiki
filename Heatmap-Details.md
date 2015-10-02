@@ -6,8 +6,8 @@ _http://geops.cga.harvard.edu/getFeatureInfo&_SQL=select id from jda  where     
 The request goes to the geops (GPU) server.  The point is the location of the mouse event.  The request returns at most 50 items.  The distance (in this case, 2.74...) changes with zoom level.  It is computed with:
 
 _bounds = jda.app.eventMap.map.getExtent();
-                        latLngBounds = bounds.transform(jda.app.eventMap.map.getProjectionObject(),new OpenLayers.Projection("EPSG:4326"));
-                        dist = 1000*Math.abs(latLngBounds.left-latLngBounds.right)/window.innerWidth;_
+latLngBounds = bounds.transform(jda.app.eventMap.map.getProjectionObject(),new OpenLayers.Projection("EPSG:4326"));
+dist = 1000*Math.abs(latLngBounds.left-latLngBounds.right)/window.innerWidth;_
 
 Here is a sample response (text removed and simplified):
 

@@ -7,4 +7,4 @@ The request goes to the geops (GPU) server.  The point is the location of the mo
 
 _{"n":1,"results":    [{"description":"...","display_name":"Hypercities","goog_x":15495339.15782527,"goog_y":4924635.272722726,"id":"391836","layer_type":"Tweet","media_creator_realname":"Unknown","media_creator_username":"skobl_fumiya","media_date_created":1300332945,"media_geo_latitude":40.40270,"media_geo_longitude":139.1970,"media_type":"Tweet","text":"...","thumbnail_url":"http://a0.twimg.com/profile_images/1238183171/skobl_fumiya_normal.jpg","title":"","uri":"48256182158229504","username":"hypercities"}]}_
 
-Removing the geops server implies the JDA client must obtain item data in a new way.  Since this data is in Solr, we will use it.
+Removing the geops server implies the JDA client must obtain item data in a new way.  Since this data is in Solr, we will use it as the source. The required distance calculation can use the new field of type RPT and Solr geofilt spatial filter.  

@@ -1,4 +1,11 @@
 
+## Open Items
+
+Clicking on the map brings up a list of nearby items.  Clicking on an element in this list brings up the item's detail page.  Creating the detail page failed in web/js/app/views/fancybox/jda.view.fancybox._fancybox.js on this.model.get('text').replace(/\r\n/gi, '<br/>') because model.get('text') returns null or undefined.  This code is the same on both dev and prod.  I added a check for when the item has no text.  It isn't clear why this was needed.  When data came via get Featureinfo what was done somewhere?  Did the field default to an empty string?  Some other field's value?  
+
+
+## Finding Nearby Items With Solr
+
 We are using Solr heatmaps to replace the GPU based map tiles.  The map tiles provided contained a red icon for each item.  Clicking on the map calls up a list of items near the mouse event.  The GPU based version of JDA sends a getFeatureInfo request and puts the list of nearby items in a pop-up window.  This request includes a SQL query and looks like:
 
 _http://geops.cga.harvard.edu/getFeatureInfo&_SQL=select id from jda  where     dist(point(media_geo_longitude,media_geo_latitude),point(140.45471209375,37.756601563905)) < 2.746582031260301 LIMIT 50&COLUMNS=all_

@@ -1,8 +1,4 @@
 
-## Open Items
-
-Clicking on the map brings up a list of nearby items.  Clicking on an element in this list brings up the item's detail page.  Creating the detail page failed in web/js/app/views/fancybox/jda.view.fancybox._fancybox.js on this.model.get('text').replace(/\r\n/gi, '<br/>') because model.get('text') returns null or undefined.  This code is the same on both dev and prod.  I added a check for when the item has no text.  It isn't clear why this was needed.  When data came via get Featureinfo what was done somewhere?  Did the field default to an empty string?  Some other field's value?  
-
 
 ## Finding Nearby Items With Solr
 

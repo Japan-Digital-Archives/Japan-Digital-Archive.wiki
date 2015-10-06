@@ -8,6 +8,8 @@ Clicking on the map brings up a list of nearby items. Clicking on an element in 
 
 ## Operational Trivia
 
+php logs to /var/lib/apache2/error.log
+
 Rebecca logs into prod by going through dev.
 
 ## Login On Dev

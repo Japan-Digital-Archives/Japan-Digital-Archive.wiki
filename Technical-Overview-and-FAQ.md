@@ -18,6 +18,12 @@ Data Sources For
 
 JDA uses the [Backbone](http://backbonejs.org/) JavaScript library.  Where can I learn more about it?  [Here's a good video](https://www.youtube.com/watch?v=4udR30JYenA).
 
+## Developer Web Pages
+
+Each developer keeps a web page with personal notes, stream of consciousness ramblings and factoids they shouldn't forget.
+
+
+
 ## How to fix the old seeds database encoding?
 
 1. Do a data dump from MySQL

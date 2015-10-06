@@ -9,3 +9,12 @@ Clicking on the map brings up a list of nearby items. Clicking on an element in 
 ## Operational Trivia
 
 Rebecca logs into prod by going through dev.
+
+## Unofficial Tasks
+
+Good JDA ideas come up but are sometimes outside of the scope of the current contract.  These tasks will be completed if they are easy or if there are funds remaining and Harvard approves the development work.
+
+- Clicking on the map brings up a list of nearby items.  This pop-up forces a map pan.  It shouldn't.  Consider a wider popup that scrolls.
+- This pop-up window should include a title that includes the number of items in the result.
+- The time slider isn't fully functional, perhaps only one half of it works.
+- The heatmap layer should appear on the list of selectable layers.  The user may want to turn it off as they turn other layers on.

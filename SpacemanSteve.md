@@ -10,6 +10,14 @@ Clicking on the map brings up a list of nearby items. Clicking on an element in 
 
 Rebecca logs into prod by going through dev.
 
+## Login On Dev
+Contemporaneous notes while I'm investigating the login problem on dev
+
+in src/Zeega/UserBundle/Controller/SecurityController.php:
+ $user = $this->container->get('security.context')->getToken()->getUser();
+but $user is set to 'anon'
+
+
 ## Unofficial Tasks
 
 Good JDA ideas come up but are sometimes outside of the scope of the current contract.  These tasks will be completed if they are easy or if there are funds remaining and Harvard approves the development work.

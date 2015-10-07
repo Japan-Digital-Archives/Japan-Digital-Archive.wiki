@@ -9,6 +9,11 @@ The number of clusters is may be based on what looks best with your data or, mor
 
 Once clustered, the counts can be rendered on a map.  This library uses OpenLayers 2.x as well as the HeatmapLayer library from Bjoern Hoehrmann.  Essentially, each non-zero count is used to create a HeatmapSource and added to the HeatmapLayer.  The size of the HeatmapSource object in pixels is based on the grid size of the Solr data and the number of pixels on the map.
 
+## Refined Search
+
+When the user clicks on the time slider, the function web/js/app/views/collections/jda.view.collection.results.js:search is called with an event and a reset flag.  The search function calls fetch and web/js/app/collections/jda.collection.item.js:setSearch on this.collection.  
+
+
 ## Finding Nearby Items With Solr
 
 We are using Solr heatmaps to replace the GPU based map tiles.  The map tiles provided contained a red icon for each item.  Clicking on the map calls up a list of items near the mouse event.  The GPU based version of JDA sends a getFeatureInfo request and puts the list of nearby items in a pop-up window.  This request includes a SQL query and looks like:

@@ -1,5 +1,5 @@
 
-I'm currently adding heatmaps to JDA maps, replacing the data from geops.
+I'm currently adding [heatmaps](Heatmap-Details) to JDA maps, replacing the data from geops.
 
 ## Things To Revisit
 

@@ -15,7 +15,7 @@ php logs to /var/lib/apache2/error.log, after chmod, it is easy to tail -f
 Rebecca logs into prod by going through dev.
 
 ## Login On Dev
-Contemporaneous notes while I'm investigating the login problem on dev
+Contemporaneous notes while I'm investigating the [login problem on dev](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/issues/1003)
 
 in src/Zeega/UserBundle/Controller/SecurityController.php:
  $user = $this->container->get('security.context')->getToken()->getUser();

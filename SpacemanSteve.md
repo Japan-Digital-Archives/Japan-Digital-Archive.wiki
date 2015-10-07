@@ -8,7 +8,9 @@ Clicking on the map brings up a list of nearby items. Clicking on an element in 
 
 ## Operational Trivia
 
-php logs to /var/lib/apache2/error.log
+[how to put changes in a github feature branch](http://stackoverflow.com/questions/1394797/move-existing-uncommited-work-to-a-new-branch-in-git)
+
+php logs to /var/lib/apache2/error.log, after chmod, it is easy to tail -f
 
 Rebecca logs into prod by going through dev.
 

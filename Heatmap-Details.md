@@ -11,7 +11,7 @@ Once clustered, the counts can be rendered on a map.  This library uses OpenLaye
 
 ## Refined Search
 
-When the user clicks on the time slider, the function web/js/app/views/collections/jda.view.collection.results.js:search is called with an event and a reset flag.  The search function calls fetch and web/js/app/collections/jda.collection.item.js:setSearch on this.collection.  
+When the user clicks on the time slider, selects an item format or enters a keyword, the function web/js/app/views/collections/jda.view.collection.results.js:search is called with an event and a reset flag.  The search function calls fetch and web/js/app/collections/jda.collection.item.js:setSearch on this.collection.  
 
 
 ## Finding Nearby Items With Solr

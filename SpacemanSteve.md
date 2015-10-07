@@ -20,6 +20,7 @@ Contemporaneous notes while I'm investigating the login problem on dev
 in src/Zeega/UserBundle/Controller/SecurityController.php:
  $user = $this->container->get('security.context')->getToken()->getUser();
 but $user is set to 'anon'
+authentication uses code from FriendsofSymfony (FOS), which builds on Symfony. 
 
 
 ## Unofficial Tasks

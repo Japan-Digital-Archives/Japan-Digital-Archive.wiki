@@ -12,6 +12,8 @@ Clicking on the map brings up a list of nearby items. Clicking on an element in 
 
 php logs to /var/lib/apache2/error.log, after chmod, it is easy to tail -f
 
+On dev, connect to the local mysqld with "mysql".  The database is empty.
+
 Rebecca logs into prod by going through dev.
 
 ## Login On Dev

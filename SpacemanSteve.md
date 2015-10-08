@@ -16,7 +16,7 @@ On dev, connect to the local mysqld with "mysql".  The database is empty.
 
 Rebecca logs into prod by going through dev.
 
-on dev, Solr 5.3.1 is running from /opt/solr5.3.1/solr-5.3.1/ on port 8983.  Logging goes to /opt/solr5.3.1/solr-5.3.1/server/logs/solr-8983-console.log.  It is started with ./bin/solr start.
+on dev, Solr 5.3.1 is running from /opt/solr5.3.1/solr-5.3.1/ on port 8983.  Logging goes to /opt/solr5.3.1/solr-5.3.1/server/logs/solr-8983-console.log.  It is started with ./bin/solr start.  The old version of Solr jda used is still running on it same port (8080?).
 
 ## Login On Dev
 Contemporaneous notes while I'm investigating the [login problem on dev](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/issues/1003)

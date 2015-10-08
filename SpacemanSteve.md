@@ -1,5 +1,5 @@
 
-I'm currently adding [heatmaps](Heatmap-Details) to JDA maps, replacing the data from geops.  a [test site](http://dev.jdarchive.org/heatmap/web/en/search#view_type=event&) is available.
+I'm currently adding [heatmaps](Heatmap-Details) to JDA maps, replacing the data from geops.  A [test site](http://dev.jdarchive.org/heatmap/web/en/search#view_type=event&) is available.
 
 ## Things To Revisit
 

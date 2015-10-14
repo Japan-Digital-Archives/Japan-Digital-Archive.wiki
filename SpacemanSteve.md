@@ -35,3 +35,4 @@ Good JDA ideas come up but are sometimes outside of the scope of the current con
 - This pop-up window should include a title that includes the number of items in the result.
 - The time slider isn't fully functional, perhaps only one half of it works.
 - The heatmap layer should appear on the list of selectable layers.  The user may want to turn it off as they turn other layers on.
+- Is there a way to indicate the region the pop-up list of items comes from?  The list includes the 50 closest within 10km of the click.

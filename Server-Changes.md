@@ -18,4 +18,4 @@ SpacemanSteve updated monit based on https://rtcamp.com/tutorials/monitoring/mon
 
 **2015-10-05**
 
-Rebecca pulled and released new code from GitHub.
+Rebecca pulled and released new code from GitHub for [Pop-ups::YouTube Videos submitted through bookmarklet are not playing on the pop-ups. #998](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/issues/998)

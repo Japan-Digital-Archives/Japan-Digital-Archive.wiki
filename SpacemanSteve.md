@@ -26,6 +26,12 @@ in src/Zeega/UserBundle/Controller/SecurityController.php:
 but $user is set to 'anon'
 authentication uses code from FriendsofSymfony (FOS), which builds on Symfony. 
 
+In vendor/symfony/symfony/src/Symfony/Component/Security/Http/Firewall/AbstractAuthenticationListener::onSuccess function is passed a good token:
+UsernamePasswordToken(user="SpacemanSteve", authenticated=true, roles="ROLE_USER")
+However, when SecurityController::successAction is called, the token has changed:
+ AnonymousToken(user="anon.", authenticated=true, roles="")
+
+
 
 ## Unofficial Tasks
 

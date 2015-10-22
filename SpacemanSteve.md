@@ -33,6 +33,8 @@ However, when SecurityController::successAction is called, the token has changed
 
 in vendor/friendsofsymfony/user-bundle/FOS/UserBundle/Resources/config/routing/security.xml, /login is routed to the controller FOSUserBundle:Security:login.
 
+vendor/friendsofsymfony/user-bundle/FOS/UserBundle/Controller/SecurityController:loginAction is called when the login panel is displayed.
+
 ## Unofficial Tasks
 
 Good JDA ideas come up but are sometimes outside of the scope of the current contract.  These tasks will be completed if they are easy or if there are funds remaining and Harvard approves the development work.

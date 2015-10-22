@@ -31,7 +31,7 @@ UsernamePasswordToken(user="SpacemanSteve", authenticated=true, roles="ROLE_USER
 However, when SecurityController::successAction is called, the token has changed:
  AnonymousToken(user="anon.", authenticated=true, roles="")
 
-
+in vendor/friendsofsymfony/user-bundle/FOS/UserBundle/Resources/config/routing/security.xml, /login is routed to the controller FOSUserBundle:Security:login.
 
 ## Unofficial Tasks
 

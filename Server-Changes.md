@@ -19,3 +19,7 @@ SpacemanSteve updated monit based on https://rtcamp.com/tutorials/monitoring/mon
 **2015-10-05**
 
 Rebecca pulled and released new code from GitHub for [Pop-ups::YouTube Videos submitted through bookmarklet are not playing on the pop-ups. #998](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/issues/998)
+
+**2015-10-28**
+
+Rebecca pulled and released new code from GitHub for [Bookmarklet: 500 Internal Server Error #1009](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/issues/1009) and [Please add names to the team page #956](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/issues/956).

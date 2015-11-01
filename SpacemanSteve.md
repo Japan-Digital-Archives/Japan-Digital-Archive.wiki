@@ -36,7 +36,7 @@ in vendor/friendsofsymfony/user-bundle/FOS/UserBundle/Resources/config/routing/s
 vendor/friendsofsymfony/user-bundle/FOS/UserBundle/Controller/SecurityController:loginAction is called when the login panel is displayed.
 
 From the log file: [2015-11-01 19:00:56] security.INFO: Populated SecurityContext with an anonymous Token [] []
-I think the dev server some is configured to use anonymous authentication.
+I think the dev server some is configured to use anonymous authentication, perhaps in appDevDebugProjectContainer.php?
 
 ## Unofficial Tasks
 

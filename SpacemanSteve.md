@@ -35,6 +35,9 @@ in vendor/friendsofsymfony/user-bundle/FOS/UserBundle/Resources/config/routing/s
 
 vendor/friendsofsymfony/user-bundle/FOS/UserBundle/Controller/SecurityController:loginAction is called when the login panel is displayed.
 
+From the log file: [2015-11-01 19:00:56] security.INFO: Populated SecurityContext with an anonymous Token [] []
+I think the dev server some is configured to use anonymous authentication.
+
 ## Unofficial Tasks
 
 Good JDA ideas come up but are sometimes outside of the scope of the current contract.  These tasks will be completed if they are easy or if there are funds remaining and Harvard approves the development work.

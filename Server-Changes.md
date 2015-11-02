@@ -23,3 +23,7 @@ Rebecca pulled and released new code from GitHub for [Pop-ups::YouTube Videos su
 **2015-10-28**
 
 Rebecca pulled and released new code from GitHub for [Bookmarklet: 500 Internal Server Error #1009](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/issues/1009) and [Please add names to the team page #956](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/issues/956).
+
+**2015-11-2**
+
+Rebecca pulled and released new code from GitHub for [My collection page: dragged items are not loading, cannot edit.](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/issues/1017).

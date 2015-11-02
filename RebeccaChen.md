@@ -1,3 +1,6 @@
+### October 2015 Google Maps API change ###
+See https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/issues/1017.  Creating a LatLng object with null values used to be fine but now causes an error.
+
 ### Updating Japanese team page
 I clone the repo into my VM, open the page with gedit, and paste the Japanese text.
 ### Byte order marks (500 internal server error)

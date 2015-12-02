@@ -24,4 +24,8 @@ Since the cert exploration from the browser matches openssl's "Not After" time, 
 
 The above Subject information can be used to help create a new key.
 
+The ssl-default was changed to:
+>SSLCertificateFile    /etc/ssl/certs/apacheNew.crt
+>SSLCertificateKeyFile /etc/ssl/private/apacheNew.key
 
+and the apacheNew.key file was copied to the private directory.  After an apache restart (sudo service apache2 restart), the new cert was being used.

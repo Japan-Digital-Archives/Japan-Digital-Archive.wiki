@@ -8,7 +8,7 @@ The dev server has an old self-signed cert:
 
 This was obtained by going to https://dev.jdarchive.org/spacemansteve/web/en/search#view_type=event&media_type=&sort=relevant&
 
-The file /etc/apache2/sites-available/ssl-default contains:
+The config file /etc/apache2/sites-available/ssl-default includes the location of the ssl cert file:
 >default-ssl:    SSLCertificateFile    /etc/ssl/certs/apache.crt
 
 Using the shell command "openssl x509 -in /etc/ssl/certs/apache.crt -noout -text" reveals:
@@ -19,8 +19,8 @@ Using the shell command "openssl x509 -in /etc/ssl/certs/apache.crt -noout -text
 >            Not After : Jan 15 18:34:19 2014 GMT
 >        Subject: C=US, ST=MA, L=Cambridge, O=Zeega
 
-According to [https://www.digitalocean.com/community/tutorials/how-to-create-a-ssl-certificate-on-apache-for-ubuntu-14-04](https://www.digitalocean.com/community/tutorials/how-to-create-a-ssl-certificate-on-apache-for-ubuntu-14-04), one can create a self-signed cert.  I used:
->sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/certs/apacheNew.key -out /etc/ssl/certs/apacheNew.crt
+Since the cert exploration from the browser matches openssl's "Not After" time, I'm confident apache is really using this cert file.  According to [https://www.digitalocean.com/community/tutorials/how-to-create-a-ssl-certificate-on-apache-for-ubuntu-14-04](https://www.digitalocean.com/community/tutorials/how-to-create-a-ssl-certificate-on-apache-for-ubuntu-14-04), one can create a self-signed cert.  I used:
+>sudo openssl req -x509 -nodes -days 3650 -newkey rsa:2048 -keyout /etc/ssl/certs/apacheNew.key -out /etc/ssl/certs/apacheNew.crt
 
 The above Subject information can be used to help create a new key.
 

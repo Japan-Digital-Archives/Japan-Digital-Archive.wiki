@@ -11,7 +11,7 @@ This was obtained by going to https://dev.jdarchive.org/spacemansteve/web/en/sea
 The file /etc/apache2/sites-available/ssl-default contains:
 >default-ssl:    SSLCertificateFile    /etc/ssl/certs/apache.crt
 
-Using the shell command openssl x509 -in /etc/ssl/certs/apache.crt -noout -text reveals:
+Using the shell command "openssl x509 -in /etc/ssl/certs/apache.crt -noout -text" reveals:
 >Signature Algorithm: sha1WithRSAEncryption
 >        Issuer: C=US, ST=MA, L=Cambridge, O=Zeega
 >        Validity

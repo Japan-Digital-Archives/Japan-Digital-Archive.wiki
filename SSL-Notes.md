@@ -1,6 +1,14 @@
 
 It is important web sites use secure communication to protect the user's password.
 
+# Prod Server
+https cert:
+>jdarchive.org uses an invalid security certificate. 
+>The certificate is not trusted because it is self-signed. 
+>The certificate is not valid for any server names. 
+>The certificate expired on 12/13/13 6:39 PM. The current time is 12/2/15 3:29 PM.
+
+# Dev Server
 The dev server has an old self-signed cert:
 >The certificate is not trusted because it is self-signed. 
 >The certificate is not valid for any server names. 

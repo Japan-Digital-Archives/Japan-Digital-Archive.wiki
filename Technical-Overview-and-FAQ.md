@@ -22,7 +22,8 @@ JDA uses the [Backbone](http://backbonejs.org/) JavaScript library.  Where can I
 
 Each developer keeps a web page with personal notes, stream of consciousness ramblings and factoids they shouldn't forget.
 
-[SpacemanSteve](SpacemanSteve)
-
 [Alex Horak](AlexHorak)
 
+[Rebecca Chen](RebeccaChen)
+
+[SpacemanSteve](SpacemanSteve)

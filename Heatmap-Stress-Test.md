@@ -8,3 +8,7 @@ The simple php script is run
 
 This creates the file geo_tweets_hour_2015_12_03_22.json.  This json file can be ingested from /var/www/zeega$ with:
 >sudo app/console zeega:persist --file_path=/home/spacemansteve/tmp/geo_tweets_hour_2015_12_03_22.json --ingestor=console --user=468 --replace_duplicates
+
+in src/Zeega/IngestionBundle/Command/PersistCommand.php, duplicates are recognized by:
+>findOneBy(array("uri"=>$item["uri"], "user"=>$user));
+So, as the tweets are converted to JSON we need to add a false URI.

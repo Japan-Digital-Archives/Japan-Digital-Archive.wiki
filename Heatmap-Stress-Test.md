@@ -12,3 +12,8 @@ This creates the file geo_tweets_hour_2015_12_03_22.json.  This json file can be
 in src/Zeega/IngestionBundle/Command/PersistCommand.php, duplicates are recognized by:
 >findOneBy(array("uri"=>$item["uri"], "user"=>$user));
 So, as the tweets are converted to JSON we need to add a false URI.
+
+The zeega:persist command seems to add items to the production database.  Running zeega:persist from /var/www/spacemansteve generates an error:
+> [InvalidArgumentException]                               
+>  There are no commands defined in the "zeega" namespace
+

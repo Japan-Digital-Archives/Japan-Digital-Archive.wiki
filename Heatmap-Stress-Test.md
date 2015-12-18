@@ -18,5 +18,4 @@ The zeega:persist command seems to add items to the production database.  Runnin
 >  There are no commands defined in the "zeega" namespace
 
 So, the php code has been modified to also generate xml files ingestable by Solr.  They are sent to Solr with:
->curl "http://dev.jdarchive.org:8983/solr/jda/update?commit=true" --data-binary @testTweets.xml -H "Cont\
-ent-Type:application/xml;charset=utf-8"
+>curl "http://dev.jdarchive.org:8983/solr/jda/update?commit=true" --data-binary @testTweets.xml -H "Content-Type:application/xml;charset=utf-8"

@@ -19,7 +19,7 @@ Rather than going through MySQL, you can view a list of our items (with convenie
     ```
     ssh user@dev.jdarchive.org
     cd /var/www/zeega
-    app/console zeega:persist --file_path=PATH_TO_THE_JSON_FILE --ingestor=console --user=USER_ID --replace_duplicates
+    sudo app/console zeega:persist --file_path=PATH_TO_THE_JSON_FILE --ingestor=console --user=USER_ID --replace_duplicates
     ```
     The parameter `--check_for_duplicates` is optional. When this parameter is used only items that don't exist on the database will be imported. The duplicate check is made using the item URI.
 

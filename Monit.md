@@ -3,10 +3,11 @@ The production server runs [Monit](https://mmonit.com/monit/).  It is a open sou
 
 Monit config files are in /etc/monit, mostly /etc/monit/conf.d/jda.  To allow monit to send email alerts, I created a gmail account name jdarchiveMonit@gmail.com.  Monit can send email alerts to any account, it uses this account to connect to gmail's smtp mail server.  Sending mail is configured in [/etc/monit/conf.d/jda](https://mmonit.com/wiki/Monit/Gmail).  
 
-To receive email alerts, edit the jda file and add your email address.  Current the email recipients are configured as:
+There are two ways you can receive email alerts.  One option is to edit the jda file and add your email address.  Current the email recipients are configured as:
 >set alert spacemansteve@gmail.com with reminder on 2 cycle
 >
 >set alert jdarchiveMonit@gmail.com with reminder on 2 cycle
+The other option is to log into the jdarchiveMonit@gmail.com email account and [forward emails to another account](https://support.google.com/mail/answer/10957?hl=en).  
 
 Monit logs to /var/log/monit.log.
 

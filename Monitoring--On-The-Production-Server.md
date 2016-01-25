@@ -14,7 +14,7 @@ There are two ways you can receive email alerts from Monit about errors.  One op
 
 The other option is to log into the jdarchiveMonit@gmail.com email account and [forward emails to your email address](https://support.google.com/mail/answer/10957?hl=en). 
 
-Note that monit sends an alert when an error condition is detected and when its config files have changed.  So, when someone reconfigures monit, it will send an email for
+Note that monit sends an alert when an error condition is detected and when its config files are reloaded/changed.  When someone reloads a modified monit config file, monit will send an email for
 >Monit instance changed Service ip-10-73-128-167.ec2.internal, Monit reloaded
 
 

@@ -7,6 +7,7 @@ There are two ways you can receive email alerts.  One option is to edit the jda 
 >set alert spacemansteve@gmail.com with reminder on 2 cycle
 >
 >set alert jdarchiveMonit@gmail.com with reminder on 2 cycle
+
 The other option is to log into the jdarchiveMonit@gmail.com email account and [forward emails to another account](https://support.google.com/mail/answer/10957?hl=en).  
 
 Monit logs to /var/log/monit.log.

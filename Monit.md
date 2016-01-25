@@ -5,4 +5,4 @@ Monit config files are in /etc/monit, mostly /etc/monit/conf.d/jda.  To allow mo
 
 Monit logs to /var/log/monit.log.
 
-After editing a config file, you should check it for syntax errors using "sudo monit -t".  To have Monit process the new config files, run "sudo monit".
+After editing a config file, you should check it for syntax errors using "sudo monit -t".  To have Monit process the new config files, run "sudo monit reload".

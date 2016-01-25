@@ -5,6 +5,7 @@ Monit config files are in /etc/monit, mostly /etc/monit/conf.d/jda.  To allow mo
 
 To receive email alerts, edit the jda file and add your email address.  Current the email recipients are configured as:
 >set alert spacemansteve@gmail.com with reminder on 2 cycle
+>
 >set alert jdarchiveMonit@gmail.com with reminder on 2 cycle
 
 Monit logs to /var/log/monit.log.

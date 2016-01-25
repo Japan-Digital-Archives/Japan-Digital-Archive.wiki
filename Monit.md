@@ -18,8 +18,11 @@ Note that monit sends an alert when an error condition is detected and when its 
 >Monit instance changed Service ip-10-73-128-167.ec2.internal, Monit reloaded
 
 
-## Disk Nearly Full Status
+## Disk Nearly Full Monitoring
 An error state can occur when old log files fill completely fill up the disk.  When that happens, Solr stops working.  To prevent this from happening, monit will send an email alert when the disk reaches 93% full.  When the disk reaches 98% full monit will send an alert and automatically run a shell script that deletes many old log files.
+
+## Server Status Monitoring
+Monit sends http requests to jdarchive.org and sends alerts when the http server is down or Solr is not working properly.  
 
 ## Changing Monit Config Files
 After editing a config file, you should check it for syntax errors using "sudo monit -t".  To have Monit process the new config files, run "sudo monit reload".

@@ -11,3 +11,5 @@ To receive email alerts, edit the jda file and add your email address.  Current 
 Monit logs to /var/log/monit.log.
 
 After editing a config file, you should check it for syntax errors using "sudo monit -t".  To have Monit process the new config files, run "sudo monit reload".
+
+Since the outgoing mail port (587) was already open, I did not have to change the server's firewall settings.

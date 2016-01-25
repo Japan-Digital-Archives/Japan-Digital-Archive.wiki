@@ -18,6 +18,27 @@ Rebecca logs into prod by going through dev.
 
 on dev, Solr 5.3.1 is running from /opt/solr5.3.1/solr-5.3.1/ on port 8983.  Logging goes to /opt/solr5.3.1/solr-5.3.1/server/logs/solr-8983-console.log.  It is started with ./bin/solr start.  The old version of Solr jda used is still running on it same port (8080?).
 
+On production, Solr can be stopped with
+> sudo service tomcat7 stop.
+
+And, apache with
+>sudo service apache2 stop
+
+Log files that need to be rotated out include:
+> /var/log/tomcat7/catalina.out
+
+> /var/log/apache2/access.log
+
+> /var/log/auth.log
+
+> /var/log/updatesolr.log
+
+To delete the contents of a file: 
+> echo > foo.txt
+
+To compress a file: 
+> tar cvzf foo.txt.gz foo.txt
+
 ## Login On Dev
 Contemporaneous notes while I'm investigating the [login problem on dev](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/issues/1003)
 

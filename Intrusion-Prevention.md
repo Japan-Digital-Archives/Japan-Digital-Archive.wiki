@@ -8,7 +8,7 @@ During the week of 1/25/2016 I noticed both the production and the development s
 >Jan 26 14:53:51 ip-10-73-128-167 sshd[7889]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=59.63.188.53  user=root
 >Jan 26 14:53:53 ip-10-73-128-167 sshd[7889]: Failed password for root from 59.63.188.53 port 10066 ssh2
 
-On prod, it seems all the attacks are to the account with username root.  On dev, other usernames are being guessed.  The IP address of the attack changes at least daily.
+On prod, it seems all the attacks were to the account with username root, over a thousand attempts a day (each probably with 3 different passwords).  On dev, other usernames are being guessed.  The IP address of the attack changes at least daily.
 
 
 ##Susceptibility

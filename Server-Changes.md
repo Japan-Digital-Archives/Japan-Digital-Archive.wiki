@@ -11,7 +11,7 @@ The following log files were backed-up and compressed in /home/ubuntu/backup/old
 
 > /var/log/updatesolr.log
 
-This freed up about 5 gig of disk space.
+This freed up about 5 gig of disk space, reducing used space from 82% to 53%.
 
 
 **2015-09-15**

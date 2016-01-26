@@ -27,7 +27,7 @@ It was not previously installed on prod or dev.
 
 Fail2ban detects attacks using regular expressions on specific log files.  They are specified on filter files (such as /etc/fail2ban/filters.d/sshd.conf).  The actions to take in response to an attack are defined in action files (such as /etc/fail2ban/action.d/iptables.conf).  Finally, jail files links filters to use with the actions to take when they are detected (/etc/fail2ban/jail.com).  None of the built-in config files should be changed (to permit seamless upgrades).  Instead, use a separate directory for local changes.  
 
-The installation included two surprises:
+The installation included three surprises.  First, a bunch of libraries are loaded:
 >Reading state information... Done
 
 >The following extra packages will be installed:
@@ -46,6 +46,17 @@ The installation included two surprises:
 
 >python-support whois
 
-and some questions about configuring a mail server.
+Second, it asks some questions about configuring a mail server.  Third, is seems to start running with the default configuration automatically.
+
+To examine the status of fail2ban use:
+>% sudo fail2ban-client status
+
+>Status
+>|- Number of jail:	1
+>`- Jail list:		ssh
+
+This says it monitoring log files for ssh activity and temporarily blacklisting offending IP addresses.
+
+
 
 

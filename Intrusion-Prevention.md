@@ -21,8 +21,31 @@ Both prod and dev have logcheck installed but it isn't running.  It does not app
 
 ##Configuring Fail2ban and Logwatch
 Fail2ban is installed with:
->sudo apt-get install fail2ban
+>sudo apt-get install fail2ban logwatch
 
 It was not previously installed on prod or dev.
 
 Fail2ban detects attacks using regular expressions on specific log files.  They are specified on filter files (such as /etc/fail2ban/filters.d/sshd.conf).  The actions to take in response to an attack are defined in action files (such as /etc/fail2ban/action.d/iptables.conf).  Finally, jail files links filters to use with the actions to take when they are detected (/etc/fail2ban/jail.com).  None of the built-in config files should be changed (to permit seamless upgrades).  Instead, use a separate directory for local changes.  
+
+The installation included two surprises:
+>Reading state information... Done
+
+>The following extra packages will be installed:
+
+>  gamin libdate-manip-perl libgamin0 libyaml-syck-perl postfix python-central python-gamin python-support whois
+
+>Suggested packages:
+
+>  mailx fortune-mod procmail postfix-mysql postfix-pgsql postfix-ldap postfix-pcre sasl2-bin dovecot-common 
+
+>postfix-cdb postfix-doc
+
+>The following NEW packages will be installed:
+
+>  fail2ban gamin libdate-manip-perl libgamin0 libyaml-syck-perl logwatch postfix python-central python-gamin 
+
+>python-support whois
+
+and some questions about configuring a mail server.
+
+

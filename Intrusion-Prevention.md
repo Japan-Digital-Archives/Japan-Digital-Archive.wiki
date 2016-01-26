@@ -60,7 +60,7 @@ This says it is running the "ssh jail" which monitors log files for ssh activity
 By the default configuration, when an IP address is blacklisted it will be ignored for 10 minutes.  If login fails 3 times in a row in quick succession, you may be blacklisted.  Since each login attempt allows you to enter the password 3 different times, you actually get 9 opportunities to enter a password before blacklisting can occur.
 
 The config file /etc/fail2ban/jail.local holds local settings.  It must start with a directive like [DEFAULT].  After it is changed, you must:
-> %sudo fail2ban-client reload
+> % sudo fail2ban-client reload
 
 fail2ban, probably via logwatch, can send daily emails that recap activity.  I'm not sure of those details.  
 

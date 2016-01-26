@@ -14,4 +14,9 @@ On prod, it seems all the attacks are to the account with username root.  On dev
 For production, the root account does not accept logins (only available via sudo, but I need to double check).  Also the ubuntu account requires a ssh key and does not use passwords.  So, I do not think production is really susceptible.  This is not the case for the dev server.  The server does use username and passwords to authenticate so this attack could succeed.  
 
 ##Prevention
-A quick review of the options points to Fail2ban.  It is [the most popular](https://www.google.com/trends/explore#q=fail2ban%2C%20denyhosts%2C%20ossec&cmpt=q&tz=Etc%2FGMT%2B5) option, has been recently updated, has useful documentation and is discussed on stackoverflow.  
+A quick review of the options points to Fail2ban.  It is [the most popular](https://www.google.com/trends/explore#q=fail2ban%2C%20denyhosts%2C%20ossec&cmpt=q&tz=Etc%2FGMT%2B5) option, has been recently updated, has [useful documentation](http://www.fail2ban.org/wiki/index.php/Main_Page) and is discussed on stackoverflow.  Like similar tools, fail2ban scans for attacks by reading standard log files.  For example, from /var/log/auth.log it can see repeated failed login attempts from a specific IP address and add the address to a blacklist.  Other kinds of attacks are also detected.
+
+##Configuring Fail2ban
+Fil2ban is installed with:
+>sudo apt-get install fail2ban
+

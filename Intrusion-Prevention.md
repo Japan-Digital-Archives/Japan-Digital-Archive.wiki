@@ -21,7 +21,7 @@ Both prod and dev have logcheck installed but it isn't running.  It does not app
 
 ##Configuring Fail2ban and Logwatch
 Fail2ban is installed with:
->sudo apt-get install fail2ban logwatch
+>sudo apt-get install fail2ban
 
 It was not previously installed on prod or dev.
 

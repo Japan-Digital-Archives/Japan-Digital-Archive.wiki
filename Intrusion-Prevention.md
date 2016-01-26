@@ -8,15 +8,18 @@ During the week of 1/25/2016 I noticed both the production and the development s
 >Jan 26 14:53:51 ip-10-73-128-167 sshd[7889]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=59.63.188.53  user=root
 >Jan 26 14:53:53 ip-10-73-128-167 sshd[7889]: Failed password for root from 59.63.188.53 port 10066 ssh2
 
-On prod, it seems all the attacks are to the account with username root.  On dev, other usernames are being guessed.  
+On prod, it seems all the attacks are to the account with username root.  On dev, other usernames are being guessed.  The IP address of the attack changes at least daily.
 
 ##Susceptibility
 For production, the root account does not accept logins (only available via sudo, but I need to double check).  Also the ubuntu account requires a ssh key and does not use passwords.  So, I do not think production is really susceptible.  This is not the case for the dev server.  The server does use username and passwords to authenticate so this attack could succeed.  
 
 ##Prevention
-A quick review of the options points to Fail2ban.  It is [the most popular](https://www.google.com/trends/explore#q=fail2ban%2C%20denyhosts%2C%20ossec&cmpt=q&tz=Etc%2FGMT%2B5) option, has been recently updated, has [useful documentation](http://www.fail2ban.org/wiki/index.php/Main_Page) and is discussed on stackoverflow.  Like similar tools, fail2ban scans for attacks by reading standard log files.  For example, from /var/log/auth.log it can see repeated failed login attempts from a specific IP address and add the address to a blacklist.  Other kinds of attacks are also detected.
+A quick review of the options points to Fail2ban.  It is [the most popular](https://www.google.com/trends/explore#q=fail2ban%2C%20denyhosts%2C%20ossec&cmpt=q&tz=Etc%2FGMT%2B5) option, has been recently updated, has [useful documentation](http://www.fail2ban.org/wiki/index.php/Main_Page), it is discussed on stackoverflow and [has a lightning talk video](https://www.youtube.com/watch?v=xcXheAWy7cU#t=190).  Like similar tools, fail2ban scans for attacks by reading standard log files.  For example, from /var/log/auth.log it can see repeated failed login attempts from a specific IP address and add the address to a blacklist.  Other kinds of attacks are also detected.
 
-##Configuring Fail2ban
-Fil2ban is installed with:
+##Configuring Fail2ban and Logwatch
+Fail2ban is installed with:
 >sudo apt-get install fail2ban
 
+It was not previously installed on prod or dev.
+
+Fail2ban detects attacks using regular expressions on specific log files.  They are specified on filter files (such as /etc/fail2ban/filters.d/sshd.conf).  The actions to take in response to an attack are defined in action files (such as /etc/fail2ban/action.d/iptables.conf).  Finally, jail files links filters to use with the actions to take when they are detected (/etc/fail2ban/jail.com).  None of the built-in config files should be changed (to permit seamless upgrades).  Instead, use a separate directory for local changes.  

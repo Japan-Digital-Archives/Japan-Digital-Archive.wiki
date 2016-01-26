@@ -55,7 +55,12 @@ To examine the status of fail2ban use:
 >|- Number of jail:	1
 >`- Jail list:		ssh
 
-This says it monitoring log files for ssh activity and temporarily blacklisting offending IP addresses.
+This says it is running the "ssh jail" which monitors log files for ssh activity and temporarily blacklists offending IP addresses.
+
+By the default configuration, when an IP address is blacklisted it will be ignored for 10 minutes.  If login fails 3 times in a row in quick succession, you may be blacklisted.  Since each login attempt allows you to enter the password 3 different times, you actually get 9 opportunities to enter a password before blacklisting can occur.
+
+The config file jail.local holds local settings.  It must start with a directive like [DEFAULT].
+fail2ban, probably via logwatch, can send daily emails that recap activity.  I'm not sure of those details.  
 
 
 

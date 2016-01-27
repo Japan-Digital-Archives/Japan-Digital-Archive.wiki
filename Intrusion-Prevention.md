@@ -64,6 +64,15 @@ The config file /etc/fail2ban/jail.local holds local settings.  It must start wi
 
 fail2ban, probably via logwatch, can send daily emails that recap activity.  I'm not sure of those details.  
 
+##Results
+The fail2ban log file at /var/log/fail2ban.log contains:
+>2016-01-26 23:54:37,579 fail2ban.actions: WARNING [ssh] Ban 183.3.202.112
+
+>2016-01-27 00:04:38,221 fail2ban.actions: WARNING [ssh] Unban 183.3.202.112
+
+>2016-01-27 00:55:02,011 fail2ban.actions: WARNING [ssh] Ban 59.45.79.39
+
+>2016-01-27 01:05:02,709 fail2ban.actions: WARNING [ssh] Unban 59.45.79.39
 
 
 

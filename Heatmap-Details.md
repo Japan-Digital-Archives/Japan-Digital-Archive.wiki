@@ -45,3 +45,7 @@ It would be nice if rendering the heatmap was quicker.  I used the Chrome develo
 To make the UI more responsive, I considered moving work to a web worker.  Web workers allow some of the code to run in a separate thread so the main thread can quickly respond to user generated events.  However, web worker threads can not update the DOM.  Since the web worker could not make any OpenLayers calls, we couldn't move the most time consuming elements out of the main thread.  
 
 Generating the Solr request takes 15ms, a response is received about 500ms later.
+
+##Jenks And Other Options
+As noted above, Jenks slows down rendering.  Are there other options?  Yes, several screen shots are attached to 
+illustrate them.

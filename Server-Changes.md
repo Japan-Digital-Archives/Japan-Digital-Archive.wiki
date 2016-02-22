@@ -1,5 +1,8 @@
 This page tracking changes to the production server.
 
+**2016-02-22**
+Steve installed a new release of Solr (to support heatmaps) and a new release of Java (needed by Solr).
+
 **2016-01-25**
 Steve changed the monit config files so it can send email via the jdarchiveMonit@gmail.com account.  Monit alerts on disk filling up and eventually deletes log files.  Monit alerts on web servers down.  In the early evening, restarted web services to verify monit alerts properly, rotate log files, and verify smooth restart.
 The following log files were backed-up and compressed in /home/ubuntu/backup/oldLogFiles:

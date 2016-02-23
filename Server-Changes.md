@@ -1,7 +1,7 @@
 This page tracking changes to the production server.
 
 **2016-02-22**
-Steve installed a new release of Solr (to support heatmaps, wget http://archive.apache.org/dist/lucene/solr/5.5.0/solr-5.5.0.tgz) and a new release of Java (needed by Solr, sudo apt-get install openjdk-7-jdk, installed the new versions of many libraries).  Starting this in the background was done with export JAVA_HOME=/usr/lib/jvm/java-7-openjdk-amd64 ; bin/solr -f -p 9090.
+Steve installed a new release of Solr (to support heatmaps, wget http://archive.apache.org/dist/lucene/solr/5.5.0/solr-5.5.0.tgz into /opt/solrHeatmap) and a new release of Java (needed by Solr, sudo apt-get install openjdk-7-jdk, installed the new versions of many libraries).  Starting this in the background was done with export JAVA_HOME=/usr/lib/jvm/java-7-openjdk-amd64 ; bin/solr -f -p 9090.
 
 **2016-01-25**
 Steve changed the monit config files so it can send email via the jdarchiveMonit@gmail.com account.  Monit alerts on disk filling up and eventually deletes log files.  Monit alerts on web servers down.  In the early evening, restarted web services to verify monit alerts properly, rotate log files, and verify smooth restart.

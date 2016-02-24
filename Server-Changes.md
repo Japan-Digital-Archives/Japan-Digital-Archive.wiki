@@ -1,6 +1,9 @@
 This page tracking changes to the production server.
 
-**2016-02-22**
+**2016-02-24**
+Since the new Solr runs with a new version of Java, Steve had to recompile the [data import plugin](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/wiki/Solr-Plugin-For-Data-Import).  This was done in ~/tmp/solrDataImport/solr-item-transformer/src with export JAVA_HOME=/usr/lib/jvm/java-7-openjdk-amd64/ and ./build.sh.  
+
+**2016-02-23**
 Steve added a Java file (mysql-connector-java-5.1.36-bin.jar) so the new Solr instance can connect to the database.  Also, some Solr config files were tweaked.
 
 **2016-02-22**

@@ -4,7 +4,7 @@ This page tracking changes to the production server.
 Fixed issue #1065, wrong Solr field was being searched.
 
 **2016-03-12**
-Completed update of production server to new heatmap based code.  A single Solr instance in /opt/solrHeatmap is running on port 8080.  The old Solr ran under Tomcat.  Using Tomcat is not longer preferred, instead it is started with bin/solr -m 700m -p 8080.
+Completed update of production server to new heatmap based code.  A single Solr instance in /opt/solrHeatmap is running on port 8080.  The old Solr ran under Tomcat.  Using Tomcat is not longer the preferred way to run Solr.  On production, Solr is started with bin/solr -m 700m -p 8080.
 
 **2016-02-24**
 Since the new Solr runs with a new version of Java, Steve had to recompile the [data import plugin](https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/wiki/Solr-Plugin-For-Data-Import).  This was done in ~/tmp/solrDataImport/solr-item-transformer/src with export JAVA_HOME=/usr/lib/jvm/java-7-openjdk-amd64/ and ./build.sh.  

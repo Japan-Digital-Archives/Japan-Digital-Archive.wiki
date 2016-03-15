@@ -1,5 +1,8 @@
 This page tracking changes to the production server.
 
+**2016-03-15**
+Changed start date on map time slider: https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/issues/1068.
+
 **2016-03-14**
 Fixed issue #1065, wrong Solr field was being searched.
 

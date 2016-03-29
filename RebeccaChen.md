@@ -1,3 +1,9 @@
+### Solar heatmap
+Error: ParameterNotFoundException: You have requested a non-existent parameter "solrheatmap_url"
+Solution: Add the following line to app/config/parameters.ini:
+  solrHeatmap_url = http://dev.jdarchive.org:8080/solr/zeega/select
+(If issue persists, ask Steve.)
+
 ### Dev database
 Javier's is at dev.jdarchive.org/javier2/web/admin/zeega/data/item/list
 

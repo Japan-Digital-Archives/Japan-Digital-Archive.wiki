@@ -1,5 +1,8 @@
 This page tracking changes to the production server.
 
+**2016-05-09**
+Added tracking by LuckyOrange as requested by ADK
+
 **2016-03-15**
 Changed start date on map time slider: https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/issues/1068.
 

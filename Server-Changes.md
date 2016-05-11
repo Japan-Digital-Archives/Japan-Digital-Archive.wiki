@@ -1,5 +1,8 @@
 This page tracking changes to the production server.
 
+**2016-05-11**
+Changed Solr plugin for data import in ~/tmp/solrDataImport/solr-item-transformer/src, improved logging and error handling.
+
 **2016-05-09**
 Added tracking by LuckyOrange as requested by ADK
 

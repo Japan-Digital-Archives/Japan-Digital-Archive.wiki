@@ -1,4 +1,5 @@
-# 1086 
+# 6/5/16
+### 1086 
         - tailing the solr log file and adding items
             - /opt/solrHeatmap/solr-5.5.0/server/logs
               solr-8080-console.log
@@ -15,9 +16,9 @@
                 - waiting for steve to implement logs
 
 # 6/7/16
-## ADK
+  - ADK
   - talk to them about kahoku experience
-## 1086
+### 1086
   -  ok so grab a single item and try to re-ingest it somehow
   - ok doesn't seem to have anything to do with uploader identity, strangely enough it won't even upload under my name....
         - now trying to unpublish and republish... nope
@@ -36,14 +37,12 @@
     - So play around with attr of ItemTransformer
     - try setting attributes key values as strings
 
-# 6/10/16 - 6/
+# 6/10/16
     - even non-japanese letters cause problems
     - just attributes
     - ok investigate the other ItemTransformer files in /tmp 
         - try comments
         - try try removing serialization and see if editing an item while tailing fails then.
-
-# todo
     - https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/issues/899#issuecomment-213865329
     - https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/issues/1095
     - https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/issues/1078

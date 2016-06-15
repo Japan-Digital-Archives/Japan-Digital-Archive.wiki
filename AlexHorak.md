@@ -1,5 +1,4 @@
-# todo
-    # 1086 
+# 1086 
         - tailing the solr log file and adding items
             - /opt/solrHeatmap/solr-5.5.0/server/logs
               solr-8080-console.log
@@ -16,11 +15,11 @@
                 - waiting for steve to implement logs
 
 # 6/7/16
-    # ADK
-        - talk to them about kahoku experience
-    # 1086
-        -  ok so grab a single item and try to re-ingest it somehow
-        - ok doesn't seem to have anything to do with uploader identity, strangely enough it won't even upload under my name....
+## ADK
+  - talk to them about kahoku experience
+## 1086
+  -  ok so grab a single item and try to re-ingest it somehow
+  - ok doesn't seem to have anything to do with uploader identity, strangely enough it won't even upload under my name....
         - now trying to unpublish and republish... nope
         - next try the enabled flag, nope
         - next try my id and check my db page, nope
@@ -28,7 +27,8 @@
             - try url
             - try preview
             - see if i can find it on the creator's page, even after removing all the attributes and tags
-        WOAH - just uploaded original (after removing tags and attrs) and it works! so problem remains in there. what's the next step here?
+        WOAH - just uploaded original (after removing tags and attrs) and it works! so problem remains in there. what's the      
+   - next step here?
             take another item: back up tags, upload to /var/www/zeega, strip tags and upload and that's it
 
 # 6/9/16

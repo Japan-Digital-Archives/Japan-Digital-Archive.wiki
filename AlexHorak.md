@@ -1,0 +1,53 @@
+# todo
+    # 1086 
+        - tailing the solr log file and adding items
+            - /opt/solrHeatmap/solr-5.5.0/server/logs
+              solr-8080-console.log
+            - tail -f solr-8080-console.log (keep polling that file and see if it changes)
+        - steve added the solr field = wkt string, begins with "P"
+        - sent stacktrace to Steve, see what he thinks, looks like solr issue
+        - looks like it's not reproducing for updates or for new ads
+        - so let's check if 1 still holds
+            - was able to replicated for item 1828597
+            - now logging out itemTransformer file thing
+                - two locations.... for some reason none of these are even printing anything...
+                - ah maybe i need to print them to a different file, maybe the one i' tailing.... duh
+                - how are things logged in the first place?
+                - waiting for steve to implement logs
+
+# 6/7/16
+    # ADK
+        - talk to them about kahoku experience
+    # 1086
+        -  ok so grab a single item and try to re-ingest it somehow
+        - ok doesn't seem to have anything to do with uploader identity, strangely enough it won't even upload under my name....
+        - now trying to unpublish and republish... nope
+        - next try the enabled flag, nope
+        - next try my id and check my db page, nope
+        - i've seemingly checked every possible thing
+            - try url
+            - try preview
+            - see if i can find it on the creator's page, even after removing all the attributes and tags
+        WOAH - just uploaded original (after removing tags and attrs) and it works! so problem remains in there. what's the next step here?
+            take another item: back up tags, upload to /var/www/zeega, strip tags and upload and that's it
+
+# 6/9/16
+    - tail tail -f solr-8080-console.log &
+    - So play around with attr of ItemTransformer
+    - try setting attributes key values as strings
+
+# 6/10/16 - 6/
+    - even non-japanese letters cause problems
+    - just attributes
+    - ok investigate the other ItemTransformer files in /tmp 
+        - try comments
+        - try try removing serialization and see if editing an item while tailing fails then.
+
+# todo
+    - https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/issues/899#issuecomment-213865329
+    - https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/issues/1095
+    - https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/issues/1078
+    - https://docs.google.com/document/d/1MRbIrvij6_ytlooEWC72dfgbDom6wvneAU5DOQrjhkE/edit
+    - https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/issues/1071
+
+# 6/15/16

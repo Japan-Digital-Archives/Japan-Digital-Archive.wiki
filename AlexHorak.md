@@ -44,6 +44,8 @@
         - try comments
         - try try removing serialization and see if editing an item while tailing fails then.
 
-# 6/15/16
+# 6/15/16 
+   - #1096
    - Using the pop-up editor to add tags, overwrites existing attributes.
-       - payload doesn't include attributes anywhere and there's no way they have complex merging code, so they probably just overwrite tags from anywhere. This might be solvable by including the attributes in the payload... or by updating just the tags if possible.  
+       - payload doesn't include attributes anywhere and there's no way they have complex merging code, so they probably just overwrite tags from anywhere. This might be solvable by including the attributes in the payload... or by updating just the tags if possible. Let's checkout the payload on save first. So payload includes a blank attributes tag. Let's remove that. So it looks like on line 176 in `jda.view.fancybox._fancybox.js`, that only tags are being saved. But i'm not seeing any network requests. Actually attributes are being grabbed apparently, let's log that out, those should be blank because i'm not seeing any cross the wire. 
+       - the attribute field just needs to be not called on that page

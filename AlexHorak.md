@@ -43,10 +43,7 @@
     - ok investigate the other ItemTransformer files in /tmp 
         - try comments
         - try try removing serialization and see if editing an item while tailing fails then.
-    - https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/issues/899#issuecomment-213865329
-    - https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/issues/1095
-    - https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/issues/1078
-    - https://docs.google.com/document/d/1MRbIrvij6_ytlooEWC72dfgbDom6wvneAU5DOQrjhkE/edit
-    - https://github.com/Japan-Digital-Archives/Japan-Digital-Archive/issues/1071
 
 # 6/15/16
+   - Using the pop-up editor to add tags, overwrites existing attributes.
+       - payload doesn't include attributes anywhere and there's no way they have complex merging code, so they probably just overwrite tags from anywhere. This might be solvable by including the attributes in the payload... or by updating just the tags if possible.  

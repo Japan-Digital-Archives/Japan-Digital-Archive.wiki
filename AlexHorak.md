@@ -54,4 +54,4 @@
 Investigated more into #1096. Turns out that attributes are sent back to the server regardless of what I do on the frontend. So the problem might be what steve did in preventing them from reaching the frontend in the first place. Reach out to him first and then try to find the initial Item call which currently brings down an empty array of attributes.
 
 # 6/29/16
-I'm now investigating what changes took place in the code when this started failing. So June 11th. Damn. None of Steve's changes are tracked.
+I'm now investigating what changes took place in the code when this started failing. So June 11th. Damn. None of Steve's changes are tracked. Ok let's see what Koko says about these changes having persisted. Only thing to do is to look into how the server is delivering the payload since it's not the frontend's fault for not receiving the data it needs! I could also look into the handling of the payload that is sent back to the server, try to make it ignore the "attributes".

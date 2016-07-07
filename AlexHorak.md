@@ -55,3 +55,20 @@ Investigated more into #1096. Turns out that attributes are sent back to the ser
 
 # 6/29/16
 I'm now investigating what changes took place in the code when this started failing. So June 11th. Damn. None of Steve's changes are tracked. Ok let's see what Koko says about these changes having persisted. Only thing to do is to look into how the server is delivering the payload since it's not the frontend's fault for not receiving the data it needs! I could also look into the handling of the payload that is sent back to the server, try to make it ignore the "attributes".
+
+# 7/6/16
+Looking into how to setup an automatic RSS feed for importing the Asahi news headlines:
+
+http://www3.asahi.com/xml/portal/ajw.xml
+
+I have access via curl. Now to setup a cron job. Let's put this all within the '/sftp/ftp-user/' directory on the development server to maintain the process as before.
+
+# 7/7/16
+- cron job for a specific time
+- 
+
+## thoughts on setting up Asahi upload automatically
+- upload images to AWS S3 upon reception
+- would need error reporting on failure of some kind - email?
+- create a python file that automates the formatting and JSON linting
+- and then a bash file that just itself runs on a cron

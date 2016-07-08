@@ -65,7 +65,10 @@ I have access via curl. Now to setup a cron job. Let's put this all within the '
 
 # 7/7/16
 - cron job for a specific time
-- 
+- ok installed feedparser onto production for some xml parsing tests
+
+# 7/8/16
+- log onto production and continue working with `asahi_test` feedparser
 
 ## thoughts on setting up Asahi upload automatically
 - upload images to AWS S3 upon reception

@@ -70,6 +70,9 @@ I have access via curl. Now to setup a cron job. Let's put this all within the '
 # 7/8/16
 - log onto production and continue working with `asahi_test` feedparser
 
+# 7/9/16
+Setup ADK on development and production environment.
+
 ## thoughts on setting up Asahi upload automatically
 - upload images to AWS S3 upon reception
 - would need error reporting on failure of some kind - email?

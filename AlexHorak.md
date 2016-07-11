@@ -73,6 +73,10 @@ I have access via curl. Now to setup a cron job. Let's put this all within the '
 # 7/9/16
 Setup ADK on development and production environment.
 
+# 7/11/16
+Finish Setting ADK on development and production environment.
+
+
 ## thoughts on setting up Asahi upload automatically
 - upload images to AWS S3 upon reception
 - would need error reporting on failure of some kind - email?

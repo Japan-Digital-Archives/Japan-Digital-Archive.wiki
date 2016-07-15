@@ -76,6 +76,14 @@ Setup ADK on development and production environment.
 # 7/11/16
 Finish Setting ADK on development and production environment.
 
+# 7/12/16
+RSS scheming and trying to debug sebastian's issue
+
+# 7/15/16
+idea:
+  - put files in one place via cron job
+  - once a month combine files manually or via cron
+
 
 ## thoughts on setting up Asahi upload automatically
 - upload images to AWS S3 upon reception

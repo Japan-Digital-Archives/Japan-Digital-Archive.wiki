@@ -80,6 +80,7 @@ Finish Setting ADK on development and production environment.
 RSS scheming and trying to debug sebastian's issue
 
 # 7/15/16
+#1100
 ideas:
   - put files in one place via cron job
   - once a month combine files manually or via cron

@@ -80,9 +80,10 @@ Finish Setting ADK on development and production environment.
 RSS scheming and trying to debug sebastian's issue
 
 # 7/15/16
-idea:
+ideas:
   - put files in one place via cron job
   - once a month combine files manually or via cron
+- ok so right now, for some reason, my subscriber.txt feedparser is not pulling down the whole xml file, so let's do that with bash instead and then feed that through my new converter.py file
 
 
 ## thoughts on setting up Asahi upload automatically

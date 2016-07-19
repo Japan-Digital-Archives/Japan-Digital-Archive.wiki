@@ -85,6 +85,8 @@ RSS scheming and trying to debug sebastian's issue
   - once a month combine files manually or via cron
 - ok so right now, for some reason, my subscriber.txt feedparser is not pulling down the whole xml file, so let's do that with bash instead and then feed that through my new converter.py file
 
+# 7/19/16
+- Great, ok got the proper file formatted properly and coming down via a script and bash. It's sitting within `/var/www/zeega/asahi_rss_test`.
 
 ## thoughts on setting up Asahi upload automatically
 - upload images to AWS S3 upon reception

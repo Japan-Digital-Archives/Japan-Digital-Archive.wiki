@@ -88,6 +88,13 @@ RSS scheming and trying to debug sebastian's issue
 # 7/19/16
 - Great, ok got the proper file formatted properly and coming down via a script and bash. It's sitting within `/var/www/zeega/asahi_rss_test`.
 
+# 7/21/16
+- debug session with sebastien notes:
+- two different `/items` requests are going out, one 200s, the other 401s. Both are XHR requests
+- a `PUT` 401s on Seb's computer when he drags an item to the collection box
+- investigate request headers. A succesful ones looks like: `text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8` and a failed one looks like: `image/webp,image/*,*/*;q=0.8` so it might be getting chopped off somehow. The failed one also accesses: `.../collection/null` while the other hits `.../collection/2053818`
+- test out whether or not I can use my VPN to replicate the issue
+
 ## thoughts on setting up Asahi upload automatically
 - upload images to AWS S3 upon reception
 - would need error reporting on failure of some kind - email?

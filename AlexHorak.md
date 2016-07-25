@@ -95,6 +95,13 @@ RSS scheming and trying to debug sebastian's issue
 - investigate request headers. A succesful ones looks like: `text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8` and a failed one looks like: `image/webp,image/*,*/*;q=0.8` so it might be getting chopped off somehow. The failed one also accesses: `.../collection/null` while the other hits `.../collection/2053818`
 - test out whether or not I can use my VPN to replicate the issue
 
+# 7/25/16
+- Checking out if Steve's re-ingest worked. Unfortunately there are still blank pages for items (and these items are not blank in our db). So let me see if having attributes is still the problem, as it was before. Ok very strange, I removed the attributes and it still didn't load, then added them back and now it does. Maybe I didn't wait for enough time to propagate. Ok, trying this again but with logging, to see if that was even fixed... Ok, not seeing any errors in `./opt/solrHeatmap/solr-5.5.0/server/logs/solr-8080-console.log`. 
+- Ok, my theory is that removing attributes and readding them fixes the problem. Steve's change in how attributes are stored didn't change pre-existing items are stored (only new ones)... even though that's what the reingest is supposed to have accomplished. How else would my manual attribute upload (via the dashboard) fix things otherwise? 
+- Damn, ok so I removed a single attribute, then saw [this](https://gist.github.com/horak/743095c88e7449d4475f2c87f545ba32) output and then the item loaded. I couldn't discern anything out of the ordinary in there but let's also test to see if _any_ edit would accomplish this: Sweet! Ok so deleting a tag will also work, but it takes time for some cron job to update the entity. 
+- Next up, maybe just a small edit to the title or something, will that also fix the display problem: Yup
+- **In summary: Steve performed a re-ingest, blank items are still not propagating. But I discovered that any edit on an item's metadata will populate all the necessary info. Asking Steve if he thinks we should setup a script to try and do that. **
+
 ## thoughts on setting up Asahi upload automatically
 - upload images to AWS S3 upon reception
 - would need error reporting on failure of some kind - email?

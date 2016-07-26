@@ -102,6 +102,28 @@ RSS scheming and trying to debug sebastian's issue
 - Next up, maybe just a small edit to the title or something, will that also fix the display problem: Yup
 - **In summary: Steve performed a re-ingest, blank items are still not propagating. But I discovered that any edit on an item's metadata will populate all the necessary info. Asking Steve if he thinks we should setup a script to try and do that. **
 
+# 7/26/16
+- Ok so issue 1099: 
+- Tested out "button" on client with clean cache and from Japanese IP address, was not able to replicate.
+- But I did get a GET `collections/null` at one point though I don't know how to replicate it.
+- so what's happening is that the request isn't going through for some reason (unauthorized) and this then leads to the collection being unable to be accessed which then prevents the button that is assigned that route from pointing to it correctly... so I could try to find that code, thing is, are they authorized before or just incorrectly on that page?
+- what makes the collection request there so different? Actually I think it has less to do with the collection request and more with... 
+- ok interesting, i'm on the VPN, on the search route and when I search for "fire" with "all formats", I get a 404 (Not Found) on a GET request `http://jdarchive.org/en/null`, though nothing else seems to fail. Going to that collection works perfectly and also allows dragging etc. So this 404 seems to have zero impact. So let's just focus on the `401`s for now.
+- to try on Seb's computer: are there any authorization issues on logon?
+- so what if I throw some debugging into the zeega API? Maybe log some 
+- Gearing up for a stackoverflow question:
+```
+I've encountered a very perplexing problem. I'm not looking for a solution as much as I'm looking for some debugging ideas.
+
+I have a php server running symfony. Here are the strange facts:
+
+1. Users experiencing this problem are successfully authenticated and 200 on all requests except a specific route, on which they 401.
+2. Users in the US can access this route, those in Japan can't.
+3. This issue happens across browsers
+4. A VPN was not able to replicate the issue.
+```
+- For some reason there are `PUT` requests that 401 on their end that 200 for me. Let's examine those differences. I'm going to sched another chat with Seb to investigate those further. Let me first put some logging in `/var/www/zeega/src/Zeega/ApiBundle/Controller/ItemsController.php:445`, since it's the only place that could be throwing out that 401. That code indicates that the user just isn't set. So the next thing to test would be to see if Seb is actually logging in properly. 
+
 ## thoughts on setting up Asahi upload automatically
 - upload images to AWS S3 upon reception
 - would need error reporting on failure of some kind - email?

@@ -85,6 +85,12 @@ RSS scheming and trying to debug sebastian's issue
   - once a month combine files manually or via cron
 - ok so right now, for some reason, my subscriber.txt feedparser is not pulling down the whole xml file, so let's do that with bash instead and then feed that through my new converter.py file
 
+## thoughts on setting up Asahi upload automatically
+- upload images to AWS S3 upon reception
+- would need error reporting on failure of some kind - email?
+- create a python file that automates the formatting and JSON linting
+- and then a bash file that just itself runs on a cron
+
 # 7/19/16
 - Great, ok got the proper file formatted properly and coming down via a script and bash. It's sitting within `/var/www/zeega/asahi_rss_test`.
 
@@ -124,8 +130,13 @@ I have a php server running symfony. Here are the strange facts:
 ```
 - For some reason there are `PUT` requests that 401 on their end that 200 for me. Let's examine those differences. I'm going to sched another chat with Seb to investigate those further. Let me first put some logging in `/var/www/zeega/src/Zeega/ApiBundle/Controller/ItemsController.php:445`, since it's the only place that could be throwing out that 401. That code indicates that the user just isn't set. So the next thing to test would be to see if Seb is actually logging in properly. 
 
-## thoughts on setting up Asahi upload automatically
-- upload images to AWS S3 upon reception
-- would need error reporting on failure of some kind - email?
-- create a python file that automates the formatting and JSON linting
-- and then a bash file that just itself runs on a cron
+# 8/1/16
+Spoke with Sebastien last night. It seems, strangely, that he's getting different console logs than I am. He's able to login successfully and doesn't seem to trip any wires until he start adding things to the collection box. I tested out using a different account with him but all the same problems arose. Console.logging in `ux/jda.ux.home.js` did propagate. 
+
+Things to test:
+- what events, other than the collection box, throw unauthorized logs? 
+- is Seb running entirely different code than me? This could be tested 
+- log ItemsController user object or something
+- could try to see where http event are happening and log something out there.
+- Can I somehow log some authentication related thing on the collections page, maybe on login? 
+

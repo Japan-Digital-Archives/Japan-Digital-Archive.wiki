@@ -133,10 +133,14 @@ I have a php server running symfony. Here are the strange facts:
 # 8/1/16
 Spoke with Sebastien last night. It seems, strangely, that he's getting different console logs than I am. He's able to login successfully and doesn't seem to trip any wires until he start adding things to the collection box. I tested out using a different account with him but all the same problems arose. Console.logging in `ux/jda.ux.home.js` did propagate. 
 
-Things to test:
-- what events, other than the collection box, throw unauthorized logs? 
-- is Seb running entirely different code than me? This could be tested 
-- log ItemsController user object or something
+# 8/3/16
+Sebastien wasn't feeling well, rescheduled but worked on what I should test:
+- test propagation first in ux/jda.ux.home.js (REMOVE)
+- log ItemsController user object at line 444 (REMOVE - and remove backup file as well)
+    - logging to `/var/log/apache2/horak-errors.log`
+- I'm not sure how to "release" code for zeega... ok to figure this out I'm grep'ing for the presence of a string elsewhere, maybe these files are also concatenated and minified somewhere.  
+
+- tail `/var/log/apache2/error.log`
+- what events, other than the collection box, can I get to throw unauthorized logs? 
 - could try to see where http event are happening and log something out there.
 - Can I somehow log some authentication related thing on the collections page, maybe on login? 
-

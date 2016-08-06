@@ -92,7 +92,7 @@ RSS scheming and trying to debug sebastian's issue
 - and then a bash file that just itself runs on a cron
 
 # 7/19/16
-- Great, ok got the proper file formatted properly and coming down via a script and bash. It's sitting within `/var/www/zeega/asahi_rss_test`.
+- Great, ok got the proper file formatted properly and coming down via a script and bash. It's sitting within `/var/www/zeega/asahi_rss_test`
 
 # 7/21/16
 - debug session with sebastien notes:
@@ -144,3 +144,8 @@ Sebastien wasn't feeling well, rescheduled but worked on what I should test:
 - what events, other than the collection box, can I get to throw unauthorized logs? 
 - could try to see where http event are happening and log something out there.
 - Can I somehow log some authentication related thing on the collections page, maybe on login? 
+
+# 8/6/16
+- issue 1100 - moved everything onto dev server where it belongs. `/var/www/zeega/asahi_rss_test`
+- So these guys come in like every 5 minutes. The question is, do they repeat? Well they must, because if not there would be 5*60*24*31 = 223,200 per month. So that means I'll need something to handle duplicates... let's test out these assumptions. Ok, yeah even after 15 minutes, a `diff` doesn't show any changes. But every five minutes I should draw anyway. So a cron job runs `./sub` every 5 mins. Then another cron diffs them and if there is a diff output, it adds them to a monthly file. Converter That monthly file could still have duplicates, but those can be removed later. So let me work on the actual data formatting first.
+- ok that's coming along nicely, now to iterate through the different items in a given file.

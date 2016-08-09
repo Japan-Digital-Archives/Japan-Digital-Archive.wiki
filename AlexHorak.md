@@ -149,3 +149,20 @@ Sebastien wasn't feeling well, rescheduled but worked on what I should test:
 - issue 1100 - moved everything onto dev server where it belongs. `/var/www/zeega/asahi_rss_test`
 - So these guys come in like every 5 minutes. The question is, do they repeat? Well they must, because if not there would be 5*60*24*31 = 223,200 per month. So that means I'll need something to handle duplicates... let's test out these assumptions. Ok, yeah even after 15 minutes, a `diff` doesn't show any changes. But every five minutes I should draw anyway. So a cron job runs `./sub` every 5 mins. Then another cron diffs them and if there is a diff output, it adds them to a monthly file. Converter That monthly file could still have duplicates, but those can be removed later. So let me work on the actual data formatting first.
 - ok that's coming along nicely, now to iterate through the different items in a given file.
+
+# 8/8/16
+- test propagation first in ux/jda.ux.home.js (REMOVED)
+- log ItemsController user object at line 444 (REMOVE - and remove backup file as well)
+     - maybe try logging to the regular one 
+     - nice ok big lesson: the live php server files are located in `/var/www/jda/src/JDA/CoreBundle/Controller`, but huh there aren't any files there that have anything to do with my problem. no 401s or `PUT`s to look for.
+     - ok so chmod itemscontroller... and then log user itme on login 
+     - log user item to error log on put....
+- Can I somehow log some authentication related thing on the collections page, maybe on login? 
+- two steps forward:
+   1. see where I need to log for php output
+   2. stackoverflow this strange 401 put issue
+   3. why doesn't chmod 777 still give me this error (in `error.log`): `[error] [client 184.73.177.100] PHP Warning:  error_log(/var/log/apache2/error.log): failed to open stream: Permission denied in /var/www/jda/src/JDA/CoreBundle/Controller/ItemController.php on line 26`
+
+# 8/9/16
+- checkout line 26 and bad item description in `./src/Zeega/ApiBundle/Controller/ItemsController.php`. Checkout `error.log in `/var/log/apache/` for the error log. 
+- 

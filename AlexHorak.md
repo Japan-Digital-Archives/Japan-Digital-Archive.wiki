@@ -163,6 +163,9 @@ Sebastien wasn't feeling well, rescheduled but worked on what I should test:
    2. stackoverflow this strange 401 put issue
    3. why doesn't chmod 777 still give me this error (in `error.log`): `[error] [client 184.73.177.100] PHP Warning:  error_log(/var/log/apache2/error.log): failed to open stream: Permission denied in /var/www/jda/src/JDA/CoreBundle/Controller/ItemController.php on line 26`
 
-# 8/9/16
+# 8/11/16
+- worked on grabbing and formatting text on issue 1100
+
+# todo
 - checkout line 26 and bad item description in `./src/Zeega/ApiBundle/Controller/ItemsController.php`. Checkout `error.log in `/var/log/apache/` for the error log. 
 - 

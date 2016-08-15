@@ -166,6 +166,10 @@ Sebastien wasn't feeling well, rescheduled but worked on what I should test:
 # 8/11/16
 - worked on grabbing and formatting text on issue 1100
 
+# 8/14/16
+- REGEX that full width paren
+
 # todo
 - checkout line 26 and bad item description in `./src/Zeega/ApiBundle/Controller/ItemsController.php`. Checkout `error.log in `/var/log/apache/` for the error log. 
-- 
+- post SO post
+- blank item issue fix 

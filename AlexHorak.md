@@ -167,7 +167,10 @@ Sebastien wasn't feeling well, rescheduled but worked on what I should test:
 - worked on grabbing and formatting text on issue 1100
 
 # 8/14/16
-- REGEX that full width paren
+- REGEX out that full width paren (WHY WOULD THEY PUT THAT IN THERE WHO KNOWS) on issue 1100
+
+* 8/17/16
+- issue 1100 - Extract author from paragraph text and partially format that text as well.
 
 # todo
 - checkout line 26 and bad item description in `./src/Zeega/ApiBundle/Controller/ItemsController.php`. Checkout `error.log in `/var/log/apache/` for the error log. 

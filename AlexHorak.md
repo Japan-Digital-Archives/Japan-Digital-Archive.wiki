@@ -172,7 +172,17 @@ Sebastien wasn't feeling well, rescheduled but worked on what I should test:
 * 8/17/16
 - issue 1100 - Extract author from paragraph text and partially format that text as well.
 
+* 8/19/16
+- test if previously problematic items are being displayed on new system: 
+- if they are then toss over those items that were lost for import through their system.
+- they are!
+- check if those items are already there! Go into backedup DB and find an item and then search for it...
+- finish processing string in issue 1100
+- worked with ADK on rss strategy
+
 # todo
+- finish data imports for old asahi
+- finish data imports for kahoku
+- reinstate older items
 - checkout line 26 and bad item description in `./src/Zeega/ApiBundle/Controller/ItemsController.php`. Checkout `error.log in `/var/log/apache/` for the error log. 
 - post SO post
-- blank item issue fix 

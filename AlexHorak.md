@@ -180,9 +180,23 @@ Sebastien wasn't feeling well, rescheduled but worked on what I should test:
 - finish processing string in issue 1100
 - worked with ADK on rss strategy
 
+# 8/21/16
+- There are some submission issues as reported by Seb, looking into it now.
+- Added items myself that didn't show up in the db...
+- maybe tail error reporting and try again.
+
+8/23/16
+- diagnose waku issue
+- debug kahoku students' problems
+- setup call with seb
+- 1100: parse through all items in feed, then throw into item array, check metadata visually, then test an upload
+
 # todo
 - finish data imports for old asahi
 - finish data imports for kahoku
 - reinstate older items
 - checkout line 26 and bad item description in `./src/Zeega/ApiBundle/Controller/ItemsController.php`. Checkout `error.log in `/var/log/apache/` for the error log. 
 - post SO post
+- design review new site - maybe mock up some designs 
+- fix waku issue on safari
+

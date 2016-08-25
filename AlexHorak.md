@@ -190,6 +190,7 @@ Sebastien wasn't feeling well, rescheduled but worked on what I should test:
 - debug kahoku students' problems
 - setup call with seb
 - 1100: parse through all items in feed, then throw into item array, check metadata visually, then test an upload
+- might need a way to check for dups in the conv process...
 
 # todo
 - finish data imports for old asahi

@@ -192,6 +192,14 @@ Sebastien wasn't feeling well, rescheduled but worked on what I should test:
 - 1100: parse through all items in feed, then throw into item array, check metadata visually, then test an upload
 - might need a way to check for dups in the conv process...
 
+# 8/23-9/3 
+- in concussive state 
+
+# 9/3 - 9/5/16
+- JDA solr errors
+- wrote tohoku students' recommendations for fixing issues with submissions
+
+
 # todo
 - finish data imports for old asahi
 - finish data imports for kahoku
@@ -200,4 +208,3 @@ Sebastien wasn't feeling well, rescheduled but worked on what I should test:
 - post SO post
 - design review new site - maybe mock up some designs 
 - fix waku issue on safari
-

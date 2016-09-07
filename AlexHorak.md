@@ -199,12 +199,16 @@ Sebastien wasn't feeling well, rescheduled but worked on what I should test:
 - JDA solr errors
 - wrote tohoku students' recommendations for fixing issues with submissions
 
+# 9/6/16
+- created banner and new page to announce the updates
+- looked into SMTP credentials
+
+# 9/7/16
+- 
 
 # todo
 - finish data imports for old asahi
 - finish data imports for kahoku
 - reinstate older items
 - checkout line 26 and bad item description in `./src/Zeega/ApiBundle/Controller/ItemsController.php`. Checkout `error.log in `/var/log/apache/` for the error log. 
-- post SO post
 - design review new site - maybe mock up some designs 
-- fix waku issue on safari

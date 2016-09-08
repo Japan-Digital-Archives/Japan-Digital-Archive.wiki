@@ -204,6 +204,9 @@ Sebastien wasn't feeling well, rescheduled but worked on what I should test:
 - looked into SMTP credentials
 
 # 9/7/16
+- exported missing items and sent them to James
+
+# 9/8/16
 - 
 
 # todo

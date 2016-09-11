@@ -206,8 +206,9 @@ Sebastien wasn't feeling well, rescheduled but worked on what I should test:
 # 9/7/16
 - exported missing items and sent them to James
 
-# 9/8/16
-- 
+# 9/11/16
+- fixed URI parsing for Asahi feed
+- now iterated through all items and worked on de-duping process because of cron frequency
 
 # todo
 - finish data imports for old asahi

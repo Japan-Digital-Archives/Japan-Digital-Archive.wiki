@@ -210,6 +210,9 @@ Sebastien wasn't feeling well, rescheduled but worked on what I should test:
 - fixed URI parsing for Asahi feed
 - now iterated through all items and worked on de-duping process because of cron frequency
 
+$ 9/13/16
+- setup cron job for pulling down asahi feed every 5 minutes
+
 # todo
 - finish data imports for old asahi
 - finish data imports for kahoku

@@ -210,8 +210,14 @@ Sebastien wasn't feeling well, rescheduled but worked on what I should test:
 - fixed URI parsing for Asahi feed
 - now iterated through all items and worked on de-duping process because of cron frequency
 
-$ 9/13/16
+# 9/13/16
 - setup cron job for pulling down asahi feed every 5 minutes
+
+# 9/19/16
+- exported older ASAHI data, formatted metadata, uploaded images to S3, and sent over files to ADK
+
+# 9/20/16
+- 
 
 # todo
 - finish data imports for old asahi

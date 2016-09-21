@@ -217,11 +217,7 @@ Sebastien wasn't feeling well, rescheduled but worked on what I should test:
 - exported older ASAHI data, formatted metadata, uploaded images to S3, and sent over files to ADK
 
 # 9/20/16
-- 
+- Create separate files for each new item to handle duplicates more effectively. 
+- Remove old xml files after processing
 
-# todo
-- finish data imports for old asahi
-- finish data imports for kahoku
-- reinstate older items
-- checkout line 26 and bad item description in `./src/Zeega/ApiBundle/Controller/ItemsController.php`. Checkout `error.log in `/var/log/apache/` for the error log. 
-- design review new site - maybe mock up some designs 
+# 9/

@@ -220,4 +220,6 @@ Sebastien wasn't feeling well, rescheduled but worked on what I should test:
 - Create separate files for each new item to handle duplicates more effectively. 
 - Remove old xml files after processing
 
-# 9/
+# 9/21-22/16
+- Documentation for Asahi cron job process
+- Iron out bugs

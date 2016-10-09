@@ -223,3 +223,6 @@ Sebastien wasn't feeling well, rescheduled but worked on what I should test:
 # 9/21-22/16
 - Documentation for Asahi cron job process
 - Iron out bugs
+
+# 10/7/16 
+- worked back on kahoku shimpo

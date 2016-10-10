@@ -225,4 +225,11 @@ Sebastien wasn't feeling well, rescheduled but worked on what I should test:
 - Iron out bugs
 
 # 10/7/16 
-- worked back on kahoku shimpo
+- worked on kahoku shimpo script
+- downloaded more kahoku items
+
+# 10/8/16
+- set/by uses `date_created`
+- API doesn't allow date sorted retrieval even though it has the "by" url param...
+- Ok, the kahoku script to pick up wherever it last left off during pulling
+- I had investigated different date options none would have worked for our use case.

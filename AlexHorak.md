@@ -233,3 +233,12 @@ Sebastien wasn't feeling well, rescheduled but worked on what I should test:
 - API doesn't allow date sorted retrieval even though it has the "by" url param...
 - Ok, the kahoku script to pick up wherever it last left off during pulling
 - I had investigated different date options none would have worked for our use case.
+
+# 10/10/16 - 10/15/16
+- Add de-duplication service, add to documentation
+- re-organize and documentation
+
+# 10/15/16
+- asahi only has one image, which they download, and then link to on S3 as a "uri". 
+- download higher res image and created S3 link for its future location
+- 

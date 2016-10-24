@@ -241,4 +241,9 @@ Sebastien wasn't feeling well, rescheduled but worked on what I should test:
 # 10/15/16
 - asahi only has one image, which they download, and then link to on S3 as a "uri". 
 - download higher res image and created S3 link for its future location
-- 
+
+# 10/15-24
+- added command line parsing
+- added separate output folders
+- combined files, validated json, and ensured proper formatting
+- wrote instructions for ADK 

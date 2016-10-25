@@ -247,3 +247,6 @@ Sebastien wasn't feeling well, rescheduled but worked on what I should test:
 - added separate output folders
 - combined files, validated json, and ensured proper formatting
 - wrote instructions for ADK 
+
+# 10/26/16
+- Incorporated movies, images, and documents into scraper.

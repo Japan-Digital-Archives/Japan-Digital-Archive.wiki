@@ -248,5 +248,10 @@ Sebastien wasn't feeling well, rescheduled but worked on what I should test:
 - combined files, validated json, and ensured proper formatting
 - wrote instructions for ADK 
 
-# 10/26/16
+# 10/25/16
 - Incorporated movies, images, and documents into scraper.
+
+# 10/26/16 - 10/27/16
+- Finish consolidating different scraper types.
+- Finished documentation: added cron and calls and more instructions.
+- take care of last of bugs
